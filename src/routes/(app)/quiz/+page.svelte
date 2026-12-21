@@ -77,7 +77,8 @@
 						<div class="px-4">
 							<Input bind:value={deckQ} placeholder="Search {data.books.length} books" aria-label="Search books" class="h-11 rounded-2xl border-0 bg-muted" />
 						</div>
-						<div class="mt-3 min-h-0 space-y-2 overflow-y-auto px-4 pb-[max(1rem,env(safe-area-inset-bottom))]">
+						<!-- pt-1 so the selected row's ring isn't clipped by the scroll edge -->
+						<div class="mt-2 min-h-0 space-y-2 overflow-y-auto px-4 pt-1 pb-[max(1rem,env(safe-area-inset-bottom))]">
 							{#if !deckQ}
 								<button type="button" onclick={() => pick('')} class={cn('flex w-full items-center justify-between rounded-2xl p-3 text-left transition', bookId === '' ? 'bg-brand/10 ring-2 ring-brand' : 'bg-muted')}>
 									<span><span class="block font-semibold">Mix · all books</span><span class="text-xs text-muted-foreground">{data.counts.ready} cards</span></span>

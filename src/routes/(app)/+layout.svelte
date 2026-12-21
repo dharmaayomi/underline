@@ -28,6 +28,8 @@
 		{ href: '/stats', label: 'Stats', icon: ChartColumn }
 	];
 	const active = (href: string, pathname: string) => (href === '/' ? pathname === '/' : pathname === href || pathname.startsWith(`${href}/`));
+	// logo on the dashboard, the section name everywhere else
+	const pageName = $derived(page.url.pathname === '/' ? null : nav.find((i) => active(i.href, page.url.pathname))?.label);
 
 	onMount(() => {
 		// lets the server group analytics by your local day
@@ -51,9 +53,9 @@
 				<Button variant="ghost" size="icon" href="/books" aria-label="Back to books" class="-ml-2"><ChevronLeft class="size-5" /></Button>
 			{/if}
 			<div class="grid min-w-0 flex-1 *:col-start-1 *:row-start-1 *:transition *:duration-200">
-				<a href="/" class={cn('flex items-center gap-2.5', showTitle && 'pointer-events-none -translate-y-2 opacity-0')} aria-hidden={showTitle}>
-					<span class="grid size-8 place-items-center rounded-lg border border-brand/40 bg-brand/10 font-display font-bold text-brand">U</span>
-					<span class="font-display text-lg font-bold"><span class="neon-text">Underline</span></span>
+				<a href="/" class={cn('flex min-w-0 items-center gap-2.5', showTitle && 'pointer-events-none -translate-y-2 opacity-0')} aria-hidden={showTitle}>
+					<span class="grid size-8 shrink-0 place-items-center rounded-lg border border-brand/40 bg-brand/10 font-display font-bold text-brand">U</span>
+					<span class="truncate font-display text-lg font-bold">{#if pageName}{pageName}{:else}<span class="neon-text">Underline</span>{/if}</span>
 				</a>
 				{#if bookTitle}
 					<span class={cn('self-center truncate font-display text-lg font-bold', !showTitle && 'translate-y-2 opacity-0')} aria-hidden={!showTitle}>{bookTitle}</span>
