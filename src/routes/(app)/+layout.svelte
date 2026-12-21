@@ -6,7 +6,7 @@
 	import ChartColumn from '@lucide/svelte/icons/chart-column';
 	import LogOut from '@lucide/svelte/icons/log-out';
 	import { onMount } from 'svelte';
-	import { page } from '$app/state';
+	import { navigating, page } from '$app/state';
 	import { goto, invalidateAll } from '$app/navigation';
 	import { authClient } from '#lib/auth-client';
 	import { Button } from '#lib/components/ui/button';
@@ -22,7 +22,7 @@
 		{ href: '/quiz', label: 'Quiz', icon: Brain },
 		{ href: '/stats', label: 'Stats', icon: ChartColumn }
 	];
-	const active = (href: string) => (href === '/' ? page.url.pathname === '/' : page.url.pathname.startsWith(href));
+	const active = (href: string, pathname: string) => (href === '/' ? pathname === '/' : pathname === href || pathname.startsWith(`${href}/`));
 
 	onMount(() => {
 		// lets the server group analytics by your local day
@@ -57,14 +57,15 @@
 		<ul class="grid grid-cols-5">
 			{#each nav as item (item.href)}
 				{const Icon = $derived(item.icon)}
-				{const on = $derived(active(item.href))}
+				{const on = $derived(active(item.href, navigating.to?.url.pathname ?? page.url.pathname))}
 				<li>
 					<a
 						href={item.href}
-						aria-current={on ? 'page' : undefined}
+						data-sveltekit-preload-code="eager"
+						aria-current={active(item.href, page.url.pathname) ? 'page' : undefined}
 						class={cn('flex flex-col items-center gap-1 rounded-xl py-1.5 text-[11px] transition', on ? 'bg-brand/10 text-brand' : 'text-muted-foreground hover:text-foreground')}
 					>
-						<Icon class={'size-5'} />
+						<Icon class="size-5" />
 						{item.label}
 					</a>
 				</li>
