@@ -54,8 +54,12 @@
 			{/if}
 			<div class="grid min-w-0 flex-1 *:col-start-1 *:row-start-1 *:transition *:duration-200">
 				<a href="/" class={cn('flex min-w-0 items-center gap-2.5', showTitle && 'pointer-events-none -translate-y-2 opacity-0')} aria-hidden={showTitle}>
-					<span class="grid size-8 shrink-0 place-items-center rounded-lg border border-brand/40 bg-brand/10 font-display font-bold text-brand">U</span>
-					<span class="truncate font-display text-lg font-bold">{#if pageName}{pageName}{:else}<span class="neon-text">Underline</span>{/if}</span>
+					{#if pageName}
+						<img src="/icons/underline-icon%20(bookmark).svg" alt="" class="size-8 shrink-0" />
+						<span class="truncate font-display text-lg font-bold">{pageName}</span>
+					{:else}
+						<img src="/icons/underline-logo-horizontal.svg" alt="Underline" class="h-8 w-auto" />
+					{/if}
 				</a>
 				{#if bookTitle}
 					<span class={cn('self-center truncate font-display text-lg font-bold', !showTitle && 'translate-y-2 opacity-0')} aria-hidden={!showTitle}>{bookTitle}</span>
@@ -84,7 +88,7 @@
 		</main>
 	{/key}
 
-	<nav class="glass glow-blue fixed inset-x-0 bottom-4 z-40 mx-auto w-[min(94%,30rem)] rounded-2xl border px-2 py-2" style="margin-bottom: env(safe-area-inset-bottom)">
+	<nav class="bg-card glow-blue fixed inset-x-0 bottom-4 z-40 mx-auto w-[min(94%,30rem)] rounded-2xl border px-2 py-2" style="margin-bottom: env(safe-area-inset-bottom)">
 		<ul class="grid grid-cols-5">
 			{#each nav as item (item.href)}
 				{const Icon = $derived(item.icon)}

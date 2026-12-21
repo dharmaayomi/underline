@@ -2,7 +2,7 @@
 	import Brain from '@lucide/svelte/icons/brain';
 	import Search from '@lucide/svelte/icons/search';
 	import Volume2 from '@lucide/svelte/icons/volume-2';
-	import Trash2 from '@lucide/svelte/icons/trash-2';
+	import X from '@lucide/svelte/icons/x';
 	import Plus from '@lucide/svelte/icons/plus';
 	import Wand from '@lucide/svelte/icons/wand-sparkles';
 	import LoaderCircle from '@lucide/svelte/icons/loader-circle';
@@ -86,22 +86,22 @@
 
 <svelte:head><title>{data.book.title} · Underline</title></svelte:head>
 
-<div class="flex flex-wrap items-end justify-between gap-3">
-	<div>
-		<h1 class="text-3xl font-bold">{data.book.title}</h1>
-		{#if data.book.author}<p class="text-sm text-muted-foreground">{data.book.author}</p>{/if}
+<!-- book cover: dark spine on the left, ribbon bookmark, page edges peeking out bottom-right -->
+<header class="relative rounded-[8px_22px_22px_8px] border-l-[14px] border-l-black/25 bg-primary p-5 pr-14 text-primary-foreground shadow-[5px_5px_0_0_white,6px_6px_0_0_var(--border)]">
+	<span aria-hidden="true" class="absolute top-0 right-6 h-10 w-7 bg-white [clip-path:polygon(0_0,100%_0,100%_100%,50%_70%,0_100%)]"></span>
+	<h1 class="font-serif text-3xl leading-tight font-bold sm:text-4xl">{data.book.title}</h1>
+	<p class="mt-1 text-sm font-bold">{data.book.author ? `${data.book.author} · ` : ''}{data.cards.length} cards</p>
+	<div class="mt-4 grid grid-cols-[2fr_3fr] gap-2">
+		<Button href="/scan?book={data.book.id}" class="h-12 rounded-full bg-white font-bold text-slate-900 hover:bg-white/90"><ScanText class="size-4" /> Scan</Button>
+		<Button href="/quiz?go=1&book={data.book.id}" disabled={!data.cards.length} class="h-12 rounded-full border-2 border-lime bg-slate-950 font-extrabold text-lime hover:bg-slate-900"><Brain class="size-4" /> Quiz this book</Button>
 	</div>
-	<div class="flex gap-2">
-		<Button variant="outline" href="/scan?book={data.book.id}"><ScanText class="size-4" /> Scan</Button>
-		<Button variant="neon" href="/quiz?go=1&book={data.book.id}" disabled={!data.cards.length}><Brain class="size-4" /> Quiz this book</Button>
-	</div>
-</div>
+</header>
 
 <!-- add word -->
 <form
 	method="POST"
 	action="?/add"
-	class="glass glow-blue mt-6 space-y-3 rounded-2xl border p-4"
+	class="mt-6 space-y-3"
 	{@attach fromAction(enhance, () => () => {
 		saving = true;
 		return async ({ result, update }) => {
@@ -112,16 +112,16 @@
 	})}
 >
 	<div class="flex items-center gap-2">
-		<Input name="word" bind:value={word} placeholder="New word you underlined…" class="h-12 text-base" autocomplete="off" oninput={() => { meanings = []; definition = partOfSpeech = example = phonetic = ''; notFound = false; }} onkeydown={(e) => e.key === 'Enter' && !definition && (e.preventDefault(), lookupWord())} />
+		<Input name="word" bind:value={word} placeholder="New word you underlined…" class="h-12 rounded-full border-0 bg-card px-5 text-base shadow-sm" autocomplete="off" oninput={() => { meanings = []; definition = partOfSpeech = example = phonetic = ''; notFound = false; }} onkeydown={(e) => e.key === 'Enter' && !definition && (e.preventDefault(), lookupWord())} />
 		<MicButton onresult={(t) => { word = cleanWord(t); lookupWord(); }} oninterim={(t) => (word = t)} title="Say the word" class="size-12" />
-		<Button variant="secondary" class="h-12" onclick={lookupWord} disabled={!word || looking} aria-label="Look up meaning">
+		<Button class="h-12 rounded-full px-5 font-bold" onclick={lookupWord} disabled={!word || looking} aria-label="Look up meaning">
 			{#if looking}<LoaderCircle class="size-4 animate-spin" />{:else}<Wand class="size-4" />{/if}
-			<span class="hidden sm:inline">Look up</span>
+			<span class="hidden sm:inline">Add</span>
 		</Button>
 	</div>
 
 	{#if definition || notFound}
-		<div class="animate-float-in space-y-3">
+		<div class="animate-float-in space-y-3 rounded-2xl border bg-card p-4">
 			{#if notFound}<p class="text-sm text-warning">No dictionary match. Type your own meaning below (or say it).</p>{/if}
 			{#if meanings.length > 1}
 				<div class="space-y-1.5">
@@ -161,49 +161,49 @@
 </form>
 
 <div class="mt-8 mb-3 flex items-center justify-between gap-3">
-	<h2 class="text-lg font-semibold">{data.cards.length} cards {#if missingDefs}<Badge variant="amber" class="ml-1">{missingDefs} need a meaning</Badge>{/if}</h2>
+	<h2 class="text-lg font-bold">{shown.length} cards shown {#if missingDefs}<Badge variant="amber" class="ml-1">{missingDefs} need a meaning</Badge>{/if}</h2>
 	<div class="relative w-44">
 		<Search class="absolute top-1/2 left-2.5 size-4 -translate-y-1/2 text-muted-foreground" />
-		<Input bind:value={filter} placeholder="Filter" class="h-9 pl-8" />
+		<Input bind:value={filter} placeholder="Filter" class="h-11 rounded-full border-0 bg-card pl-8 shadow-sm" />
 	</div>
 </div>
 
 <div class="grid gap-3">
 	{#each shown as c (c.id)}
 		{const tries = $derived(c.right + c.wrong)}
-		<article class="glass group rounded-2xl border p-4 transition hover:border-brand/50">
+		<!-- a page from the book: cream paper bound to a blue spine -->
+		<article class="relative overflow-hidden rounded-[6px_16px_16px_6px] border-l-8 border-l-primary bg-[#fffcf3] p-5 pl-6 text-slate-900 shadow-sm">
+			<span aria-hidden="true" class="pointer-events-none absolute inset-y-0 left-0 w-5 bg-gradient-to-r from-black/10 to-transparent"></span>
 			<div class="flex items-start justify-between gap-3">
-				<div class="min-w-0">
-					<div class="flex flex-wrap items-center gap-2">
-						<h3 class="font-display text-xl font-semibold text-brand">{c.word}</h3>
-						<Button variant="ghost" size="icon" class="size-7 text-muted-foreground hover:text-brand" onclick={() => speak(c.word)} aria-label="Pronounce"><Volume2 class="size-4" /></Button>
-						{#if c.partOfSpeech}<Badge variant="outline">{c.partOfSpeech}</Badge>{/if}
-						{#if c.page}<span class="text-xs text-muted-foreground">p.{c.page}</span>{/if}
-					</div>
-					{#if editing === c.id}
-						<form method="POST" action="?/update" class="mt-2 flex gap-2" {@attach fromAction(enhance, () => () => async ({ update }) => { editing = null; await update(); })}>
-							<input type="hidden" name="id" value={c.id} />
-							<Input name="definition" value={c.definition} class="h-9" />
-							<Button type="submit" size="sm" variant="neon">Save</Button>
-						</form>
-					{:else}
-						<p class={cn('mt-1 text-sm', !c.definition && 'text-warning italic')}>{c.definition || 'No meaning yet'}</p>
-					{/if}
-					{#if c.sentence}<p class="mt-2 border-l-2 border-lime/40 pl-3 text-xs text-muted-foreground italic">“{c.sentence}”</p>
-					{:else if c.example}<p class="mt-2 text-xs text-muted-foreground">e.g. {c.example}</p>{/if}
+				<div class="flex min-w-0 flex-wrap items-center gap-2">
+					<h3 class="min-w-0 font-serif text-2xl font-bold [overflow-wrap:anywhere] sm:text-3xl">{c.word}</h3>
+					{#if c.partOfSpeech}<span class="rounded-full bg-[#eef1fb] px-3 py-0.5 text-sm font-semibold">{c.partOfSpeech}</span>{/if}
 				</div>
-				<div class="flex shrink-0 flex-col items-end gap-2">
-					<div class="flex gap-0.5" title="Level {c.box}/5">
-						{#each [1, 2, 3, 4, 5] as lvl (lvl)}
-							<span class={cn('h-1.5 w-3 rounded-full', lvl <= c.box ? (c.box >= 4 ? 'bg-lime' : 'bg-brand') : 'bg-muted')}></span>
-						{/each}
-					</div>
-					{#if tries}<span class={cn('text-[11px]', c.wrong > c.right ? 'text-destructive' : 'text-muted-foreground')}>{c.right}✓ {c.wrong}✗</span>{/if}
-					<div class="flex opacity-60 transition group-hover:opacity-100">
-						<Button variant="ghost" size="sm" onclick={() => (editing = editing === c.id ? null : c.id)} aria-label="Edit meaning"><Pencil class="size-3.5" /></Button>
-						<Button variant="ghost" size="sm" aria-label="Delete card" onclick={() => ((pending = { id: c.id, word: c.word }), (confirmOpen = true))}><Trash2 class="size-3.5 text-destructive" /></Button>
-					</div>
+				<div class="flex shrink-0 gap-2">
+					<Button size="icon" class="size-11 rounded-2xl bg-lime text-lime-foreground hover:bg-lime/80" onclick={() => speak(c.word)} aria-label="Pronounce"><Volume2 class="size-5" /></Button>
+					<Button variant="ghost" size="icon" class="size-11 rounded-2xl bg-[#eef1fb] text-slate-900 hover:bg-[#e2e7f8]" onclick={() => (editing = editing === c.id ? null : c.id)} aria-label="Edit meaning"><Pencil class="size-4" /></Button>
+					<Button variant="ghost" size="icon" class="size-11 rounded-2xl bg-[#eef1fb] text-slate-900 hover:bg-[#e2e7f8]" aria-label="Delete card" onclick={() => ((pending = { id: c.id, word: c.word }), (confirmOpen = true))}><X class="size-5" /></Button>
 				</div>
+			</div>
+			{#if editing === c.id}
+				<form method="POST" action="?/update" class="mt-3 flex gap-2" {@attach fromAction(enhance, () => () => async ({ update }) => { editing = null; await update(); })}>
+					<input type="hidden" name="id" value={c.id} />
+					<Input name="definition" value={c.definition} class="h-10 bg-white text-slate-900" />
+					<Button type="submit" variant="neon">Save</Button>
+				</form>
+			{:else}
+				<p class={cn('mt-3 font-serif text-lg leading-snug', !c.definition && 'text-amber-700 italic')}>{c.definition || 'No meaning yet'}</p>
+			{/if}
+			{#if c.sentence}<p class="mt-3 border-l-4 border-lime pl-3 font-serif text-slate-500 italic">{c.sentence}</p>
+			{:else if c.example}<p class="mt-3 font-serif text-sm text-slate-500">e.g. {c.example}</p>{/if}
+			<div class="mt-4 flex items-center gap-3 text-xs text-slate-500">
+				<div class="flex gap-0.5" title="Level {c.box}/5">
+					{#each [1, 2, 3, 4, 5] as lvl (lvl)}
+						<span class={cn('h-1.5 w-3 rounded-full', lvl <= c.box ? (c.box >= 4 ? 'bg-lime' : 'bg-primary') : 'bg-slate-200')}></span>
+					{/each}
+				</div>
+				{#if c.page}<span>p.{c.page}</span>{/if}
+				{#if tries}<span class={cn(c.wrong > c.right && 'text-red-600')}>{c.right}✓ {c.wrong}✗</span>{/if}
 			</div>
 		</article>
 	{:else}

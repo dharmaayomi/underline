@@ -48,8 +48,8 @@
 		{/key}
 	{/if}
 {:else}
-	<h1 class="text-2xl font-bold">Quiz</h1>
-	<p class="mt-1 text-sm text-muted-foreground">4 options, 1 right answer. Due words come first. Answer by tap, keys 1–4, or your voice.</p>
+	<h1 class="sr-only">Quiz</h1>
+	<p class="text-sm text-muted-foreground">4 options, 1 right answer. Due words come first. Answer by tap, keys 1–4, or your voice.</p>
 
 	{#if data.counts.ready < 1}
 		<div class="glass mt-6 rounded-3xl border p-8 text-center">

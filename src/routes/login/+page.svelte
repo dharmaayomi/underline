@@ -39,10 +39,7 @@
 <div class="grid min-h-dvh place-items-center px-4 py-10">
 	<div class="w-full max-w-sm">
 		<div class="mb-8 text-center">
-			<div class="mx-auto mb-4 grid size-16 place-items-center rounded-2xl border glass glow-blue">
-				<span class="font-display text-3xl font-bold neon-text">U</span>
-			</div>
-			<h1 class="font-display text-3xl font-bold"><span class="neon-text">Underline</span></h1>
+			<h1><img src="/icons/underline-logo-horizontal.svg" alt="Underline" class="mx-auto h-14 w-auto" /></h1>
 			<p class="mt-2 text-sm text-muted-foreground">The words you underline in books, turned into quizzes you’ll actually remember.</p>
 		</div>
 

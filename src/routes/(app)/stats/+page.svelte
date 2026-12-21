@@ -27,9 +27,9 @@
 
 <svelte:head><title>Analytics · Underline</title></svelte:head>
 
-<h1 class="text-2xl font-bold">Analytics</h1>
+<h1 class="sr-only">Analytics</h1>
 
-<section class="mt-5 grid gap-3 sm:grid-cols-[auto_1fr]">
+<section class="grid gap-3 sm:grid-cols-[auto_1fr]">
 	<!-- ring gradient runs white→lime here, since its usual blue start would vanish on the blue card -->
 	<div class="flex items-center justify-center gap-5 rounded-3xl bg-primary p-5 text-primary-foreground" style="--brand: #fff">
 		<Ring value={a.accuracy} size={140} />

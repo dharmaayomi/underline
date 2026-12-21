@@ -31,7 +31,7 @@
 
 <div class="flex items-center justify-between">
 	<div>
-		<h1 class="text-3xl font-bold">Books</h1>
+		<h1 class="sr-only">Books</h1>
 		<p class="text-sm text-muted-foreground">{data.books.length} decks · {data.books.reduce((n, b) => n + b.mastered, 0)} words mastered</p>
 	</div>
 	<Button class="h-11 rounded-full px-5 font-bold" onclick={() => (adding = !adding)}>{#if adding}Cancel{:else}<Plus class="size-4" /> Add{/if}</Button>

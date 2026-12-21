@@ -1,21 +1,25 @@
 <script lang="ts">
 	import ScanText from '@lucide/svelte/icons/scan-text';
-	import BookOpen from '@lucide/svelte/icons/book-open';
 	import Flame from '@lucide/svelte/icons/flame';
 	import Target from '@lucide/svelte/icons/target';
 	import Sparkles from '@lucide/svelte/icons/sparkles';
 	import Layers from '@lucide/svelte/icons/layers';
-	import ArrowRight from '@lucide/svelte/icons/arrow-right';
 	import { enhance } from '$app/forms';
 	import { fromAction } from 'svelte/attachments';
 	import { Button } from '#lib/components/ui/button';
-	import { Progress } from '#lib/components/ui/progress';
+	import { cn } from '#lib/utils';
 	import type { PageData } from './$types';
 
 	let { data }: { data: PageData } = $props();
 	const hour = new Date().getHours();
 	const greet = hour < 11 ? 'Good morning' : hour < 16 ? 'Good afternoon' : 'Good evening';
 	const first = $derived(data.user.name.split(' ')[0]);
+	// blue, neon, navy, matching the Books page covers
+	const shelf = [
+		{ color: 'bg-primary text-primary-foreground', height: 'h-40' },
+		{ color: 'bg-accent text-accent-foreground', height: 'h-32' },
+		{ color: 'bg-slate-950 text-accent', height: 'h-36' }
+	];
 	const tiles = $derived([
 		{ label: 'Words', value: data.stats.words, icon: Layers, tone: 'text-brand' },
 		{ label: 'Mastered', value: data.stats.mastered, icon: Sparkles, tone: 'text-lime' },
@@ -68,33 +72,31 @@
 {#if data.books.length}
 	<section class="mt-8">
 		<div class="mb-3 flex items-center justify-between">
-			<h2 class="text-lg font-semibold">Your books</h2>
-			<a href="/books" class="text-sm text-brand hover:underline">All books</a>
+			<h2 class="text-lg font-bold">On your shelf</h2>
+			<a href="/books" class="text-sm font-semibold text-brand underline">All {data.books.length} books</a>
 		</div>
-		<div class="grid gap-3 sm:grid-cols-2">
-			{#each data.books.slice(0, 4) as b (b.id)}
-				<a href="/books/{b.id}" class="group glass rounded-2xl border p-4 transition hover:-translate-y-0.5 hover:border-brand/60">
-					<div class="flex items-start justify-between gap-3">
-						<div class="min-w-0">
-							<div class="flex items-center gap-2"><BookOpen class="size-4 shrink-0 text-brand" /><h3 class="truncate font-semibold">{b.title}</h3></div>
-							{#if b.author}<p class="mt-0.5 truncate text-xs text-muted-foreground">{b.author}</p>{/if}
-						</div>
-						{#if b.due}<span class="rounded-full bg-lime px-2 py-0.5 text-[11px] font-semibold text-lime-foreground">{b.due} due</span>{/if}
-					</div>
-					<Progress value={b.mastered} max={b.total || 1} class="mt-4" />
-					<div class="mt-2 flex justify-between text-xs text-muted-foreground"><span>{b.mastered}/{b.total} mastered</span><ArrowRight class="size-4 transition group-hover:translate-x-0.5 group-hover:text-brand" /></div>
+		<!-- books standing on a shelf: varied heights, dark spine on the left, wooden plank below -->
+		<div class="grid grid-cols-3 items-end gap-2 px-2">
+			{#each data.books.slice(0, 3) as b, i (b.id)}
+				<a
+					href="/books/{b.id}"
+					class={cn('flex flex-col rounded-[4px_14px_2px_2px] border-l-[6px] border-l-black/30 p-2.5 transition hover:-translate-y-1', shelf[i].color, shelf[i].height)}
+				>
+					<span class="text-[11px] font-extrabold">{b.due ? `${b.due} due` : `${b.mastered}/${b.total}`}</span>
+					<span class="mt-auto line-clamp-3 font-serif text-sm leading-tight font-bold [overflow-wrap:anywhere] sm:text-base">{b.title}</span>
 				</a>
 			{/each}
 		</div>
+		<div class="h-2.5 rounded-sm bg-[#c8b896] shadow-md"></div>
 	</section>
 {/if}
 
 {#if data.recent.length}
 	<section class="mt-8">
-		<h2 class="mb-3 text-lg font-semibold">Recently underlined</h2>
-		<div class="flex flex-wrap gap-2">
+		<h2 class="mb-3 text-lg font-bold">Recently underlined</h2>
+		<div class="flex flex-wrap gap-x-4 gap-y-3 rounded-[6px_16px_16px_6px] border-l-8 border-l-slate-950 bg-card p-4 shadow-sm">
 			{#each data.recent as w (w.id)}
-				<a href="/books/{w.bookId}" class="rounded-full border bg-card/60 px-3 py-1.5 text-sm transition hover:border-brand/60 hover:text-brand" title={w.definition}>{w.word}</a>
+				<a href="/books/{w.bookId}" class="font-serif text-lg underline decoration-lime decoration-[3px] underline-offset-4 transition hover:text-brand" title={w.definition}>{w.word}</a>
 			{/each}
 		</div>
 	</section>
