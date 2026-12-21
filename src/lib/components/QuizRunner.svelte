@@ -194,7 +194,7 @@
 				{#each missed as m (m.q.cardId + m.chosen)}
 					<div class="rounded-2xl border bg-card/60 p-4">
 						<div class="flex items-center gap-2">
-							<span class="font-display text-lg font-semibold text-lime">{m.q.word}</span>
+							<span class="font-display text-lg font-semibold text-brand">{m.q.word}</span>
 							<Button variant="ghost" size="icon" class="size-7 text-muted-foreground hover:text-brand" onclick={() => speak(m.q.word)} aria-label="Pronounce"><Volume2 class="size-4" /></Button>
 						</div>
 						<p class="text-sm">{m.q.definition}</p>

@@ -6,5 +6,5 @@
 	let { children } = $props();
 </script>
 
-<ModeWatcher themeColors={{ light: '#eef1ff', dark: '#050d2e' }} />
+<ModeWatcher themeColors={{ light: '#ffffff', dark: '#101b2f' }} />
 {@render children()}

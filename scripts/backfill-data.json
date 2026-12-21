@@ -1,0 +1,3776 @@
+[
+	{
+		"title": "The Myth of Sisyphus",
+		"author": "Albert Camus",
+		"cards": [
+			{
+				"word": "ceased",
+				"partOfSpeech": "verb",
+				"definition": "Stopped happening or stopped doing something.",
+				"example": "The rain finally ceased, so we walked to the night market for dinner."
+			},
+			{
+				"word": "append",
+				"partOfSpeech": "verb",
+				"definition": "To add something to the end of a document, list, or piece of writing.",
+				"example": "Please append your bank details at the bottom of the reimbursement form."
+			},
+			{
+				"word": "assent",
+				"partOfSpeech": "noun",
+				"definition": "Official agreement or approval for something.",
+				"example": "We need the landlord's assent before we can paint the bedroom walls."
+			},
+			{
+				"word": "indulge",
+				"partOfSpeech": "verb",
+				"definition": "To let yourself enjoy something pleasant, often more than you should.",
+				"example": "After finishing my exams, I indulge in a whole weekend of bingeing series."
+			},
+			{
+				"word": "exigency",
+				"partOfSpeech": "noun",
+				"definition": "An urgent need or demand that requires quick action.",
+				"example": "Due to a sudden exigency at the hospital, my sister had to cancel our lunch."
+			},
+			{
+				"word": "entails",
+				"partOfSpeech": "verb",
+				"definition": "Involves something as a necessary part or result.",
+				"example": "Moving to a new city entails finding a place to live and making new friends."
+			},
+			{
+				"word": "provisional",
+				"partOfSpeech": "adjective",
+				"definition": "Arranged for now but possibly changed later; temporary, not final.",
+				"example": "The provisional schedule says the meeting is Monday, but it might move to Tuesday."
+			},
+			{
+				"word": "malady",
+				"partOfSpeech": "noun",
+				"definition": "A disease or illness, or a serious problem affecting a group or society.",
+				"example": "Constant phone scrolling has become a modern malady that ruins our sleep."
+			},
+			{
+				"word": "preach",
+				"partOfSpeech": "verb",
+				"definition": "To give a religious talk, or to strongly urge others to accept a belief or habit.",
+				"example": "My uncle loves to preach about saving money, but he buys a new gadget every month."
+			},
+			{
+				"word": "solely",
+				"partOfSpeech": "adverb",
+				"definition": "Only; involving nobody or nothing else.",
+				"example": "She is solely responsible for paying the rent since her roommate moved out."
+			},
+			{
+				"word": "lyricism",
+				"partOfSpeech": "noun",
+				"definition": "The expression of deep feeling in a beautiful, poetic, or song-like way.",
+				"example": "The lyricism of her wedding speech made half the guests wipe their eyes."
+			},
+			{
+				"word": "lucidity",
+				"partOfSpeech": "noun",
+				"definition": "The quality of being clear and easy to understand, or of thinking clearly.",
+				"example": "Even after a twelve-hour shift, the nurse explained the medicine with surprising lucidity."
+			},
+			{
+				"word": "outset",
+				"partOfSpeech": "noun",
+				"definition": "The start or first stage of something.",
+				"example": "From the outset, the manager made it clear that overtime would be paid."
+			},
+			{
+				"word": "undermined",
+				"partOfSpeech": "verb",
+				"definition": "Weakened or damaged someone or something gradually, often secretly.",
+				"example": "His constant jokes in meetings undermined the new team leader's confidence."
+			},
+			{
+				"word": "plausible",
+				"partOfSpeech": "adjective",
+				"definition": "Seeming reasonable and likely to be true.",
+				"example": "Traffic on the toll road is a plausible excuse for being late to class."
+			},
+			{
+				"word": "rancours",
+				"partOfSpeech": "noun",
+				"definition": "Deep, long-lasting feelings of bitterness or hatred after a conflict or unfair treatment.",
+				"example": "After the inheritance fight, old family rancours came back at every holiday dinner."
+			},
+			{
+				"word": "exile",
+				"partOfSpeech": "noun",
+				"definition": "The state of being forced to live away from your home or country.",
+				"example": "The journalist lived in exile for years after criticizing the government online."
+			},
+			{
+				"word": "conduct",
+				"partOfSpeech": "noun",
+				"definition": "The way a person behaves, or the way an activity is managed.",
+				"example": "The company fired him because of his rude conduct toward customers."
+			},
+			{
+				"word": "pathos",
+				"partOfSpeech": "noun",
+				"definition": "A quality that makes people feel deep sadness or pity.",
+				"example": "The video of the old man waiting for his family had so much pathos that it went viral."
+			},
+			{
+				"word": "forsaking",
+				"partOfSpeech": "verb",
+				"definition": "Leaving someone or something behind, or giving up something completely.",
+				"example": "He is forsaking his stable office job to open a small coffee shop."
+			},
+			{
+				"word": "implies",
+				"partOfSpeech": "verb",
+				"definition": "Suggests something without saying it directly.",
+				"example": "When my boss says 'interesting idea,' it usually implies she doesn't like it."
+			},
+			{
+				"word": "a priori",
+				"partOfSpeech": "adjective",
+				"definition": "Based on logic or theory rather than on experience or observation.",
+				"example": "You can know a priori that a week has seven days without checking a calendar."
+			},
+			{
+				"word": "keen",
+				"partOfSpeech": "adjective",
+				"definition": "Very sharp and quick to notice small details.",
+				"example": "My mom has a keen eye and noticed the tiny scratch on my new phone immediately."
+			},
+			{
+				"word": "unfruitful",
+				"partOfSpeech": "adjective",
+				"definition": "Not producing good results or failing to reach a goal.",
+				"example": "Three hours of searching for a cheaper flight turned out to be unfruitful."
+			},
+			{
+				"word": "truism",
+				"partOfSpeech": "noun",
+				"definition": "A statement so obviously true that it adds nothing new or interesting.",
+				"example": "'Sleep is important for your health' is a truism, but I still stay up too late."
+			},
+			{
+				"word": "plunged",
+				"partOfSpeech": "verb",
+				"definition": "Dived or fell suddenly, or was pushed suddenly into a bad situation.",
+				"example": "The whole neighborhood was plunged into darkness when the power went out."
+			},
+			{
+				"word": "elucidated",
+				"partOfSpeech": "verb",
+				"definition": "Explained something complicated so that it became clear.",
+				"example": "The tutor elucidated the tax rules so well that I finally filed my return myself."
+			},
+			{
+				"word": "reckless",
+				"partOfSpeech": "adjective",
+				"definition": "Not caring about danger or the possible bad results of your actions.",
+				"example": "Texting while riding a motorbike is reckless and can easily cause an accident."
+			},
+			{
+				"word": "inclination",
+				"partOfSpeech": "noun",
+				"definition": "A natural tendency or feeling of wanting to act in a certain way.",
+				"example": "On rainy Sundays, my inclination is to stay in bed and order food online."
+			}
+		]
+	},
+	{
+		"title": "The Magic of Thinking Big",
+		"author": "David J. Schwartz",
+		"cards": [
+			{
+				"word": "exceptionally",
+				"partOfSpeech": "adverb",
+				"definition": "To a very high or unusual degree; much more than normal.",
+				"example": "The coffee shop near my office was exceptionally busy this morning, so I was late."
+			},
+			{
+				"word": "tug",
+				"partOfSpeech": "noun",
+				"definition": "A sudden, strong pull on something.",
+				"example": "I felt a tug on my sleeve and turned to see my little brother asking for candy."
+			},
+			{
+				"word": "conscience",
+				"partOfSpeech": "noun",
+				"definition": "The inner sense that tells you whether what you are doing is right or wrong.",
+				"example": "My conscience wouldn't let me keep the extra change the cashier gave me by mistake."
+			},
+			{
+				"word": "vacancy",
+				"partOfSpeech": "noun",
+				"definition": "A job or position that is open and waiting to be filled; also an empty room or space.",
+				"example": "My cousin saw a vacancy for a junior designer on LinkedIn and applied the same night."
+			},
+			{
+				"word": "pedigree",
+				"partOfSpeech": "noun",
+				"definition": "A person's family background or origin, often used to judge their status.",
+				"example": "The startup cared more about what you could build than about your pedigree or university name."
+			},
+			{
+				"word": "hardheaded",
+				"partOfSpeech": "adjective",
+				"definition": "Practical and realistic, making decisions with logic rather than emotion.",
+				"example": "My hardheaded aunt checks every bill twice before she pays for anything."
+			},
+			{
+				"word": "harness",
+				"partOfSpeech": "verb",
+				"definition": "To control and use something, such as energy or a resource, for a useful purpose.",
+				"example": "She learned to harness her nervous energy by going for a run before every exam."
+			},
+			{
+				"word": "rungs",
+				"partOfSpeech": "noun",
+				"definition": "The horizontal steps of a ladder; also the levels in an organization.",
+				"example": "Two rungs of the old ladder were broken, so Dad bought a new one for painting."
+			},
+			{
+				"word": "unwavering",
+				"partOfSpeech": "adjective",
+				"definition": "Steady and firm, not changing or becoming weaker.",
+				"example": "Thanks to my mom's unwavering support, I kept studying even after failing the first test."
+			},
+			{
+				"word": "plodding along",
+				"partOfSpeech": "phrasal verb",
+				"definition": "Moving or working slowly and steadily, without much energy or excitement.",
+				"example": "Traffic was plodding along on the toll road, so we missed the start of the movie."
+			},
+			{
+				"word": "decent",
+				"partOfSpeech": "adjective",
+				"definition": "Good enough or acceptable; also honest and kind.",
+				"example": "After months of searching, Rina finally found a decent apartment close to her office."
+			},
+			{
+				"word": "preach",
+				"partOfSpeech": "verb",
+				"definition": "To give moral advice to someone, often in an annoying way.",
+				"example": "Please don't preach to me about saving money while you buy new sneakers every month."
+			},
+			{
+				"word": "depreciation",
+				"partOfSpeech": "noun",
+				"definition": "A fall in the value of something over time.",
+				"example": "New cars lose a lot of value in the first year because of depreciation."
+			},
+			{
+				"word": "foremen",
+				"partOfSpeech": "noun",
+				"definition": "Workers who supervise and lead a group of other workers, especially in factories or construction.",
+				"example": "The foremen checked the safety helmets of every worker before the building site opened."
+			},
+			{
+				"word": "lousy",
+				"partOfSpeech": "adjective",
+				"definition": "Very bad or of poor quality.",
+				"example": "The hotel Wi-Fi was so lousy that I couldn't even join my video call."
+			},
+			{
+				"word": "conscientiously",
+				"partOfSpeech": "adverb",
+				"definition": "In a careful and thorough way, wanting to do a task well.",
+				"example": "He conscientiously double-checked every number in the report before sending it to his boss."
+			},
+			{
+				"word": "ducked",
+				"partOfSpeech": "verb",
+				"definition": "Lowered the head or body quickly to avoid something; also avoided a duty or question.",
+				"example": "I ducked when the volleyball flew toward my head during the office sports day."
+			},
+			{
+				"word": "layman",
+				"partOfSpeech": "noun",
+				"definition": "A person without special training or knowledge in a particular subject.",
+				"example": "The doctor explained my test results in simple words a layman could understand."
+			},
+			{
+				"word": "rearing",
+				"partOfSpeech": "verb",
+				"definition": "Raising and caring for children or animals until they are grown.",
+				"example": "Rearing three kids while working full-time left my parents with very little free time."
+			},
+			{
+				"word": "exertion",
+				"partOfSpeech": "noun",
+				"definition": "Strong physical or mental effort.",
+				"example": "After the exertion of moving all the boxes, we ordered pizza and fell asleep on the couch."
+			},
+			{
+				"word": "overexertion",
+				"partOfSpeech": "noun",
+				"definition": "Using too much physical or mental effort, causing tiredness or injury.",
+				"example": "The gym trainer warned that overexertion on the first day could hurt my back."
+			},
+			{
+				"word": "handicap",
+				"partOfSpeech": "noun",
+				"definition": "Something that makes progress or success more difficult; a disadvantage.",
+				"example": "Not having a car was a real handicap when I worked in the suburbs."
+			},
+			{
+				"word": "intact",
+				"partOfSpeech": "adjective",
+				"definition": "Complete and not damaged or broken.",
+				"example": "I dropped my phone on the stairs, but luckily the screen stayed intact."
+			},
+			{
+				"word": "facet",
+				"partOfSpeech": "noun",
+				"definition": "One part or side of something that has many parts.",
+				"example": "Budgeting is just one facet of running a small online shop."
+			},
+			{
+				"word": "gallbladder",
+				"partOfSpeech": "noun",
+				"definition": "A small organ near the liver that stores bile to help digest fat.",
+				"example": "My uncle had his gallbladder removed after months of stomach pain from fried food."
+			},
+			{
+				"word": "idle",
+				"partOfSpeech": "adjective",
+				"definition": "Not working, not active, or not being used.",
+				"example": "Please don't leave the engine idle in the parking lot; it wastes fuel."
+			},
+			{
+				"word": "flunky",
+				"partOfSpeech": "noun",
+				"definition": "A person who does small tasks for someone powerful and tries too hard to please them.",
+				"example": "He refused to be the manager's flunky, fetching coffee and laughing at every bad joke."
+			},
+			{
+				"word": "exasperated",
+				"partOfSpeech": "adjective",
+				"definition": "Very annoyed and frustrated, especially after a long time.",
+				"example": "My mom was exasperated after asking me five times to clean my room."
+			},
+			{
+				"word": "retort",
+				"partOfSpeech": "verb",
+				"definition": "To reply quickly and sharply, often in an angry or clever way.",
+				"example": "When my friend teased my haircut, I couldn't think of a clever way to retort."
+			},
+			{
+				"word": "mustered",
+				"partOfSpeech": "verb",
+				"definition": "Gathered or collected something, such as courage, strength, or support.",
+				"example": "She finally mustered the courage to ask her boss for a raise."
+			},
+			{
+				"word": "ordained",
+				"partOfSpeech": "verb",
+				"definition": "Officially made a priest or religious leader in a ceremony.",
+				"example": "Our family friend was ordained as a priest last Sunday, and the whole church celebrated."
+			},
+			{
+				"word": "paratrooper",
+				"partOfSpeech": "noun",
+				"definition": "A soldier trained to jump from an aircraft using a parachute.",
+				"example": "My grandfather was a paratrooper, and he still tells stories about his first jump."
+			},
+			{
+				"word": "substantiates",
+				"partOfSpeech": "verb",
+				"definition": "Supports a claim or idea by giving proof or facts.",
+				"example": "The receipt substantiates her claim that she bought the laptop before the price went up."
+			},
+			{
+				"word": "bootlicking",
+				"partOfSpeech": "noun",
+				"definition": "Trying too hard to please someone powerful in order to gain favor.",
+				"example": "Everyone noticed his bootlicking when he praised the boss's boring presentation for ten minutes."
+			},
+			{
+				"word": "my days are numbered",
+				"partOfSpeech": "idiom",
+				"definition": "Said when you expect your time in a place, job, or situation to end soon.",
+				"example": "After I missed the third deadline this month, I felt my days are numbered at this company."
+			},
+			{
+				"word": "singled out",
+				"partOfSpeech": "phrasal verb",
+				"definition": "Chosen from a group for special attention, praise, or criticism.",
+				"example": "The teacher singled out my essay as the best one in the class."
+			},
+			{
+				"word": "on the ball",
+				"partOfSpeech": "idiom",
+				"definition": "Alert, quick to understand, and well informed.",
+				"example": "Our new intern is really on the ball; she fixed the bug before anyone noticed it."
+			},
+			{
+				"word": "mired",
+				"partOfSpeech": "adjective",
+				"definition": "Stuck in a difficult situation, or stuck in mud.",
+				"example": "The project was mired in endless meetings and never actually started."
+			},
+			{
+				"word": "promptly",
+				"partOfSpeech": "adverb",
+				"definition": "Quickly and without delay; also exactly at the stated time.",
+				"example": "The delivery driver arrived promptly at seven, just as the app said."
+			},
+			{
+				"word": "jilted",
+				"partOfSpeech": "verb",
+				"definition": "Suddenly rejected or left by a romantic partner.",
+				"example": "After she was jilted a week before the wedding, her friends took her on a beach trip."
+			},
+			{
+				"word": "shrivel",
+				"partOfSpeech": "verb",
+				"definition": "To become dry, smaller, and wrinkled, or to become weaker.",
+				"example": "If you forget to water the basil, its leaves will shrivel in the hot sun."
+			},
+			{
+				"word": "timid",
+				"partOfSpeech": "adjective",
+				"definition": "Shy and nervous; lacking confidence or courage.",
+				"example": "The timid new student barely spoke during the first week of class."
+			},
+			{
+				"word": "quirk",
+				"partOfSpeech": "noun",
+				"definition": "A strange or unusual habit or feature that makes someone or something different.",
+				"example": "One quirk of my roommate is that he eats his rice with a spoon and fork upside down."
+			},
+			{
+				"word": "quirk of fate",
+				"partOfSpeech": "idiom",
+				"definition": "A strange and unexpected event or coincidence that changes what happens.",
+				"example": "By a quirk of fate, I met my future business partner while stuck in an elevator."
+			},
+			{
+				"word": "throw meager weight",
+				"partOfSpeech": "idiom",
+				"definition": "To use what little influence or power you have to affect a decision.",
+				"example": "As a new intern, I could only throw meager weight behind the idea of a four-day week."
+			},
+			{
+				"word": "clerk",
+				"partOfSpeech": "noun",
+				"definition": "An office or shop worker who handles records, documents, or serves customers.",
+				"example": "The bank clerk helped me fill out the form to open a savings account."
+			},
+			{
+				"word": "irate",
+				"partOfSpeech": "adjective",
+				"definition": "Very angry.",
+				"example": "An irate customer shouted at the waiter because his order took an hour."
+			},
+			{
+				"word": "scapegoat",
+				"partOfSpeech": "noun",
+				"definition": "A person blamed for something bad that others did or caused.",
+				"example": "When the sales numbers dropped, the manager made the newest employee the scapegoat."
+			},
+			{
+				"word": "repercussion",
+				"partOfSpeech": "noun",
+				"definition": "An unexpected, usually bad, result that happens some time after an action or event.",
+				"example": "One repercussion of skipping breakfast every day was that I kept getting headaches at work."
+			},
+			{
+				"word": "dismissal",
+				"partOfSpeech": "noun",
+				"definition": "The act of removing someone from their job; being fired.",
+				"example": "His dismissal came after he was caught selling company data online."
+			},
+			{
+				"word": "sermon",
+				"partOfSpeech": "noun",
+				"definition": "A talk on a religious or moral subject, or a long lecture about how to behave.",
+				"example": "I got a full sermon from my dad about saving money after I bought a new phone."
+			},
+			{
+				"word": "ill at ease",
+				"partOfSpeech": "idiom",
+				"definition": "Feeling uncomfortable, nervous, or worried.",
+				"example": "I felt ill at ease at the wedding because I didn't know anyone there."
+			},
+			{
+				"word": "precursor",
+				"partOfSpeech": "noun",
+				"definition": "Something that comes before another thing and leads to its development.",
+				"example": "Text messages were the precursor to the chat apps we use every day now."
+			},
+			{
+				"word": "devoted",
+				"partOfSpeech": "adjective",
+				"definition": "Very loyal and loving toward someone or something.",
+				"example": "My devoted grandmother calls every Sunday to ask if I have eaten enough."
+			},
+			{
+				"word": "clasp",
+				"partOfSpeech": "verb",
+				"definition": "To hold something tightly with your hand or arms.",
+				"example": "Kids should clasp their parent's hand when crossing a busy street."
+			},
+			{
+				"word": "conspicuous",
+				"partOfSpeech": "adjective",
+				"definition": "Very easy to see or notice; standing out clearly.",
+				"example": "Wearing a bright yellow jacket made him conspicuous in the crowded train station."
+			},
+			{
+				"word": "county",
+				"partOfSpeech": "noun",
+				"definition": "A local area or district with its own government in some countries.",
+				"example": "The county opened a new public library with free Wi-Fi for students."
+			},
+			{
+				"word": "slovenly",
+				"partOfSpeech": "adjective",
+				"definition": "Messy, dirty, and careless in appearance or habits.",
+				"example": "His slovenly desk, covered in old food wrappers, made a bad impression on the new boss."
+			},
+			{
+				"word": "sluggish",
+				"partOfSpeech": "adjective",
+				"definition": "Moving or working slowly, with little energy.",
+				"example": "I always feel sluggish after eating a huge lunch at the office."
+			},
+			{
+				"word": "wade",
+				"partOfSpeech": "verb",
+				"definition": "To walk through water or mud, or to cross it on foot.",
+				"example": "After the heavy rain, we had to wade through the flooded street to reach the bus stop."
+			},
+			{
+				"word": "keen",
+				"partOfSpeech": "adjective",
+				"definition": "Sharp and quick, especially of the senses or mind.",
+				"example": "With her keen eye for detail, she spotted the typo in the contract right away."
+			},
+			{
+				"word": "clam",
+				"partOfSpeech": "noun",
+				"definition": "A person who is very quiet and refuses to share information.",
+				"example": "My brother is a total clam when Mom asks where he went last night."
+			},
+			{
+				"word": "despondency",
+				"partOfSpeech": "noun",
+				"definition": "A state of deep sadness and loss of hope.",
+				"example": "After failing the driving test twice, he sank into despondency for a few days."
+			},
+			{
+				"word": "adamantine",
+				"partOfSpeech": "adjective",
+				"definition": "Extremely hard and unbreakable; refusing to change one's mind.",
+				"example": "My dad has an adamantine rule that nobody uses phones at the dinner table."
+			},
+			{
+				"word": "coquette",
+				"partOfSpeech": "noun",
+				"definition": "A woman who flirts playfully to attract attention without serious intentions.",
+				"example": "At the party she played the coquette, flirting with everyone but leaving alone."
+			},
+			{
+				"word": "poultry",
+				"partOfSpeech": "noun",
+				"definition": "Birds such as chickens, ducks, and turkeys kept for meat or eggs.",
+				"example": "Poultry prices went up at the market, so we cooked tofu instead of chicken this week."
+			},
+			{
+				"word": "expenditure",
+				"partOfSpeech": "noun",
+				"definition": "The amount of money spent, or the act of spending it.",
+				"example": "I track every expenditure in an app so I know where my salary goes."
+			},
+			{
+				"word": "patron",
+				"partOfSpeech": "noun",
+				"definition": "A person who supports or protects someone, often with money; also a regular customer.",
+				"example": "A wealthy patron paid for the young artist's first exhibition in Jakarta."
+			},
+			{
+				"word": "skid",
+				"partOfSpeech": "verb",
+				"definition": "To slide sideways or forward without control, especially on a slippery road.",
+				"example": "Ride slowly when it rains, or your motorbike might skid on the wet road."
+			},
+			{
+				"word": "uncouth",
+				"partOfSpeech": "adjective",
+				"definition": "Rude and lacking good manners.",
+				"example": "Talking loudly on the phone during the movie was really uncouth."
+			},
+			{
+				"word": "fouled up",
+				"partOfSpeech": "phrasal verb",
+				"definition": "Made a mess of something or ruined it through mistakes.",
+				"example": "The airline fouled up our booking, so we waited six hours for another flight."
+			},
+			{
+				"word": "piling up",
+				"partOfSpeech": "phrasal verb",
+				"definition": "Increasing in amount and collecting in a large heap.",
+				"example": "Dirty dishes kept piling up in the sink while everyone was busy with exams."
+			},
+			{
+				"word": "broken-down",
+				"partOfSpeech": "adjective",
+				"definition": "Old, damaged, and no longer working properly.",
+				"example": "We pushed the broken-down car to the side of the road and called a mechanic."
+			},
+			{
+				"word": "vacant",
+				"partOfSpeech": "adjective",
+				"definition": "Empty; not filled, used, or occupied.",
+				"example": "The seat next to me on the bus was vacant, so I put my bag there."
+			},
+			{
+				"word": "attaining",
+				"partOfSpeech": "verb",
+				"definition": "Reaching or achieving something, usually after effort.",
+				"example": "Attaining a perfect score on the TOEFL took her months of daily practice."
+			},
+			{
+				"word": "fringe",
+				"partOfSpeech": "noun",
+				"definition": "The outer edge of an area or group.",
+				"example": "They rented a cheaper house on the fringe of the city and commute by train."
+			},
+			{
+				"word": "slump",
+				"partOfSpeech": "noun",
+				"definition": "A sudden fall in value, activity, or performance.",
+				"example": "Online sales hit a slump after the holiday season ended."
+			},
+			{
+				"word": "meddler",
+				"partOfSpeech": "noun",
+				"definition": "A person who interferes in other people's business without being asked.",
+				"example": "Our neighbor is such a meddler; she always asks why I come home so late."
+			},
+			{
+				"word": "petty",
+				"partOfSpeech": "adjective",
+				"definition": "Small and unimportant, or caring too much about small things in a mean way.",
+				"example": "They stopped talking for a week over a petty argument about who paid for parking."
+			},
+			{
+				"word": "sought-after",
+				"partOfSpeech": "adjective",
+				"definition": "Wanted or desired by many people.",
+				"example": "Data analysts are very sought-after, so she got three job offers in one month."
+			},
+			{
+				"word": "flunk",
+				"partOfSpeech": "verb",
+				"definition": "To fail an exam, course, or test.",
+				"example": "If you don't start studying tonight, you might flunk tomorrow's math quiz."
+			},
+			{
+				"word": "truce",
+				"partOfSpeech": "noun",
+				"definition": "An agreement to stop fighting or arguing, at least for a while.",
+				"example": "My sister and I called a truce so we could plan Mom's birthday together."
+			},
+			{
+				"word": "settled",
+				"partOfSpeech": "adjective",
+				"definition": "Stable and calm, with a steady way of life.",
+				"example": "After years of moving between cities, they finally feel settled in their new home."
+			},
+			{
+				"word": "reprimanding",
+				"partOfSpeech": "verb",
+				"definition": "Telling someone off formally or sharply for doing something wrong.",
+				"example": "The supervisor was reprimanding a staff member for arriving late three days in a row."
+			},
+			{
+				"word": "squandered",
+				"partOfSpeech": "verb",
+				"definition": "Wasted money, time, or chances in a foolish way.",
+				"example": "He squandered his whole bonus on online games in just two weeks."
+			},
+			{
+				"word": "impediment",
+				"partOfSpeech": "noun",
+				"definition": "Something that blocks progress or makes it difficult.",
+				"example": "The lack of a laptop was the biggest impediment to her online classes."
+			},
+			{
+				"word": "stupe",
+				"partOfSpeech": "noun",
+				"definition": "An informal, rude word for a stupid person.",
+				"example": "Don't be a stupe; charge your phone before the long road trip."
+			},
+			{
+				"word": "fallacy",
+				"partOfSpeech": "noun",
+				"definition": "A false belief or an idea based on wrong reasoning.",
+				"example": "It's a fallacy that expensive skincare always works better than cheap products."
+			},
+			{
+				"word": "bewildered",
+				"partOfSpeech": "adjective",
+				"definition": "Very confused and unsure what to do.",
+				"example": "My grandpa looked bewildered when the self-checkout machine kept beeping at him."
+			},
+			{
+				"word": "oddball",
+				"partOfSpeech": "noun",
+				"definition": "A person who behaves in a strange or unusual way.",
+				"example": "Everyone called him an oddball for wearing a raincoat on sunny days, but he never got wet."
+			},
+			{
+				"word": "tabulated",
+				"partOfSpeech": "verb",
+				"definition": "Arranged information or numbers in a table or list.",
+				"example": "She tabulated our monthly expenses in a spreadsheet to see where we overspend."
+			},
+			{
+				"word": "barely get by",
+				"partOfSpeech": "idiom",
+				"definition": "To have only just enough money or resources to survive.",
+				"example": "With rent going up, many students barely get by on their part-time salaries."
+			},
+			{
+				"word": "deviate",
+				"partOfSpeech": "verb",
+				"definition": "To move away from a plan, rule, or usual path.",
+				"example": "Try not to deviate from your budget, even when there's a big online sale."
+			},
+			{
+				"word": "undertaking",
+				"partOfSpeech": "noun",
+				"definition": "A task, project, or job that someone takes on, often a big one.",
+				"example": "Renovating the whole kitchen by ourselves was a huge undertaking."
+			},
+			{
+				"word": "apt",
+				"partOfSpeech": "adjective",
+				"definition": "Suitable or fitting; also likely to do something.",
+				"example": "My phone is apt to freeze when I open too many apps at once."
+			},
+			{
+				"word": "reeled off",
+				"partOfSpeech": "phrasal verb",
+				"definition": "Said a long list of things quickly and easily.",
+				"example": "The waiter reeled off ten specials without looking at any notes."
+			},
+			{
+				"word": "realtor",
+				"partOfSpeech": "noun",
+				"definition": "A person whose job is selling or renting houses and land for others.",
+				"example": "Our realtor showed us five apartments in one afternoon."
+			},
+			{
+				"word": "luncheon",
+				"partOfSpeech": "noun",
+				"definition": "A formal lunch, often held for a meeting or special event.",
+				"example": "The company held a luncheon to welcome the new director."
+			},
+			{
+				"word": "mortgage",
+				"partOfSpeech": "noun",
+				"definition": "A loan from a bank to buy a house, paid back over many years.",
+				"example": "They pay their mortgage every month, and the house will be fully theirs in fifteen years."
+			},
+			{
+				"word": "bricklayer",
+				"partOfSpeech": "noun",
+				"definition": "A worker who builds walls and buildings with bricks.",
+				"example": "The bricklayer finished the new garden wall in just two days."
+			},
+			{
+				"word": "propel",
+				"partOfSpeech": "verb",
+				"definition": "To push or drive something or someone forward.",
+				"example": "One viral video can propel a small bakery into fame overnight."
+			},
+			{
+				"word": "wager",
+				"partOfSpeech": "noun",
+				"definition": "An amount of money or something risked on the result of an event; a bet.",
+				"example": "My friend made a wager that I couldn't go a week without social media."
+			},
+			{
+				"word": "foreman",
+				"partOfSpeech": "noun",
+				"definition": "A worker who leads and supervises a group of other workers, especially on a building site.",
+				"example": "The foreman told the crew to stop working on the roof until the rain passed."
+			},
+			{
+				"word": "point blank",
+				"partOfSpeech": "adverb",
+				"definition": "In a very direct and blunt way, without explaining or softening it.",
+				"example": "When I asked for a raise, my manager refused point blank without even checking my numbers."
+			},
+			{
+				"word": "payroll",
+				"partOfSpeech": "noun",
+				"definition": "A list of a company's employees and the amount of money each is paid.",
+				"example": "The startup had to cut ten people from the payroll after sales dropped this quarter."
+			},
+			{
+				"word": "pep talk",
+				"partOfSpeech": "noun",
+				"definition": "A short speech meant to make someone feel more confident or excited.",
+				"example": "Before my job interview, my sister gave me a quick pep talk over the phone."
+			},
+			{
+				"word": "dread",
+				"partOfSpeech": "verb",
+				"definition": "To feel strong fear or worry about something that is going to happen.",
+				"example": "I dread Monday mornings because my inbox is always full of urgent emails."
+			},
+			{
+				"word": "interjected",
+				"partOfSpeech": "verb",
+				"definition": "Said something suddenly while another person was speaking.",
+				"example": "While Dad was explaining the bill, my little brother interjected that he was hungry."
+			},
+			{
+				"word": "multitude",
+				"partOfSpeech": "noun",
+				"definition": "A very large number of people or things.",
+				"example": "This phone app offers a multitude of features, but I only use the alarm."
+			},
+			{
+				"word": "dead end",
+				"partOfSpeech": "noun",
+				"definition": "A road with no way out, or a situation where no progress is possible.",
+				"example": "After three years with no promotion, Rina felt her job was a dead end."
+			},
+			{
+				"word": "rugged",
+				"partOfSpeech": "adjective",
+				"definition": "Rough, hard, and tough to deal with or travel through.",
+				"example": "We needed a strong car to drive up the rugged road to my grandmother's village."
+			},
+			{
+				"word": "deride",
+				"partOfSpeech": "verb",
+				"definition": "To laugh at someone or something in a mocking, disrespectful way.",
+				"example": "Some classmates deride anyone who studies hard, but good grades pay off later."
+			},
+			{
+				"word": "chumps",
+				"partOfSpeech": "noun",
+				"definition": "Foolish people who are easily tricked or taken advantage of.",
+				"example": "Those online sellers treat buyers like chumps, charging double for fake sneakers."
+			},
+			{
+				"word": "jeer",
+				"partOfSpeech": "verb",
+				"definition": "To shout rude, mocking remarks at someone.",
+				"example": "Fans began to jeer when the referee gave the home team a red card."
+			},
+			{
+				"word": "proverbial",
+				"partOfSpeech": "adjective",
+				"definition": "Well known and often talked about, as if it were in a common saying.",
+				"example": "Finding a cheap apartment near the office is like the proverbial needle in a haystack."
+			},
+			{
+				"word": "quack",
+				"partOfSpeech": "noun",
+				"definition": "A person who falsely claims to have medical skill and sells fake cures.",
+				"example": "My aunt paid a quack for herbal pills that did nothing for her back pain."
+			},
+			{
+				"word": "dreary",
+				"partOfSpeech": "adjective",
+				"definition": "Dull, gloomy, and boring, making you feel sad.",
+				"example": "The office felt so dreary on rainy days that everyone left early."
+			},
+			{
+				"word": "clientele",
+				"partOfSpeech": "noun",
+				"definition": "The regular customers of a shop, business, or professional.",
+				"example": "The new coffee shop built a loyal clientele of students who study there every evening."
+			},
+			{
+				"word": "penny wise pound foolish",
+				"partOfSpeech": "idiom",
+				"definition": "Careful about saving small amounts of money but careless with large amounts.",
+				"example": "Skipping car servicing to save a little cash is penny wise pound foolish when the engine breaks."
+			},
+			{
+				"word": "down-at-heel",
+				"partOfSpeech": "adjective",
+				"definition": "Looking shabby or in poor condition because of having little money.",
+				"example": "The once-busy mall now looks down-at-heel, with empty shops and broken escalators."
+			},
+			{
+				"word": "despise",
+				"partOfSpeech": "verb",
+				"definition": "To feel strong dislike or disrespect for someone or something.",
+				"example": "I despise people who cut the line at the bank and act like nothing happened."
+			},
+			{
+				"word": "plunge",
+				"partOfSpeech": "verb",
+				"definition": "To jump, dive, or fall suddenly into something.",
+				"example": "On hot afternoons the kids plunge into the pool as soon as they get home."
+			},
+			{
+				"word": "hog",
+				"partOfSpeech": "verb",
+				"definition": "To take or keep too much of something for yourself.",
+				"example": "My roommate tends to hog the bathroom for an hour every morning."
+			},
+			{
+				"word": "preoccupied with",
+				"partOfSpeech": "phrase",
+				"definition": "Thinking about something so much that you pay little attention to anything else.",
+				"example": "He was so preoccupied with his phone that he missed his bus stop."
+			},
+			{
+				"word": "had the gall to ask me",
+				"partOfSpeech": "phrase",
+				"definition": "Was rude or bold enough to make a request that was not appropriate.",
+				"example": "My coworker never repaid me, yet he had the gall to ask me for another loan."
+			},
+			{
+				"word": "contempt",
+				"partOfSpeech": "noun",
+				"definition": "A feeling that someone or something is worthless and deserves no respect.",
+				"example": "She looked at the messy kitchen with contempt after her roommates ignored the chore chart."
+			},
+			{
+				"word": "right off the bat",
+				"partOfSpeech": "idiom",
+				"definition": "Immediately, at the very beginning, without delay.",
+				"example": "The new hire asked about remote work right off the bat during her first meeting."
+			},
+			{
+				"word": "courtesy",
+				"partOfSpeech": "noun",
+				"definition": "Polite and respectful behavior toward other people.",
+				"example": "It's a simple courtesy to reply to messages, even if the answer is no."
+			},
+			{
+				"word": "setback",
+				"partOfSpeech": "noun",
+				"definition": "Something that slows progress or makes a situation worse for a while.",
+				"example": "Losing my laptop the week before exams was a big setback in my study plan."
+			},
+			{
+				"word": "stipulation",
+				"partOfSpeech": "noun",
+				"definition": "A condition or rule that must be met as part of an agreement.",
+				"example": "The landlord rented us the flat with one stipulation: no pets allowed."
+			},
+			{
+				"word": "lest",
+				"partOfSpeech": "adverb",
+				"definition": "In order to prevent something from happening; for fear that.",
+				"example": "I saved the file twice lest the old computer crash again."
+			},
+			{
+				"word": "cold to the idea",
+				"partOfSpeech": "idiom",
+				"definition": "Not interested in or enthusiastic about a suggestion or plan.",
+				"example": "Mom was cold to the idea of a road trip during the holiday traffic."
+			},
+			{
+				"word": "confinement",
+				"partOfSpeech": "noun",
+				"definition": "The state of being kept in a closed or limited space.",
+				"example": "After two weeks of confinement at home with flu, I was desperate to go outside."
+			},
+			{
+				"word": "venture",
+				"partOfSpeech": "verb",
+				"definition": "To dare to go somewhere or do something risky or unpleasant.",
+				"example": "Few people venture onto the highway during the Friday evening rush hour."
+			},
+			{
+				"word": "detour",
+				"partOfSpeech": "noun",
+				"definition": "A longer route taken to avoid a problem or to visit a place on the way.",
+				"example": "Road works forced us to take a detour, so I arrived at school late."
+			},
+			{
+				"word": "shun",
+				"partOfSpeech": "verb",
+				"definition": "To deliberately avoid or stay away from someone or something.",
+				"example": "Since starting her diet, Maya tries to shun sugary drinks at lunch."
+			},
+			{
+				"word": "cruise",
+				"partOfSpeech": "verb",
+				"definition": "To travel slowly and easily for pleasure, without a fixed destination.",
+				"example": "On Sunday nights we like to cruise around the city with the windows down."
+			},
+			{
+				"word": "hide the light under a bushel",
+				"partOfSpeech": "idiom",
+				"definition": "To keep your talents, ideas, or successes hidden from other people.",
+				"example": "You sing beautifully, so don't hide the light under a bushel; join the office talent show."
+			},
+			{
+				"word": "took the bull by the horns",
+				"partOfSpeech": "idiom",
+				"definition": "Dealt with a difficult situation directly and confidently.",
+				"example": "Tired of the late payments, Andi took the bull by the horns and called the client himself."
+			},
+			{
+				"word": "crusader",
+				"partOfSpeech": "noun",
+				"definition": "A person who campaigns strongly for social, political, or moral change.",
+				"example": "My neighbor is a crusader for recycling and teaches everyone how to sort their trash."
+			},
+			{
+				"word": "eager beaver",
+				"partOfSpeech": "idiom",
+				"definition": "A very enthusiastic person who works extremely hard, sometimes too hard.",
+				"example": "The new intern is an eager beaver who arrives an hour before everyone else."
+			},
+			{
+				"word": "pronto",
+				"partOfSpeech": "adverb",
+				"definition": "Quickly and immediately, right now.",
+				"example": "The boss wants the sales report on her desk pronto, so let's finish it now."
+			},
+			{
+				"word": "gutter",
+				"partOfSpeech": "noun",
+				"definition": "A channel at the side of a road or roof that carries away rainwater.",
+				"example": "My phone slipped out of my pocket and landed right in the gutter."
+			},
+			{
+				"word": "skid row",
+				"partOfSpeech": "noun",
+				"definition": "A poor, run-down part of a city where homeless or struggling people often live.",
+				"example": "He lost his job and his savings and feared he would end up on skid row."
+			},
+			{
+				"word": "intangible",
+				"partOfSpeech": "adjective",
+				"definition": "Not physical and unable to be touched, though still real or valuable.",
+				"example": "A good team spirit is intangible, but it makes coming to work so much easier."
+			},
+			{
+				"word": "pounded",
+				"partOfSpeech": "verb",
+				"definition": "Hit something hard and repeatedly.",
+				"example": "The neighbor pounded on our door at midnight because our music was too loud."
+			},
+			{
+				"word": "probe",
+				"partOfSpeech": "verb",
+				"definition": "To examine something closely, using the hands or a tool.",
+				"example": "The dentist used a small tool to probe my tooth for any cavities."
+			},
+			{
+				"word": "salvage",
+				"partOfSpeech": "verb",
+				"definition": "To save something from loss, damage, or failure.",
+				"example": "The technician managed to salvage most of my photos from the broken phone."
+			},
+			{
+				"word": "belligerent",
+				"partOfSpeech": "adjective",
+				"definition": "Hostile and aggressive, ready to fight or argue.",
+				"example": "The belligerent customer shouted at the cashier over a ten-cent price difference."
+			},
+			{
+				"word": "flunking",
+				"partOfSpeech": "verb",
+				"definition": "Failing a test, exam, or class.",
+				"example": "Jake is flunking math because he keeps skipping homework to play games."
+			},
+			{
+				"word": "singed",
+				"partOfSpeech": "verb",
+				"definition": "Burned slightly on the surface or edges.",
+				"example": "I singed my eyebrows a little when I lit the gas stove too close."
+			},
+			{
+				"word": "longed",
+				"partOfSpeech": "verb",
+				"definition": "Wanted something very much, often for a long time.",
+				"example": "After months of overtime, she longed for a quiet weekend at the beach."
+			},
+			{
+				"word": "verdict",
+				"partOfSpeech": "noun",
+				"definition": "An official decision made by a judge or jury in a court case.",
+				"example": "The whole family waited nervously outside the courtroom for the verdict."
+			},
+			{
+				"word": "coddle",
+				"partOfSpeech": "verb",
+				"definition": "To treat someone too kindly and protectively, spoiling them.",
+				"example": "Grandparents often coddle the kids with snacks and let them stay up late."
+			},
+			{
+				"word": "imply",
+				"partOfSpeech": "verb",
+				"definition": "To suggest something without saying it directly.",
+				"example": "Are you trying to imply that I ate the last slice of pizza?"
+			},
+			{
+				"word": "hit a snag",
+				"partOfSpeech": "idiom",
+				"definition": "To run into an unexpected problem or obstacle.",
+				"example": "Our moving plans hit a snag when the truck broke down on the way."
+			},
+			{
+				"word": "gauge",
+				"partOfSpeech": "verb",
+				"definition": "To measure or judge the amount, level, or feeling of something.",
+				"example": "Teachers use quick quizzes to gauge how well students understand the lesson."
+			},
+			{
+				"word": "jarred",
+				"partOfSpeech": "verb",
+				"definition": "Shook or startled suddenly in an unpleasant way.",
+				"example": "The loud alarm jarred me awake at five in the morning."
+			},
+			{
+				"word": "dubious",
+				"partOfSpeech": "adjective",
+				"definition": "Doubtful or suspicious; not to be fully trusted.",
+				"example": "I felt dubious about the online job offer that promised big money for little work."
+			},
+			{
+				"word": "excerpt",
+				"partOfSpeech": "noun",
+				"definition": "A short part taken from a longer text, film, or piece of music.",
+				"example": "The teacher shared an excerpt from a news article to start the class discussion."
+			},
+			{
+				"word": "sheer",
+				"partOfSpeech": "adjective",
+				"definition": "Nothing but; complete and total, used for emphasis.",
+				"example": "She passed the driving test through sheer practice, driving every evening for a month."
+			},
+			{
+				"word": "entrenched",
+				"partOfSpeech": "adjective",
+				"definition": "Firmly fixed and very hard to change.",
+				"example": "Checking social media first thing in the morning has become an entrenched habit for me."
+			},
+			{
+				"word": "flounder",
+				"partOfSpeech": "verb",
+				"definition": "To struggle or have great difficulty, often without knowing what to do.",
+				"example": "New employees often flounder in their first week until someone explains the system."
+			},
+			{
+				"word": "echelon",
+				"partOfSpeech": "noun",
+				"definition": "A level or rank within an organization or society.",
+				"example": "Decisions about bonuses are made in the top echelon of the company."
+			},
+			{
+				"word": "bogged down",
+				"partOfSpeech": "phrasal verb",
+				"definition": "Stuck and unable to make progress because of too many problems or details.",
+				"example": "Our meeting got bogged down in small details, so we never decided anything."
+			},
+			{
+				"word": "adhere",
+				"partOfSpeech": "verb",
+				"definition": "To follow a rule, plan, or belief closely; also to stick firmly.",
+				"example": "All drivers must adhere to the speed limit near the school."
+			},
+			{
+				"word": "longevity",
+				"partOfSpeech": "noun",
+				"definition": "Long life, or the ability to last for a long time.",
+				"example": "Regular exercise and good sleep may help increase your longevity."
+			},
+			{
+				"word": "commencement",
+				"partOfSpeech": "noun",
+				"definition": "The beginning or start of something.",
+				"example": "Please switch off your phones before the commencement of the exam."
+			},
+			{
+				"word": "plodding",
+				"partOfSpeech": "adjective",
+				"definition": "Slow, steady, and dull, without excitement.",
+				"example": "The movie had a plodding first hour, and half of us fell asleep."
+			},
+			{
+				"word": "rammed",
+				"partOfSpeech": "verb",
+				"definition": "Forced or pushed something hard into a place.",
+				"example": "He rammed all his clothes into the suitcase and sat on it to close it."
+			},
+			{
+				"word": "hobble",
+				"partOfSpeech": "verb",
+				"definition": "To walk with difficulty, usually because of pain or injury.",
+				"example": "After twisting my ankle at futsal, I had to hobble to the car."
+			},
+			{
+				"word": "relinquished",
+				"partOfSpeech": "verb",
+				"definition": "Gave up something willingly, such as control, a right, or a position.",
+				"example": "After the scandal, the manager relinquished her role as team leader."
+			},
+			{
+				"word": "undertake",
+				"partOfSpeech": "verb",
+				"definition": "To accept and begin a task or responsibility.",
+				"example": "I agreed to undertake the office move, so I'm packing boxes all week."
+			},
+			{
+				"word": "insignificant",
+				"partOfSpeech": "adjective",
+				"definition": "Too small or unimportant to matter.",
+				"example": "The price difference was insignificant, so I bought the phone from the nearer shop."
+			},
+			{
+				"word": "phonies",
+				"partOfSpeech": "noun",
+				"definition": "People who pretend to be something they are not; fakes.",
+				"example": "Some influencers are phonies who buy followers and rent luxury cars for photos."
+			},
+			{
+				"word": "stride",
+				"partOfSpeech": "verb",
+				"definition": "To walk or step over something with one long step.",
+				"example": "Watch me stride over that puddle so my new shoes stay dry."
+			},
+			{
+				"word": "stash",
+				"partOfSpeech": "verb",
+				"definition": "To store something safely and secretly in a hidden place.",
+				"example": "I stash some emergency cash in my phone case in case my card fails."
+			},
+			{
+				"word": "uppity",
+				"partOfSpeech": "adjective",
+				"definition": "Acting as if you are more important than others; arrogant.",
+				"example": "After his promotion, he got a bit uppity and stopped eating lunch with us."
+			},
+			{
+				"word": "overdue",
+				"partOfSpeech": "adjective",
+				"definition": "Late; not done, paid, or returned by the expected time.",
+				"example": "My electricity bill is overdue, so I need to pay it today."
+			},
+			{
+				"word": "aptitude",
+				"partOfSpeech": "noun",
+				"definition": "A natural ability or talent for doing something.",
+				"example": "My nephew has an aptitude for computers and fixed our Wi-Fi in minutes."
+			},
+			{
+				"word": "magnificently",
+				"partOfSpeech": "adverb",
+				"definition": "In an excellent, very skillful, or impressive way.",
+				"example": "The team handled the angry customers magnificently during the system outage."
+			},
+			{
+				"word": "hit or miss",
+				"partOfSpeech": "idiom",
+				"definition": "Sometimes good and sometimes bad, because it is not planned or reliable.",
+				"example": "Food delivery in our area is hit or miss; sometimes it's hot, sometimes cold."
+			},
+			{
+				"word": "upholstery",
+				"partOfSpeech": "noun",
+				"definition": "The soft padding and fabric covering on sofas, chairs, or car seats.",
+				"example": "The cat scratched the sofa upholstery, so we need to replace the fabric."
+			},
+			{
+				"word": "ceased to be",
+				"partOfSpeech": "phrase",
+				"definition": "Stopped being something; was no longer.",
+				"example": "Once everyone started using phones, the old landline ceased to be useful in our house."
+			},
+			{
+				"word": "commotion",
+				"partOfSpeech": "noun",
+				"definition": "A sudden noisy disturbance or confusion.",
+				"example": "There was a commotion at the mall when a famous singer suddenly appeared."
+			},
+			{
+				"word": "lacquer",
+				"partOfSpeech": "noun",
+				"definition": "A clear or colored liquid coating that dries hard and shiny on wood or metal.",
+				"example": "Dad put a coat of lacquer on the old wooden table to make it shine."
+			},
+			{
+				"word": "superintendent",
+				"partOfSpeech": "noun",
+				"definition": "A person who manages or supervises a building, organization, or work.",
+				"example": "Call the building superintendent if the elevator stops working again."
+			},
+			{
+				"word": "stupor",
+				"partOfSpeech": "noun",
+				"definition": "A state of being nearly unconscious or unable to think clearly.",
+				"example": "After the night shift, I sat in a stupor on the train and missed my station."
+			},
+			{
+				"word": "frantic",
+				"partOfSpeech": "adjective",
+				"definition": "Wild with worry, fear, or hurry; panicked.",
+				"example": "I made a frantic search for my passport an hour before the flight."
+			},
+			{
+				"word": "staggering",
+				"partOfSpeech": "adjective",
+				"definition": "So large or surprising that it is shocking.",
+				"example": "The hospital bill was a staggering amount, much more than we expected."
+			},
+			{
+				"word": "meek",
+				"partOfSpeech": "adjective",
+				"definition": "Quiet, gentle, and likely to do what others say without arguing.",
+				"example": "The meek new student never complained when others took her seat."
+			},
+			{
+				"word": "ponder",
+				"partOfSpeech": "verb",
+				"definition": "To think carefully about something for a while before deciding.",
+				"example": "I need to ponder the job offer before I tell them yes or no."
+			},
+			{
+				"word": "down a peg or two",
+				"partOfSpeech": "idiom",
+				"definition": "Used of making an arrogant person realize they are less important than they think.",
+				"example": "Losing the chess match to a ten-year-old took my cocky cousin down a peg or two."
+			},
+			{
+				"word": "delinquent",
+				"partOfSpeech": "adjective",
+				"definition": "Behaving badly or breaking rules, especially said of young people.",
+				"example": "The delinquent teens were caught spraying graffiti on the school wall."
+			},
+			{
+				"word": "pent up",
+				"partOfSpeech": "adjective",
+				"definition": "Held back or kept inside for a long time, especially emotions.",
+				"example": "After a stressful week, she released her pent up anger at the gym."
+			},
+			{
+				"word": "ingenuity",
+				"partOfSpeech": "noun",
+				"definition": "Cleverness and creativity in solving problems or inventing things.",
+				"example": "With a little ingenuity, he turned an old bottle into a phone stand."
+			},
+			{
+				"word": "pupils",
+				"partOfSpeech": "noun",
+				"definition": "Students, especially children, who are taught at a school.",
+				"example": "The pupils lined up quietly before entering the classroom for the exam."
+			},
+			{
+				"word": "lackadaisical",
+				"partOfSpeech": "adjective",
+				"definition": "Lacking energy or enthusiasm; lazy and careless.",
+				"example": "His lackadaisical attitude toward deadlines annoyed the whole project team."
+			},
+			{
+				"word": "confer",
+				"partOfSpeech": "verb",
+				"definition": "To discuss something with others in order to make a decision.",
+				"example": "Let me confer with my partner before we sign the rental contract."
+			},
+			{
+				"word": "prowling",
+				"partOfSpeech": "verb",
+				"definition": "Moving around quietly and secretly, often looking for something.",
+				"example": "A stray cat was prowling around our kitchen door looking for leftovers."
+			},
+			{
+				"word": "uncanny",
+				"partOfSpeech": "adjective",
+				"definition": "Strange and mysterious in a way that is hard to explain.",
+				"example": "She has an uncanny ability to call me exactly when I'm thinking about her."
+			},
+			{
+				"word": "reprimanded",
+				"partOfSpeech": "verb",
+				"definition": "Formally or sharply told someone off for doing something wrong.",
+				"example": "The manager reprimanded him for coming to work late three days in a row."
+			}
+		]
+	},
+	{
+		"title": "Think and Grow Rich",
+		"author": "Napoleon Hill",
+		"cards": [
+			{
+				"word": "conceive",
+				"partOfSpeech": "verb",
+				"definition": "To form an idea or picture of something in your mind; to understand or imagine it.",
+				"example": "I can't conceive how my brother saves money when he orders food delivery every night."
+			},
+			{
+				"word": "bound",
+				"partOfSpeech": "verb",
+				"definition": "To jump or run with long, energetic steps.",
+				"example": "Our puppy will bound across the living room the moment he hears the front door open."
+			},
+			{
+				"word": "associated with",
+				"partOfSpeech": "phrase",
+				"definition": "Connected or linked to something or someone in people's minds or in fact.",
+				"example": "Late-night scrolling on your phone is often associated with poor sleep and tired mornings."
+			},
+			{
+				"word": "percolate",
+				"partOfSpeech": "verb",
+				"definition": "To slowly spread or soak through something, such as liquid through a material or an idea through a group.",
+				"example": "It took a few weeks for the new office rules to percolate down to the interns."
+			},
+			{
+				"word": "indebted to",
+				"partOfSpeech": "phrase",
+				"definition": "Feeling deeply grateful to someone because they helped you.",
+				"example": "I'm truly indebted to my aunt for paying my school fees when my parents lost their jobs."
+			},
+			{
+				"word": "abyss",
+				"partOfSpeech": "noun",
+				"definition": "A very deep hole or a hopeless, terrible situation that seems to have no bottom.",
+				"example": "After losing his job and his savings, Raka felt like he was staring into an abyss."
+			},
+			{
+				"word": "meltdown",
+				"partOfSpeech": "noun",
+				"definition": "A sudden disastrous collapse, especially a rapid fall in prices or a total loss of control.",
+				"example": "The crypto meltdown wiped out half of my cousin's savings in a single week."
+			},
+			{
+				"word": "teeter",
+				"partOfSpeech": "verb",
+				"definition": "To move or balance unsteadily, as if about to fall.",
+				"example": "The stack of dirty plates began to teeter when my roommate added one more cup on top."
+			},
+			{
+				"word": "brink",
+				"partOfSpeech": "noun",
+				"definition": "The edge of something, or the point just before something bad or important happens.",
+				"example": "The small cafe near campus was on the brink of closing until students started posting about it online."
+			},
+			{
+				"word": "canny",
+				"partOfSpeech": "adjective",
+				"definition": "Clever and careful, especially with money or practical decisions.",
+				"example": "My canny grandmother always waits for the big online sales before buying anything for the house."
+			},
+			{
+				"word": "merry twinkle",
+				"partOfSpeech": "phrase",
+				"definition": "A friendly, happy, or playful look shining in someone's eyes.",
+				"example": "Dad had a merry twinkle in his eye when he handed me the keys to my first car."
+			},
+			{
+				"word": "stupendous",
+				"partOfSpeech": "adjective",
+				"definition": "Extremely impressive or amazing, often because of great size or quality.",
+				"example": "The view from the top of the new mall's rooftop restaurant was absolutely stupendous."
+			},
+			{
+				"word": "laudatory",
+				"partOfSpeech": "adjective",
+				"definition": "Expressing praise and approval, especially in speech or writing.",
+				"example": "My manager wrote a laudatory review of my work, so I finally got the raise I wanted."
+			},
+			{
+				"word": "deprive",
+				"partOfSpeech": "verb",
+				"definition": "To take something away from someone or prevent them from having it.",
+				"example": "Working night shifts can deprive you of the sleep your body really needs."
+			},
+			{
+				"word": "surmount",
+				"partOfSpeech": "verb",
+				"definition": "To overcome a difficulty or problem successfully.",
+				"example": "She had to surmount a lot of stress and money problems to finish her degree."
+			},
+			{
+				"word": "calling",
+				"partOfSpeech": "noun",
+				"definition": "A strong feeling that you should do a particular job or follow a certain way of life.",
+				"example": "After volunteering at the clinic, Maya realized nursing was her true calling."
+			},
+			{
+				"word": "vocation",
+				"partOfSpeech": "noun",
+				"definition": "A type of work you feel suited to or strongly drawn toward.",
+				"example": "Teaching kids to code feels less like a job and more like a vocation for my friend Dimas."
+			},
+			{
+				"word": "earnest",
+				"partOfSpeech": "adjective",
+				"definition": "Showing sincere and serious feeling or intention.",
+				"example": "He made an earnest promise to his mom that he would stop skipping classes."
+			},
+			{
+				"word": "meager",
+				"partOfSpeech": "adjective",
+				"definition": "Too small in amount or poor in quality; not enough.",
+				"example": "With such a meager salary, I can barely pay rent and buy groceries each month."
+			},
+			{
+				"word": "endeavor",
+				"partOfSpeech": "verb",
+				"definition": "To try very hard to do or achieve something.",
+				"example": "We endeavor to reply to every customer message within one hour, even on weekends."
+			},
+			{
+				"word": "freight train",
+				"partOfSpeech": "noun",
+				"definition": "A train that carries goods instead of passengers.",
+				"example": "We were stuck at the railway crossing for ten minutes while a long freight train passed."
+			},
+			{
+				"word": "tramp",
+				"partOfSpeech": "noun",
+				"definition": "A person with no home or job who travels around on foot, often begging.",
+				"example": "A tramp sat outside the station every morning asking commuters for spare coins."
+			},
+			{
+				"word": "stake",
+				"partOfSpeech": "verb",
+				"definition": "To risk something valuable on the result of an action or decision.",
+				"example": "I wouldn't stake my whole savings on a business idea I saw on social media."
+			},
+			{
+				"word": "subsequent",
+				"partOfSpeech": "adjective",
+				"definition": "Coming after something else in time; following.",
+				"example": "The first interview went well, and the subsequent meeting with the boss went even better."
+			},
+			{
+				"word": "covet",
+				"partOfSpeech": "verb",
+				"definition": "To strongly want something, especially something that belongs to someone else.",
+				"example": "Everyone in the office seems to covet the corner desk next to the big window."
+			},
+			{
+				"word": "remainder",
+				"partOfSpeech": "noun",
+				"definition": "The part that is left over after the rest has been used or taken.",
+				"example": "I paid half of the laptop in cash and will pay the remainder in monthly installments."
+			},
+			{
+				"word": "mow down",
+				"partOfSpeech": "phrasal verb",
+				"definition": "To knock down or destroy many people or things quickly, like cutting grass.",
+				"example": "The city plans to mow down the old market stalls to build a parking lot."
+			},
+			{
+				"word": "sly",
+				"partOfSpeech": "adjective",
+				"definition": "Clever at tricking or deceiving others, often in a secret way.",
+				"example": "The sly seller hid the scratches on the used phone with a cheap screen protector."
+			},
+			{
+				"word": "definite",
+				"partOfSpeech": "adjective",
+				"definition": "Clear and certain, with no doubt or confusion.",
+				"example": "I need a definite answer by Friday so I can book the train tickets."
+			},
+			{
+				"word": "tangible",
+				"partOfSpeech": "adjective",
+				"definition": "Real and able to be touched, seen, or clearly noticed.",
+				"example": "After three months at the gym, I finally saw tangible results in the mirror."
+			},
+			{
+				"word": "intangible",
+				"partOfSpeech": "adjective",
+				"definition": "Not physical and unable to be touched, though still real or valuable.",
+				"example": "A good team spirit is intangible, but it makes coming to work so much easier."
+			},
+			{
+				"word": "transmute",
+				"partOfSpeech": "verb",
+				"definition": "To change something completely into a different form or nature.",
+				"example": "She managed to transmute her anger about the breakup into energy for her new business."
+			},
+			{
+				"word": "counterpart",
+				"partOfSpeech": "noun",
+				"definition": "A person or thing that has the same role or position in a different place or group.",
+				"example": "Our sales manager will meet her counterpart from the Jakarta branch on Monday."
+			},
+			{
+				"word": "pick-and-shovel",
+				"partOfSpeech": "adjective",
+				"definition": "Describing hard, boring, tiring work that requires effort rather than skill.",
+				"example": "Entering hundreds of receipts into a spreadsheet is pick-and-shovel work that nobody wants."
+			},
+			{
+				"word": "fault line",
+				"partOfSpeech": "noun",
+				"definition": "A hidden weakness or division that can cause a problem or split, like a crack in the earth.",
+				"example": "Money became the fault line that slowly broke apart their friendship."
+			},
+			{
+				"word": "keen",
+				"partOfSpeech": "adjective",
+				"definition": "Very sharp or highly developed, especially about the senses.",
+				"example": "My mom has a keen nose and always knows when I've eaten fried food before dinner."
+			},
+			{
+				"word": "budge",
+				"partOfSpeech": "verb",
+				"definition": "To move even a little, or to change your opinion slightly.",
+				"example": "The traffic didn't budge for twenty minutes because of an accident on the highway."
+			},
+			{
+				"word": "sharecropper",
+				"partOfSpeech": "noun",
+				"definition": "A farmer who works someone else's land and pays them with a share of the crop.",
+				"example": "My great-grandfather was a sharecropper who gave half of every rice harvest to the landowner."
+			},
+			{
+				"word": "overt",
+				"partOfSpeech": "adjective",
+				"definition": "Done or shown openly, not secret or hidden.",
+				"example": "There was overt anger in the group chat after the trip was canceled at the last minute."
+			},
+			{
+				"word": "defiance",
+				"partOfSpeech": "noun",
+				"definition": "Open refusal to obey or respect someone or something.",
+				"example": "In defiance of his parents' rules, my little brother played games until 3 a.m."
+			},
+			{
+				"word": "docile",
+				"partOfSpeech": "adjective",
+				"definition": "Quiet and easy to control; willing to follow instructions.",
+				"example": "The new cat is surprisingly docile and lets the kids carry it around the house."
+			},
+			{
+				"word": "musty",
+				"partOfSpeech": "adjective",
+				"definition": "Smelling old, damp, and stale, like a room that has been closed for a long time.",
+				"example": "The rented flat had a musty smell because nobody had opened the windows for months."
+			},
+			{
+				"word": "imponderable",
+				"partOfSpeech": "noun",
+				"definition": "Something whose effects or importance cannot be known or measured.",
+				"example": "Starting a business has many imponderables, like whether customers will actually come back."
+			},
+			{
+				"word": "ponder",
+				"partOfSpeech": "verb",
+				"definition": "To think carefully about something, especially before deciding.",
+				"example": "Take a few days to ponder the job offer before you reply to the recruiter."
+			},
+			{
+				"word": "altogether",
+				"partOfSpeech": "adverb",
+				"definition": "Completely or totally.",
+				"example": "After the third flat tire, I gave up cycling to work altogether."
+			},
+			{
+				"word": "far flung",
+				"partOfSpeech": "adjective",
+				"definition": "Very far away or spread over a very wide area.",
+				"example": "Our family group chat connects relatives in far flung cities from Medan to Sydney."
+			},
+			{
+				"word": "commencement",
+				"partOfSpeech": "noun",
+				"definition": "The beginning of something, or a graduation ceremony where degrees are given.",
+				"example": "My parents flew in from out of town to watch my commencement at the university."
+			},
+			{
+				"word": "enhearted",
+				"partOfSpeech": "adjective",
+				"definition": "Filled with courage, hope, or encouragement.",
+				"example": "After reading all the kind comments on her post, Tari felt enhearted to keep making videos."
+			},
+			{
+				"word": "acted upon",
+				"partOfSpeech": "phrasal verb",
+				"definition": "Followed by action, so that advice, information, or an idea was put into practice.",
+				"example": "The manager finally acted upon our complaints and fixed the broken air conditioner."
+			},
+			{
+				"word": "recoup",
+				"partOfSpeech": "verb",
+				"definition": "To get back money or something you have lost or spent.",
+				"example": "It took me a whole year to recoup the money I lost on that bad investment."
+			},
+			{
+				"word": "menial",
+				"partOfSpeech": "adjective",
+				"definition": "Describing work that is boring, needs little skill, and is often seen as low status.",
+				"example": "During college, he took menial jobs like washing dishes to pay his rent."
+			},
+			{
+				"word": "dismal",
+				"partOfSpeech": "adjective",
+				"definition": "Gloomy and depressing, or very poor in quality or result.",
+				"example": "The team's sales numbers were so dismal this month that the boss called an emergency meeting."
+			},
+			{
+				"word": "scrutinized",
+				"partOfSpeech": "verb",
+				"definition": "Examined something very carefully and in detail.",
+				"example": "The bank scrutinized every page of my documents before approving the loan."
+			},
+			{
+				"word": "scorn",
+				"partOfSpeech": "noun",
+				"definition": "A strong feeling that someone or something is worthless or deserves no respect.",
+				"example": "Some relatives looked at my freelance career with scorn until I bought my own car."
+			},
+			{
+				"word": "manor",
+				"partOfSpeech": "noun",
+				"definition": "A large country house with land, traditionally owned by a wealthy or noble family.",
+				"example": "For our anniversary, we stayed one night in an old manor turned into a hotel."
+			},
+			{
+				"word": "custody",
+				"partOfSpeech": "noun",
+				"definition": "The legal right or duty to care for and protect someone or something.",
+				"example": "After the divorce, the mother got custody of the children during school weeks."
+			},
+			{
+				"word": "scoff",
+				"partOfSpeech": "verb",
+				"definition": "To speak about someone or something in a mocking way that shows no respect.",
+				"example": "My friends used to scoff at my morning runs, but now they want to join me."
+			},
+			{
+				"word": "tribulation",
+				"partOfSpeech": "noun",
+				"definition": "Something that causes great trouble, hardship, or suffering.",
+				"example": "Moving to a new city alone came with many tribulations, from loneliness to high rent."
+			},
+			{
+				"word": "indelibly",
+				"partOfSpeech": "adverb",
+				"definition": "In a way that cannot be removed, washed away, or forgotten.",
+				"example": "The day my daughter was born is indelibly marked in my memory."
+			},
+			{
+				"word": "lad",
+				"partOfSpeech": "noun",
+				"definition": "A boy or young man.",
+				"example": "The lad at the corner shop always helps my grandma carry her shopping bags."
+			},
+			{
+				"word": "drunkard",
+				"partOfSpeech": "noun",
+				"definition": "A person who is drunk very often.",
+				"example": "The neighbors complained about the drunkard who shouted outside the bar every weekend."
+			},
+			{
+				"word": "illiterate",
+				"partOfSpeech": "adjective",
+				"definition": "Not able to read or write.",
+				"example": "My grandfather was illiterate, so I used to read his text messages out loud to him."
+			},
+			{
+				"word": "in/into the bargain",
+				"partOfSpeech": "idiom",
+				"definition": "In addition to what has already been mentioned; as well.",
+				"example": "The new phone is cheaper, and it has a better camera into the bargain."
+			},
+			{
+				"word": "pluck",
+				"partOfSpeech": "verb",
+				"definition": "To take hold of something and pull it quickly away from where it is.",
+				"example": "She had to pluck her phone out of the puddle before the screen got ruined."
+			},
+			{
+				"word": "thorn",
+				"partOfSpeech": "noun",
+				"definition": "A sharp point on a plant's stem, or something that keeps annoying or troubling you.",
+				"example": "That slow printer has been a thorn in our side ever since the office opened."
+			},
+			{
+				"word": "imprint",
+				"partOfSpeech": "noun",
+				"definition": "A mark or lasting effect left by pressing on something or by an experience.",
+				"example": "Her first boss left a deep imprint on how she manages her own team today."
+			},
+			{
+				"word": "kindle",
+				"partOfSpeech": "verb",
+				"definition": "To light a fire, or to make a feeling or interest start to grow.",
+				"example": "A good teacher can kindle a love of science in students who used to hate it."
+			},
+			{
+				"word": "outwits",
+				"partOfSpeech": "verb",
+				"definition": "Defeats or tricks someone by being cleverer than them.",
+				"example": "My little sister always outwits me in board games, even though she is only nine."
+			},
+			{
+				"word": "secrecy",
+				"partOfSpeech": "noun",
+				"definition": "The act or state of keeping something hidden from others.",
+				"example": "The surprise party was planned in total secrecy through a private group chat."
+			},
+			{
+				"word": "induce",
+				"partOfSpeech": "verb",
+				"definition": "To persuade someone to do something, or to cause something to happen.",
+				"example": "Nothing could induce me to wake up at 5 a.m. on a Sunday."
+			},
+			{
+				"word": "affliction",
+				"partOfSpeech": "noun",
+				"definition": "Something that causes pain, illness, or suffering.",
+				"example": "Back pain is a common affliction for people who sit at a desk all day."
+			},
+			{
+				"word": "receded",
+				"partOfSpeech": "verb",
+				"definition": "Moved back or further away from an earlier position.",
+				"example": "Once the floodwater receded, we started cleaning the mud out of the living room."
+			},
+			{
+				"word": "disfigured",
+				"partOfSpeech": "adjective",
+				"definition": "Having its appearance badly damaged or spoiled.",
+				"example": "The motorbike accident left his arm slightly disfigured, but he recovered well."
+			},
+			{
+				"word": "promptly",
+				"partOfSpeech": "adverb",
+				"definition": "Quickly and without delay; immediately.",
+				"example": "The courier promptly called me when my package arrived at the wrong address."
+			},
+			{
+				"word": "retrospect",
+				"partOfSpeech": "noun",
+				"definition": "A look back at past events, often understanding them better than at the time.",
+				"example": "In retrospect, quitting that toxic job was the best decision I ever made."
+			},
+			{
+				"word": "shinnied",
+				"partOfSpeech": "verb",
+				"definition": "Climbed quickly up or down something by gripping it with the arms and legs.",
+				"example": "My nephew shinnied up the coconut tree in seconds while we all watched nervously."
+			},
+			{
+				"word": "commence",
+				"partOfSpeech": "verb",
+				"definition": "To begin or start.",
+				"example": "The online exam will commence at 9 a.m., so please log in ten minutes early."
+			},
+			{
+				"word": "hunch",
+				"partOfSpeech": "noun",
+				"definition": "A feeling that something is true, without having proof.",
+				"example": "I had a hunch that the cheap online deal was a scam, so I didn't pay."
+			},
+			{
+				"word": "render",
+				"partOfSpeech": "verb",
+				"definition": "To cause someone or something to be in a certain state, or to give or provide something.",
+				"example": "Dropping the laptop in water will render it useless, so keep your drink away from it."
+			},
+			{
+				"word": "gulf",
+				"partOfSpeech": "noun",
+				"definition": "A large gap or difference between people, groups, or ideas.",
+				"example": "There is a huge gulf between what my parents and I think a good career looks like."
+			},
+			{
+				"word": "sacrilege",
+				"partOfSpeech": "noun",
+				"definition": "Disrespect or damage toward something that is considered holy or very important.",
+				"example": "My Italian friend says putting pineapple on pizza is a sacrilege."
+			},
+			{
+				"word": "devious",
+				"partOfSpeech": "adjective",
+				"definition": "Using clever but dishonest or hidden methods to get what you want.",
+				"example": "He used a devious trick to get the last concert ticket before anyone else."
+			},
+			{
+				"word": "superficial",
+				"partOfSpeech": "adjective",
+				"definition": "Only on the surface; not deep, serious, or thorough.",
+				"example": "Their friendship seemed close online, but it was quite superficial in real life."
+			},
+			{
+				"word": "providential",
+				"partOfSpeech": "adjective",
+				"definition": "Happening at a lucky time, as if arranged by fate or luck.",
+				"example": "Bumping into my old classmate at the job fair was providential, because he got me an interview."
+			},
+			{
+				"word": "emaciated",
+				"partOfSpeech": "adjective",
+				"definition": "Extremely thin and weak, usually because of illness or lack of food.",
+				"example": "The stray cat looked emaciated, so my neighbor started leaving food out for it."
+			},
+			{
+				"word": "upheaval",
+				"partOfSpeech": "noun",
+				"definition": "A sudden big change that causes a lot of disorder or disturbance.",
+				"example": "Moving house, changing jobs, and having a baby in one year caused a big upheaval in our lives."
+			},
+			{
+				"word": "divulged",
+				"partOfSpeech": "verb",
+				"definition": "Revealed private or secret information to others.",
+				"example": "My coworker divulged our salary details in the group chat, and the manager was furious."
+			},
+			{
+				"word": "unwavering",
+				"partOfSpeech": "adjective",
+				"definition": "Firm and steady; not changing or becoming weaker.",
+				"example": "Her unwavering support helped me get through my final exams."
+			},
+			{
+				"word": "counterparts",
+				"partOfSpeech": "noun",
+				"definition": "People or things that have the same role or position in a different place or group.",
+				"example": "Our engineers had a video call with their counterparts in the Singapore office."
+			},
+			{
+				"word": "abhor",
+				"partOfSpeech": "verb",
+				"definition": "To hate something very strongly, often finding it disgusting.",
+				"example": "I abhor people who play loud videos on their phones on a quiet train."
+			},
+			{
+				"word": "impulse",
+				"partOfSpeech": "noun",
+				"definition": "A sudden strong wish to do something without thinking first.",
+				"example": "On impulse, I bought a pair of shoes during the midnight flash sale."
+			},
+			{
+				"word": "account",
+				"partOfSpeech": "noun",
+				"definition": "A report or description of an event or experience.",
+				"example": "Each witness gave a different account of how the car accident happened."
+			},
+			{
+				"word": "abode",
+				"partOfSpeech": "noun",
+				"definition": "The place where someone lives; a home.",
+				"example": "Welcome to my humble abode, sorry the kitchen is still a mess."
+			},
+			{
+				"word": "admonished",
+				"partOfSpeech": "verb",
+				"definition": "Warned or scolded someone firmly.",
+				"example": "The teacher admonished the students for using their phones during the test."
+			},
+			{
+				"word": "creed",
+				"partOfSpeech": "noun",
+				"definition": "A set of beliefs or principles, especially religious ones, that guide someone's actions.",
+				"example": "Our hospital treats every patient the same, whatever their race or creed."
+			},
+			{
+				"word": "foregoing",
+				"partOfSpeech": "adjective",
+				"definition": "Just mentioned or stated before.",
+				"example": "Please read the foregoing terms carefully before you sign the rental contract."
+			},
+			{
+				"word": "germinate",
+				"partOfSpeech": "verb",
+				"definition": "To begin to grow, like a seed, or for an idea to start developing.",
+				"example": "The chili seeds on my balcony took about a week to germinate."
+			},
+			{
+				"word": "uncomprehended",
+				"partOfSpeech": "adjective",
+				"definition": "Not understood.",
+				"example": "Half of the lecture went uncomprehended because the professor spoke so fast."
+			},
+			{
+				"word": "teem",
+				"partOfSpeech": "verb",
+				"definition": "To be full of people, animals, or things moving around.",
+				"example": "The night markets teem with families and food stalls every Saturday."
+			},
+			{
+				"word": "baffle",
+				"partOfSpeech": "verb",
+				"definition": "To confuse someone completely.",
+				"example": "The new tax forms baffle my parents every year, so I end up filling them in."
+			},
+			{
+				"word": "snuff out",
+				"partOfSpeech": "phrasal verb",
+				"definition": "To put out a flame, or to suddenly end or destroy something.",
+				"example": "Constant criticism from his boss began to snuff out his passion for the job."
+			},
+			{
+				"word": "tenet",
+				"partOfSpeech": "noun",
+				"definition": "One of the main principles or beliefs of a system, group, or philosophy.",
+				"example": "A basic tenet of saving money is to spend less than you earn."
+			},
+			{
+				"word": "thy",
+				"partOfSpeech": "adjective",
+				"definition": "An old-fashioned word meaning your.",
+				"example": "My grandpa jokingly said, \"Honor thy mother,\" when I forgot to call her on her birthday."
+			},
+			{
+				"word": "hath",
+				"partOfSpeech": "verb",
+				"definition": "An old-fashioned form meaning has.",
+				"example": "My friend posted a dramatic caption: \"Monday hath arrived, and so hath my exhaustion.\""
+			},
+			{
+				"word": "exalt",
+				"partOfSpeech": "verb",
+				"definition": "To praise someone highly or raise them to a higher rank or status.",
+				"example": "Fans online tend to exalt celebrities as if they never make mistakes."
+			},
+			{
+				"word": "exhort",
+				"partOfSpeech": "verb",
+				"definition": "To strongly encourage or urge someone to do something.",
+				"example": "Doctors exhort patients to drink more water and walk at least thirty minutes a day."
+			},
+			{
+				"word": "wield",
+				"partOfSpeech": "verb",
+				"definition": "To hold and use a tool or weapon, or to have and use power.",
+				"example": "Big influencers wield a lot of power over what young people buy."
+			},
+			{
+				"word": "coalesce",
+				"partOfSpeech": "verb",
+				"definition": "To come together to form one group or whole.",
+				"example": "After weeks of brainstorming, our scattered ideas began to coalesce into a real business plan."
+			},
+			{
+				"word": "unison",
+				"partOfSpeech": "noun",
+				"definition": "The state of doing something together at exactly the same time.",
+				"example": "The whole office shouted \"Happy birthday!\" in unison when she walked in."
+			},
+			{
+				"word": "ample",
+				"partOfSpeech": "adjective",
+				"definition": "Enough or more than enough; plenty.",
+				"example": "Leave home early so you have ample time to find parking near the hospital."
+			},
+			{
+				"word": "dispel",
+				"partOfSpeech": "verb",
+				"definition": "To make a doubt, fear, or false belief go away.",
+				"example": "The doctor's clear explanation helped dispel my fears about the surgery."
+			},
+			{
+				"word": "banquet",
+				"partOfSpeech": "noun",
+				"definition": "A large, formal meal for many people, often for a special event.",
+				"example": "The company held a banquet at a fancy hotel to celebrate its tenth anniversary."
+			},
+			{
+				"word": "lavish",
+				"partOfSpeech": "adjective",
+				"definition": "Very rich, expensive, or generous, sometimes more than needed.",
+				"example": "They spent their savings on a lavish wedding and then struggled to pay rent."
+			},
+			{
+				"word": "bestowed",
+				"partOfSpeech": "verb",
+				"definition": "Gave an honor, gift, or right to someone.",
+				"example": "The school bestowed a scholarship on the student with the best grades in the district."
+			},
+			{
+				"word": "stampede",
+				"partOfSpeech": "noun",
+				"definition": "A sudden rush of many animals or people moving in panic or excitement.",
+				"example": "There was a stampede of shoppers when the store opened its doors for the big sale."
+			},
+			{
+				"word": "niceties",
+				"partOfSpeech": "noun",
+				"definition": "Small polite customs and pleasant remarks expected in social situations.",
+				"example": "Let's skip the niceties and talk about why the project is late."
+			},
+			{
+				"word": "recessed",
+				"partOfSpeech": "adjective",
+				"definition": "Set back into a wall or surface, so it is partly hidden.",
+				"example": "We installed recessed lights in the kitchen ceiling to make the room look cleaner."
+			},
+			{
+				"word": "full fledged",
+				"partOfSpeech": "adjective",
+				"definition": "Fully developed or complete, with all the qualities of its type.",
+				"example": "What started as a weekend hobby is now a full fledged online bakery."
+			},
+			{
+				"word": "aggrandizement",
+				"partOfSpeech": "noun",
+				"definition": "An increase in someone's power, wealth, or importance, often in a selfish way.",
+				"example": "Some politicians seem more interested in personal aggrandizement than in helping people."
+			},
+			{
+				"word": "sanctimonious",
+				"partOfSpeech": "adjective",
+				"definition": "Acting as if you are morally better than other people.",
+				"example": "My cousin gets so sanctimonious about his diet that nobody wants to eat lunch with him."
+			},
+			{
+				"word": "delirious",
+				"partOfSpeech": "adjective",
+				"definition": "Confused and not thinking clearly because of illness, or wildly excited.",
+				"example": "With a high fever, my son was delirious and kept talking about his cartoons."
+			},
+			{
+				"word": "crackpots",
+				"partOfSpeech": "noun",
+				"definition": "People with strange, foolish, or crazy ideas.",
+				"example": "The comment section was full of crackpots claiming the moon landing was fake."
+			},
+			{
+				"word": "gigantic",
+				"partOfSpeech": "adjective",
+				"definition": "Extremely large; huge.",
+				"example": "We ordered a gigantic pizza that was big enough for the whole team."
+			},
+			{
+				"word": "picayune",
+				"partOfSpeech": "adjective",
+				"definition": "Small and unimportant; trivial.",
+				"example": "Stop arguing about picayune details and just choose a restaurant already."
+			},
+			{
+				"word": "inference",
+				"partOfSpeech": "noun",
+				"definition": "A conclusion you reach from evidence and reasoning rather than from direct statements.",
+				"example": "My inference from her short replies was that she was still upset with me."
+			},
+			{
+				"word": "piracy",
+				"partOfSpeech": "noun",
+				"definition": "Illegally copying or sharing movies, music, or software, or attacking ships at sea.",
+				"example": "Watching movies on illegal streaming sites is a form of piracy that hurts local filmmakers."
+			},
+			{
+				"word": "infer",
+				"partOfSpeech": "verb",
+				"definition": "To reach a conclusion from evidence or clues rather than from direct statements.",
+				"example": "From all the empty coffee cups on his desk, I infer he worked late again."
+			},
+			{
+				"word": "endowed",
+				"partOfSpeech": "adjective",
+				"definition": "Naturally given or blessed with a good quality or ability.",
+				"example": "My sister is endowed with a great singing voice, but she's too shy to perform."
+			},
+			{
+				"word": "firmament",
+				"partOfSpeech": "noun",
+				"definition": "The sky or heavens, often used in a poetic way.",
+				"example": "Away from the city lights, the firmament above the campsite was full of stars."
+			},
+			{
+				"word": "construed",
+				"partOfSpeech": "verb",
+				"definition": "Understood or interpreted in a particular way.",
+				"example": "My joke in the meeting was construed as criticism of the boss, which was awkward."
+			},
+			{
+				"word": "sown",
+				"partOfSpeech": "verb",
+				"definition": "Planted, like seeds in soil, or started so that something can grow later.",
+				"example": "The seeds of their friendship were sown during a long group project in high school."
+			},
+			{
+				"word": "warrant",
+				"partOfSpeech": "noun",
+				"definition": "An official document from a court that allows police to arrest someone or search a place.",
+				"example": "The police needed a warrant before they could search the suspect's apartment."
+			},
+			{
+				"word": "interim",
+				"partOfSpeech": "noun",
+				"definition": "The time between one event and another; a temporary period.",
+				"example": "My new laptop arrives next week, so in the interim I'm borrowing my sister's old one."
+			},
+			{
+				"word": "earthly",
+				"partOfSpeech": "adjective",
+				"definition": "Relating to life in this world; also used for emphasis, meaning 'at all' or 'possible'.",
+				"example": "There's no earthly reason to pay that much for a plastic phone case."
+			},
+			{
+				"word": "aggregate",
+				"partOfSpeech": "noun",
+				"definition": "A total or whole formed by combining several separate parts or amounts.",
+				"example": "In aggregate, our small daily coffee purchases added up to almost a month's rent."
+			},
+			{
+				"word": "possess",
+				"partOfSpeech": "verb",
+				"definition": "To have or own something.",
+				"example": "I don't possess a car, so I take the bus to the office every day."
+			},
+			{
+				"word": "amassed",
+				"partOfSpeech": "verb",
+				"definition": "Gathered or collected a large amount of something over time.",
+				"example": "She amassed over fifty thousand followers by posting simple cooking videos every night."
+			},
+			{
+				"word": "clutter",
+				"partOfSpeech": "noun",
+				"definition": "A messy collection of things lying around untidily.",
+				"example": "I can't find my keys in all this clutter on the kitchen table."
+			},
+			{
+				"word": "inclination",
+				"partOfSpeech": "noun",
+				"definition": "A natural tendency or desire to act or feel a certain way.",
+				"example": "After a long shift, my first inclination is to order food instead of cooking."
+			},
+			{
+				"word": "propensity",
+				"partOfSpeech": "noun",
+				"definition": "A natural tendency to behave in a particular way.",
+				"example": "My brother has a propensity to check his phone every few minutes during dinner."
+			},
+			{
+				"word": "halt",
+				"partOfSpeech": "verb",
+				"definition": "To stop, or bring something to a sudden stop.",
+				"example": "The project had to halt when the client stopped answering our emails."
+			},
+			{
+				"word": "reluctantly",
+				"partOfSpeech": "adverb",
+				"definition": "In an unwilling and hesitant way.",
+				"example": "He reluctantly deleted the game from his phone to focus on exams."
+			},
+			{
+				"word": "prevail",
+				"partOfSpeech": "verb",
+				"definition": "To win or prove stronger than the opposing side.",
+				"example": "After a long family debate, my mom's choice of restaurant managed to prevail again."
+			},
+			{
+				"word": "lucrative",
+				"partOfSpeech": "adjective",
+				"definition": "Producing a lot of money or profit.",
+				"example": "Selling homemade snacks online turned out to be more lucrative than her office job."
+			},
+			{
+				"word": "wholesale",
+				"partOfSpeech": "adjective",
+				"definition": "Sold in large quantities, usually at lower prices, to shops or businesses.",
+				"example": "We buy rice at wholesale prices because our family goes through so much of it."
+			},
+			{
+				"word": "spurred",
+				"partOfSpeech": "verb",
+				"definition": "Encouraged or pushed someone to do something or act faster.",
+				"example": "Seeing his friend's fitness progress spurred him to finally sign up for the gym."
+			},
+			{
+				"word": "procure",
+				"partOfSpeech": "verb",
+				"definition": "To get or obtain something, often with care or effort.",
+				"example": "The school had to procure new laptops before the online exams started."
+			},
+			{
+				"word": "outlook",
+				"partOfSpeech": "noun",
+				"definition": "A person's general attitude or view about the future; hope or expectation.",
+				"example": "Despite losing her job, she kept a positive Outlook and started freelancing right away."
+			},
+			{
+				"word": "rut",
+				"partOfSpeech": "noun",
+				"definition": "A boring routine or habit that is hard to change.",
+				"example": "Eating the same lunch every day made me feel stuck in a rut."
+			},
+			{
+				"word": "fling",
+				"partOfSpeech": "verb",
+				"definition": "To throw something away forcefully or carelessly; to cast aside.",
+				"example": "Don't fling your dirty socks on the sofa when you get home."
+			},
+			{
+				"word": "eulogy",
+				"partOfSpeech": "noun",
+				"definition": "A speech or piece of writing that praises someone, especially someone who has died.",
+				"example": "My cousin gave a touching eulogy at grandpa's funeral that made everyone cry."
+			},
+			{
+				"word": "go-getter",
+				"partOfSpeech": "noun",
+				"definition": "An energetic, ambitious person who works hard to succeed.",
+				"example": "Our new intern is a real go-getter who finished her tasks before lunch."
+			},
+			{
+				"word": "circumvented",
+				"partOfSpeech": "verb",
+				"definition": "Found a way around a rule, problem, or obstacle.",
+				"example": "The students circumvented the school Wi-Fi block by using their phone hotspots."
+			},
+			{
+				"word": "apex",
+				"partOfSpeech": "noun",
+				"definition": "The top or highest point of something.",
+				"example": "Winning the national award was the apex of her career as a teacher."
+			},
+			{
+				"word": "nebulous",
+				"partOfSpeech": "adjective",
+				"definition": "Unclear, vague, or not well defined.",
+				"example": "My manager gave me nebulous instructions, so I had no idea what to do."
+			},
+			{
+				"word": "ephemeral",
+				"partOfSpeech": "adjective",
+				"definition": "Lasting only a very short time.",
+				"example": "Viral trends on social media are ephemeral; most are forgotten within a week."
+			},
+			{
+				"word": "dormant",
+				"partOfSpeech": "adjective",
+				"definition": "Not active for now, but able to become active later.",
+				"example": "My old savings account stayed dormant for years until I needed the money."
+			},
+			{
+				"word": "yield",
+				"partOfSpeech": "verb",
+				"definition": "To produce a result or profit; also to give way or surrender.",
+				"example": "Studying for just twenty minutes a day can yield big improvements in your grades."
+			},
+			{
+				"word": "dickering",
+				"partOfSpeech": "verb",
+				"definition": "Arguing or bargaining over the price or terms of something.",
+				"example": "We spent ten minutes dickering with the seller over the price of a used bike."
+			},
+			{
+				"word": "far-flung",
+				"partOfSpeech": "adjective",
+				"definition": "Spread over a wide area or located very far away.",
+				"example": "Our family group chat connects relatives in far-flung cities across the country."
+			},
+			{
+				"word": "buggy",
+				"partOfSpeech": "noun",
+				"definition": "A small light carriage pulled by a horse.",
+				"example": "At the tourist park, the kids rode a horse-drawn buggy around the lake."
+			},
+			{
+				"word": "overflowing",
+				"partOfSpeech": "adjective",
+				"definition": "So full that the contents spill over the edges.",
+				"example": "The office trash bin was overflowing with coffee cups by Friday afternoon."
+			},
+			{
+				"word": "clergyman",
+				"partOfSpeech": "noun",
+				"definition": "A man who is a priest or religious leader in a church.",
+				"example": "The clergyman who married my parents came to celebrate their anniversary."
+			},
+			{
+				"word": "sermon",
+				"partOfSpeech": "noun",
+				"definition": "A religious talk given by a priest or preacher, or any long moral lecture.",
+				"example": "Dad gave me a twenty-minute sermon about saving money after seeing my credit card bill."
+			},
+			{
+				"word": "pulpit",
+				"partOfSpeech": "noun",
+				"definition": "A raised platform in a church where the preacher stands to speak.",
+				"example": "The pastor stepped up to the pulpit and asked everyone to silence their phones."
+			},
+			{
+				"word": "impels",
+				"partOfSpeech": "verb",
+				"definition": "Strongly pushes or drives someone to do something.",
+				"example": "Fear of missing the deadline impels him to work late every Thursday."
+			},
+			{
+				"word": "coax",
+				"partOfSpeech": "verb",
+				"definition": "To gently persuade someone to do something.",
+				"example": "I had to coax my little sister to eat her vegetables by promising ice cream."
+			},
+			{
+				"word": "enticed",
+				"partOfSpeech": "verb",
+				"definition": "Attracted or tempted someone by offering something pleasant.",
+				"example": "The free shipping offer enticed me to buy more than I planned."
+			},
+			{
+				"word": "worthwhile",
+				"partOfSpeech": "adjective",
+				"definition": "Worth the time, money, or effort spent; useful.",
+				"example": "Taking an online coding course was worthwhile because it helped me get a raise."
+			},
+			{
+				"word": "compliance",
+				"partOfSpeech": "noun",
+				"definition": "The act of following a rule, request, or law.",
+				"example": "The restaurant was closed for a week until it reached compliance with health rules."
+			},
+			{
+				"word": "incandescent",
+				"partOfSpeech": "adjective",
+				"definition": "Giving off light because it is very hot; glowing brightly.",
+				"example": "We replaced the old incandescent bulbs with LED ones to lower our electricity bill."
+			},
+			{
+				"word": "axiomatic",
+				"partOfSpeech": "adjective",
+				"definition": "So obvious that it does not need to be proven.",
+				"example": "It's axiomatic that you shouldn't share your banking password with anyone."
+			},
+			{
+				"word": "inert",
+				"partOfSpeech": "adjective",
+				"definition": "Not moving or active; lacking energy.",
+				"example": "After the big holiday lunch, everyone lay inert on the couch watching TV."
+			},
+			{
+				"word": "outset",
+				"partOfSpeech": "noun",
+				"definition": "The start or beginning of something.",
+				"example": "From the outset, I told my roommate we should split the bills equally."
+			},
+			{
+				"word": "waver",
+				"partOfSpeech": "verb",
+				"definition": "To be unsure or unable to decide; to hesitate.",
+				"example": "I started to waver between the two phones when I saw the price difference."
+			},
+			{
+				"word": "rudder",
+				"partOfSpeech": "noun",
+				"definition": "A flat part at the back of a boat or plane used for steering; also a guiding principle.",
+				"example": "Without a clear budget as a rudder, our monthly spending went everywhere."
+			},
+			{
+				"word": "slovenly",
+				"partOfSpeech": "adjective",
+				"definition": "Messy, careless, and untidy in appearance or habits.",
+				"example": "His slovenly work on the report meant the whole team had to fix it."
+			},
+			{
+				"word": "pleasing",
+				"partOfSpeech": "adjective",
+				"definition": "Giving pleasure or satisfaction; nice and enjoyable.",
+				"example": "The new cafe has a pleasing design with plants and warm lights everywhere."
+			},
+			{
+				"word": "relegated",
+				"partOfSpeech": "verb",
+				"definition": "Moved to a lower or less important position.",
+				"example": "After the new hire arrived, Tom was relegated to answering the office phone."
+			},
+			{
+				"word": "rank and file",
+				"partOfSpeech": "noun",
+				"definition": "The ordinary members of a group, not its leaders.",
+				"example": "The managers liked the new policy, but the rank and file complained about longer hours."
+			},
+			{
+				"word": "dethrone",
+				"partOfSpeech": "verb",
+				"definition": "To remove someone from a top position or power.",
+				"example": "The new burger shop hopes to dethrone the most popular food stall on our street."
+			},
+			{
+				"word": "slated to go",
+				"partOfSpeech": "phrase",
+				"definition": "Scheduled or planned to leave or happen.",
+				"example": "I'm slated to go on a business trip to Surabaya next Monday."
+			},
+			{
+				"word": "prolonged",
+				"partOfSpeech": "adjective",
+				"definition": "Lasting for a long time or longer than usual.",
+				"example": "Prolonged screen time before bed made it hard for me to fall asleep."
+			},
+			{
+				"word": "commendation",
+				"partOfSpeech": "noun",
+				"definition": "Official praise or recognition for doing something well.",
+				"example": "The nurse received a commendation from the hospital for her care during the flood."
+			},
+			{
+				"word": "indulge",
+				"partOfSpeech": "verb",
+				"definition": "To allow yourself or someone to enjoy something pleasant, often too much.",
+				"example": "On payday, I like to indulge in a fancy dinner with my friends."
+			},
+			{
+				"word": "ostentation",
+				"partOfSpeech": "noun",
+				"definition": "A showy display of wealth or importance meant to impress others.",
+				"example": "Posting photos of every luxury bag felt like pure ostentation to her followers."
+			},
+			{
+				"word": "fertile",
+				"partOfSpeech": "adjective",
+				"definition": "Able to produce many crops or many new ideas.",
+				"example": "Late-night chats with my roommate are fertile ground for crazy business ideas."
+			},
+			{
+				"word": "racketeer",
+				"partOfSpeech": "noun",
+				"definition": "A person who makes money through dishonest or illegal business.",
+				"example": "The police arrested a racketeer who charged shop owners fake security fees."
+			},
+			{
+				"word": "debauched",
+				"partOfSpeech": "adjective",
+				"definition": "Living in an immoral way, focused on too much drinking, sex, or wild pleasure.",
+				"example": "The movie showed a debauched rich man who spent every night partying."
+			},
+			{
+				"word": "equation",
+				"partOfSpeech": "noun",
+				"definition": "A mathematical statement showing two things are equal; also a situation with many factors.",
+				"example": "My son asked me to help with a math equation, but I forgot how to solve it."
+			},
+			{
+				"word": "quasi-public",
+				"partOfSpeech": "adjective",
+				"definition": "Partly public and partly private, such as a privately run service for the public.",
+				"example": "The toll road is run by a quasi-public company that works with the government."
+			},
+			{
+				"word": "lewd",
+				"partOfSpeech": "adjective",
+				"definition": "Rude and offensive in a sexual way.",
+				"example": "The comedian was banned from the show after making lewd jokes about the audience."
+			},
+			{
+				"word": "patronize",
+				"partOfSpeech": "verb",
+				"definition": "To be a regular customer of a shop or business.",
+				"example": "We always patronize the small bakery near our house instead of the big chain."
+			},
+			{
+				"word": "debauch",
+				"partOfSpeech": "verb",
+				"definition": "To lead someone away from good morals; to corrupt.",
+				"example": "Parents worried that the violent games would debauch their children's values."
+			},
+			{
+				"word": "peddling",
+				"partOfSpeech": "verb",
+				"definition": "Selling goods by going from place to place, or pushing an idea.",
+				"example": "A man was peddling phone chargers between the cars stuck in traffic."
+			},
+			{
+				"word": "antecedent",
+				"partOfSpeech": "noun",
+				"definition": "Something that comes before and leads to something else.",
+				"example": "Skipping breakfast was the antecedent to my headache during the afternoon meeting."
+			},
+			{
+				"word": "advancement",
+				"partOfSpeech": "noun",
+				"definition": "Progress or development, especially a promotion at work.",
+				"example": "She left the company because there was no chance for advancement."
+			},
+			{
+				"word": "sow",
+				"partOfSpeech": "verb",
+				"definition": "To plant seeds; also to start something that will grow later.",
+				"example": "Every weekend, Grandma likes to sow chili seeds in the pots behind the house."
+			},
+			{
+				"word": "passe",
+				"partOfSpeech": "adjective",
+				"definition": "No longer fashionable or modern; out of date.",
+				"example": "My teenage daughter says using Facebook is totally passe now."
+			},
+			{
+				"word": "courtesy",
+				"partOfSpeech": "noun",
+				"definition": "Polite and respectful behavior toward others.",
+				"example": "It's basic courtesy to reply to messages from your coworkers within a day."
+			},
+			{
+				"word": "anthracite",
+				"partOfSpeech": "noun",
+				"definition": "A hard, shiny type of coal that burns with little smoke.",
+				"example": "The factory switched from anthracite to natural gas to cut its pollution."
+			},
+			{
+				"word": "overzealous",
+				"partOfSpeech": "adjective",
+				"definition": "Too eager or enthusiastic in doing something.",
+				"example": "An overzealous security guard checked every bag twice at the mall entrance."
+			},
+			{
+				"word": "dwindle",
+				"partOfSpeech": "verb",
+				"definition": "To become gradually smaller in size, amount, or strength.",
+				"example": "By the end of the month, my savings always dwindle to almost nothing."
+			},
+			{
+				"word": "whatsoever",
+				"partOfSpeech": "adverb",
+				"definition": "At all; used after a negative for emphasis.",
+				"example": "I had no idea whatsoever that the meeting was moved to Monday."
+			},
+			{
+				"word": "thistle",
+				"partOfSpeech": "noun",
+				"definition": "A wild plant with prickly leaves and round purple flowers.",
+				"example": "My dog got a thistle stuck in his fur after running through the field."
+			},
+			{
+				"word": "conform",
+				"partOfSpeech": "verb",
+				"definition": "To follow or match rules, standards, or what others expect.",
+				"example": "All employees must conform to the new dress code starting next week."
+			},
+			{
+				"word": "twig",
+				"partOfSpeech": "noun",
+				"definition": "A small, thin branch of a tree or bush.",
+				"example": "A twig got stuck in my bike wheel on the way to school."
+			},
+			{
+				"word": "watchword",
+				"partOfSpeech": "noun",
+				"definition": "A word or phrase that expresses a main belief or rule; a motto.",
+				"example": "Saving first, spending later is the watchword in our household."
+			},
+			{
+				"word": "repel",
+				"partOfSpeech": "verb",
+				"definition": "To push away or keep something from coming near.",
+				"example": "We burn a mosquito coil every evening to repel bugs from the porch."
+			},
+			{
+				"word": "hogtie",
+				"partOfSpeech": "verb",
+				"definition": "To greatly limit or block someone from acting freely.",
+				"example": "Too many approval steps hogtie our team whenever we try to launch something new."
+			},
+			{
+				"word": "emulate",
+				"partOfSpeech": "verb",
+				"definition": "To copy someone you admire, trying to be as good as them.",
+				"example": "Many young players try to emulate their favorite footballer's haircut and style."
+			},
+			{
+				"word": "superstition",
+				"partOfSpeech": "noun",
+				"definition": "A belief in luck or magic that is not based on reason or science.",
+				"example": "My aunt won't cut her nails at night because of an old superstition."
+			},
+			{
+				"word": "spendthrift",
+				"partOfSpeech": "noun",
+				"definition": "A person who spends money carelessly and wastefully.",
+				"example": "My roommate is a spendthrift who buys new sneakers every time he gets paid."
+			},
+			{
+				"word": "contagious",
+				"partOfSpeech": "adjective",
+				"definition": "Easily spread from one person to another, like a disease or a feeling.",
+				"example": "Her laugh is so contagious that the whole class started giggling."
+			},
+			{
+				"word": "vanity",
+				"partOfSpeech": "noun",
+				"definition": "Too much pride in your looks or achievements; also uselessness.",
+				"example": "Spending an hour on selfies before work is pure vanity, my brother says."
+			},
+			{
+				"word": "reserve",
+				"partOfSpeech": "noun",
+				"definition": "Something kept aside for later use or emergencies.",
+				"example": "I keep a small cash reserve in my drawer in case the ATM is down."
+			},
+			{
+				"word": "admonition",
+				"partOfSpeech": "noun",
+				"definition": "A gentle warning or piece of advice telling someone not to do something.",
+				"example": "Despite my mother's admonition, I stayed up late gaming before my exam."
+			},
+			{
+				"word": "folly",
+				"partOfSpeech": "noun",
+				"definition": "A foolish act or lack of good sense.",
+				"example": "Borrowing money to buy the latest phone was pure folly."
+			},
+			{
+				"word": "disclose",
+				"partOfSpeech": "verb",
+				"definition": "To make information known, especially something secret.",
+				"example": "The company refused to disclose how much the new manager is paid."
+			},
+			{
+				"word": "extent",
+				"partOfSpeech": "noun",
+				"definition": "How large, far, or serious something is; its range or degree.",
+				"example": "We didn't know the extent of the water damage until we lifted the carpet."
+			},
+			{
+				"word": "dissipation",
+				"partOfSpeech": "noun",
+				"definition": "Wasteful spending or using up of money, energy, or time; also disappearing.",
+				"example": "His dissipation of his first salary on parties left nothing for rent."
+			},
+			{
+				"word": "conduct",
+				"partOfSpeech": "verb",
+				"definition": "To organize and carry out an activity, or to lead something.",
+				"example": "Our HR team will conduct interviews for the new position next week."
+			},
+			{
+				"word": "conscience",
+				"partOfSpeech": "noun",
+				"definition": "The inner sense that tells you what is right and wrong.",
+				"example": "My conscience wouldn't let me keep the extra change the cashier gave me."
+			},
+			{
+				"word": "inventory",
+				"partOfSpeech": "noun",
+				"definition": "A complete list of items, such as goods in stock.",
+				"example": "The shop closes early every Sunday to do inventory of all the products."
+			},
+			{
+				"word": "abiding",
+				"partOfSpeech": "adjective",
+				"definition": "Lasting for a long time; not changing.",
+				"example": "My grandfather has an abiding love for old radio shows."
+			},
+			{
+				"word": "curtailed",
+				"partOfSpeech": "verb",
+				"definition": "Reduced or limited something.",
+				"example": "Our office curtailed overtime hours to save on electricity costs."
+			},
+			{
+				"word": "molestation",
+				"partOfSpeech": "noun",
+				"definition": "The act of bothering, harming, or attacking someone, sometimes sexually.",
+				"example": "The new app lets passengers report harassment or molestation on public buses."
+			},
+			{
+				"word": "conspicuous",
+				"partOfSpeech": "adjective",
+				"definition": "Very easy to notice; standing out.",
+				"example": "His bright orange jacket was conspicuous in the crowd of office workers."
+			},
+			{
+				"word": "modest",
+				"partOfSpeech": "adjective",
+				"definition": "Not large or expensive; also not boasting about yourself.",
+				"example": "They live in a modest apartment but save a lot every month."
+			},
+			{
+				"word": "capital",
+				"partOfSpeech": "noun",
+				"definition": "Money or assets used to start or grow a business.",
+				"example": "She needed capital of ten million rupiah to open her small coffee stand."
+			},
+			{
+				"word": "solicit",
+				"partOfSpeech": "verb",
+				"definition": "To ask for or try to get something from someone.",
+				"example": "The school will solicit donations from parents for the new library."
+			},
+			{
+				"word": "ulterior",
+				"partOfSpeech": "adjective",
+				"definition": "Hidden or not openly stated, especially a reason or purpose.",
+				"example": "I suspect he has an ulterior motive for suddenly being so nice to the boss."
+			},
+			{
+				"word": "blaze",
+				"partOfSpeech": "verb",
+				"definition": "To burn brightly and strongly; also to create a new path.",
+				"example": "The campfire continued to blaze long after everyone went to sleep."
+			},
+			{
+				"word": "multitudinous",
+				"partOfSpeech": "adjective",
+				"definition": "Very many; existing in great numbers.",
+				"example": "My inbox is full of multitudinous promo emails I never signed up for."
+			},
+			{
+				"word": "refine",
+				"partOfSpeech": "verb",
+				"definition": "To remove unwanted parts from something to make it purer or better.",
+				"example": "Factories refine raw sugar until it becomes the white sugar we buy."
+			},
+			{
+				"word": "stagger",
+				"partOfSpeech": "verb",
+				"definition": "To shock or amaze someone; also to walk unsteadily.",
+				"example": "The size of the hospital bill was enough to stagger the whole family."
+			},
+			{
+				"word": "haul",
+				"partOfSpeech": "verb",
+				"definition": "To pull or carry something heavy with effort.",
+				"example": "We had to haul the new fridge up three flights of stairs."
+			},
+			{
+				"word": "ingenuity",
+				"partOfSpeech": "noun",
+				"definition": "Cleverness and creativity in solving problems or inventing things.",
+				"example": "With a little ingenuity, he turned old pallets into a nice bookshelf."
+			},
+			{
+				"word": "soapbox",
+				"partOfSpeech": "noun",
+				"definition": "A box a speaker stands on in public; also a chance to share strong opinions.",
+				"example": "My uncle gets on his soapbox about politics at every family dinner."
+			},
+			{
+				"word": "grafting",
+				"partOfSpeech": "verb",
+				"definition": "Attaching something onto something else, often in a forced or unsuitable way.",
+				"example": "The developers kept grafting new features onto the old app until it crashed constantly."
+			},
+			{
+				"word": "demagogues",
+				"partOfSpeech": "noun",
+				"definition": "Leaders who win support by playing on people's emotions and fears, not reason.",
+				"example": "Online demagogues often spread angry posts to gain more followers before elections."
+			},
+			{
+				"word": "becloud",
+				"partOfSpeech": "verb",
+				"definition": "To make something unclear or confusing; to darken.",
+				"example": "Don't let one bad review becloud your judgment about the whole restaurant."
+			},
+			{
+				"word": "crooked",
+				"partOfSpeech": "adjective",
+				"definition": "Dishonest; also bent or not straight.",
+				"example": "A crooked mechanic charged us for parts he never actually replaced."
+			},
+			{
+				"word": "potshot",
+				"partOfSpeech": "noun",
+				"definition": "A random or unfair attack or criticism made without warning.",
+				"example": "He took a potshot at his coworker's presentation during the group chat."
+			},
+			{
+				"word": "avowed",
+				"partOfSpeech": "adjective",
+				"definition": "Openly stated or admitted.",
+				"example": "As an avowed coffee lover, she visits a new cafe every weekend."
+			},
+			{
+				"word": "throttling",
+				"partOfSpeech": "noun",
+				"definition": "The limiting or slowing down of something, such as speed or supply.",
+				"example": "My internet provider started throttling my data after I used up my monthly quota."
+			},
+			{
+				"word": "bookkeeping",
+				"partOfSpeech": "noun",
+				"definition": "The job or activity of recording money coming in and going out.",
+				"example": "I use a simple app for bookkeeping in my online clothing shop."
+			},
+			{
+				"word": "tavern",
+				"partOfSpeech": "noun",
+				"definition": "A place where people go to drink alcohol and sometimes eat; a pub.",
+				"example": "After the football match, the fans crowded into a small tavern near the stadium."
+			},
+			{
+				"word": "irrevocably",
+				"partOfSpeech": "adverb",
+				"definition": "In a way that cannot be changed or undone.",
+				"example": "Once you hit send, the email is irrevocably in your boss's inbox."
+			},
+			{
+				"word": "repealed",
+				"partOfSpeech": "verb",
+				"definition": "Officially canceled a law or rule.",
+				"example": "The city repealed the rule that banned motorbikes on the main road."
+			},
+			{
+				"word": "obstinate",
+				"partOfSpeech": "adjective",
+				"definition": "Stubborn and refusing to change your mind.",
+				"example": "My obstinate grandpa still refuses to use a smartphone."
+			},
+			{
+				"word": "flock",
+				"partOfSpeech": "noun",
+				"definition": "A group of birds or animals, or a large crowd of people.",
+				"example": "A flock of pigeons gathered around the old man feeding them in the park."
+			},
+			{
+				"word": "smattering",
+				"partOfSpeech": "noun",
+				"definition": "A small amount or slight knowledge of something.",
+				"example": "I only know a smattering of Japanese from watching anime."
+			},
+			{
+				"word": "veneer",
+				"partOfSpeech": "noun",
+				"definition": "A thin surface layer, or a false outer appearance hiding the truth.",
+				"example": "Behind his veneer of confidence, he was nervous about the job interview."
+			},
+			{
+				"word": "epigram",
+				"partOfSpeech": "noun",
+				"definition": "A short, clever, and funny saying.",
+				"example": "My teacher ended class with an epigram: 'Wi-Fi is down, so talk to each other.'"
+			},
+			{
+				"word": "gallows",
+				"partOfSpeech": "noun",
+				"definition": "A wooden frame used in the past for hanging criminals.",
+				"example": "The history museum has a replica of old gallows that scared the kids."
+			},
+			{
+				"word": "ensured",
+				"partOfSpeech": "verb",
+				"definition": "Made certain that something would happen.",
+				"example": "She ensured the stove was off before leaving for work."
+			},
+			{
+				"word": "adjourn",
+				"partOfSpeech": "verb",
+				"definition": "To stop a meeting or event and continue it later.",
+				"example": "Let's adjourn the meeting and continue after lunch."
+			},
+			{
+				"word": "disgruntled",
+				"partOfSpeech": "adjective",
+				"definition": "Unhappy and annoyed, especially about how you have been treated.",
+				"example": "Disgruntled customers left angry reviews after their orders arrived two weeks late."
+			},
+			{
+				"word": "cease",
+				"partOfSpeech": "verb",
+				"definition": "To stop or bring something to an end.",
+				"example": "The construction noise will cease once the new building is finished."
+			},
+			{
+				"word": "incur",
+				"partOfSpeech": "verb",
+				"definition": "To bring something unpleasant on yourself, such as a cost or penalty.",
+				"example": "You will incur a late fee if you don't pay the electricity bill by Friday."
+			},
+			{
+				"word": "evasive",
+				"partOfSpeech": "adjective",
+				"definition": "Avoiding giving a direct or honest answer.",
+				"example": "He gave an evasive reply when his wife asked where the money went."
+			},
+			{
+				"word": "exasperated",
+				"partOfSpeech": "adjective",
+				"definition": "Very annoyed and frustrated.",
+				"example": "The exasperated teacher repeated the instructions for the fifth time."
+			},
+			{
+				"word": "forthwith",
+				"partOfSpeech": "adverb",
+				"definition": "Immediately, without any delay.",
+				"example": "The manager said anyone caught sharing passwords would lose system access forthwith."
+			},
+			{
+				"word": "flagitious",
+				"partOfSpeech": "adjective",
+				"definition": "Shockingly wicked, criminal, or disgusting in a way that offends people.",
+				"example": "The company's flagitious habit of hiding fees from elderly customers finally went viral on social media."
+			},
+			{
+				"word": "condign",
+				"partOfSpeech": "adjective",
+				"definition": "Deserved and fitting, especially describing a punishment that matches the wrongdoing (condign).",
+				"example": "After cheating on the exam, Rafi accepted the condign punishment of retaking the whole course."
+			},
+			{
+				"word": "staunchest",
+				"partOfSpeech": "adjective",
+				"definition": "Most loyal, firm, and committed in support of someone or something.",
+				"example": "My grandmother has always been my staunchest supporter, even when I quit my job to start a business."
+			},
+			{
+				"word": "imperative",
+				"partOfSpeech": "adjective",
+				"definition": "Extremely important and necessary, something that must be done.",
+				"example": "It is imperative that you back up your laptop before installing the new update."
+			},
+			{
+				"word": "fervently",
+				"partOfSpeech": "adverb",
+				"definition": "In a very strong, passionate, and sincere way.",
+				"example": "She fervently hoped the job interview would go well as she waited in the lobby."
+			},
+			{
+				"word": "felicity",
+				"partOfSpeech": "noun",
+				"definition": "Great happiness and deep contentment.",
+				"example": "Holding their newborn baby for the first time, the young couple felt pure felicity."
+			},
+			{
+				"word": "impel",
+				"partOfSpeech": "verb",
+				"definition": "To push or force someone strongly to do something.",
+				"example": "Seeing his doctor's worried face was enough to impel him to quit smoking."
+			},
+			{
+				"word": "procurement",
+				"partOfSpeech": "noun",
+				"definition": "The process of getting or buying something, especially for a company or organization.",
+				"example": "The procurement team spent weeks comparing prices before ordering new laptops for the office."
+			},
+			{
+				"word": "attuned",
+				"partOfSpeech": "adjective",
+				"definition": "Aware of and in harmony with something, able to understand it well.",
+				"example": "Good teachers are attuned to the moods of their students and notice when someone is struggling."
+			},
+			{
+				"word": "spasmodic",
+				"partOfSpeech": "adjective",
+				"definition": "Happening irregularly or now and then, not steady or continuous.",
+				"example": "My spasmodic attempts at going to the gym never last more than two weeks."
+			},
+			{
+				"word": "smother",
+				"partOfSpeech": "verb",
+				"definition": "To kill or nearly kill by covering someone's nose and mouth so they cannot breathe.",
+				"example": "Doctors warn parents not to put thick pillows in a crib because they can smother a baby."
+			},
+			{
+				"word": "inertia",
+				"partOfSpeech": "noun",
+				"definition": "A tendency to do nothing or to stay the same without changing.",
+				"example": "After the holidays, pure inertia kept me on the couch scrolling my phone instead of working."
+			},
+			{
+				"word": "bountifully",
+				"partOfSpeech": "adverb",
+				"definition": "In large, generous amounts; plentifully.",
+				"example": "Our neighbor's mango tree fruited so bountifully that she gave bags of mangoes to everyone on the street."
+			},
+			{
+				"word": "once in a great while",
+				"partOfSpeech": "idiom",
+				"definition": "Part of the phrase 'once in a great while', meaning very rarely or occasionally.",
+				"example": "My brother calls me only once in a great while, usually when he needs money."
+			},
+			{
+				"word": "favorable",
+				"partOfSpeech": "adjective",
+				"definition": "Showing approval or support; positive.",
+				"example": "The new cafe got mostly favorable reviews online, so we decided to try it for lunch."
+			},
+			{
+				"word": "verily",
+				"partOfSpeech": "adverb",
+				"definition": "An old-fashioned word meaning truly or certainly.",
+				"example": "My dad joked, 'Verily, this is the best fried rice ever made,' after tasting my cooking."
+			},
+			{
+				"word": "cultivated",
+				"partOfSpeech": "verb",
+				"definition": "Developed or trained a skill or quality through careful effort.",
+				"example": "She cultivated a calm way of speaking after years of handling angry customers at the call center."
+			},
+			{
+				"word": "vaudeville",
+				"partOfSpeech": "noun",
+				"definition": "A type of variety show with comedy, songs, and dance, popular in early 20th-century America.",
+				"example": "The school talent show felt like old vaudeville, with jokes, magic tricks, and a dance number back to back."
+			},
+			{
+				"word": "obsolete",
+				"partOfSpeech": "adjective",
+				"definition": "No longer used or produced because something newer has replaced it.",
+				"example": "My old phone charger became obsolete when everyone switched to USB-C."
+			},
+			{
+				"word": "magnificent",
+				"partOfSpeech": "adjective",
+				"definition": "Extremely beautiful, impressive, or excellent.",
+				"example": "From the hotel balcony we had a magnificent view of the sunset over the beach."
+			},
+			{
+				"word": "venture",
+				"partOfSpeech": "noun",
+				"definition": "A risky or daring project or undertaking, often a new business.",
+				"example": "Opening a coffee shop with his savings was a risky venture, but it paid off within a year."
+			},
+			{
+				"word": "conjecture",
+				"partOfSpeech": "noun",
+				"definition": "An opinion or guess formed without having all the facts.",
+				"example": "The rumor that our boss is leaving is pure conjecture until HR makes an announcement."
+			},
+			{
+				"word": "thine",
+				"partOfSpeech": "adjective",
+				"definition": "An old-fashioned word meaning yours or your.",
+				"example": "At the wedding, the groom read a vow that began, 'My heart is thine forever.'"
+			},
+			{
+				"word": "canst",
+				"partOfSpeech": "verb",
+				"definition": "An old-fashioned form of 'can', used with 'thou'.",
+				"example": "My friend posted a medieval-style meme that said, 'Thou canst not skip leg day.'"
+			},
+			{
+				"word": "toss",
+				"partOfSpeech": "verb",
+				"definition": "To throw something lightly, easily, or casually.",
+				"example": "Just toss your keys on the table and come help me in the kitchen."
+			},
+			{
+				"word": "dowager",
+				"partOfSpeech": "noun",
+				"definition": "A widow who holds a title or property from her late husband, often a wealthy older woman.",
+				"example": "In the drama series my mom watches, the rich dowager controls the whole family business."
+			},
+			{
+				"word": "clandestine",
+				"partOfSpeech": "adjective",
+				"definition": "Kept secret or done secretly, often because it is not allowed.",
+				"example": "The coworkers had a clandestine group chat where they complained about their manager."
+			},
+			{
+				"word": "liaison",
+				"partOfSpeech": "noun",
+				"definition": "A connection or communication between people or groups so they can work together.",
+				"example": "Dina acts as the liaison between our marketing team and the app developers."
+			},
+			{
+				"word": "sterner",
+				"partOfSpeech": "adjective",
+				"definition": "More serious, strict, and firm, especially when enforcing rules.",
+				"example": "After the third late homework, the teacher gave him a much sterner warning."
+			},
+			{
+				"word": "impetus",
+				"partOfSpeech": "noun",
+				"definition": "A force or motivation that makes something happen or move forward.",
+				"example": "Her doctor's warning about high blood pressure was the impetus she needed to start jogging."
+			},
+			{
+				"word": "impoverished",
+				"partOfSpeech": "adjective",
+				"definition": "Very poor, or made weaker and lacking in good qualities.",
+				"example": "The charity provides free school supplies to children from impoverished families."
+			},
+			{
+				"word": "vicarious",
+				"partOfSpeech": "adjective",
+				"definition": "Experienced indirectly through another person's actions or feelings.",
+				"example": "I get vicarious joy from watching travel vlogs since I cannot afford a vacation this year."
+			},
+			{
+				"word": "nomad",
+				"partOfSpeech": "noun",
+				"definition": "A person who moves from place to place without a permanent home.",
+				"example": "Since working remotely, my cousin lives like a digital nomad, changing cities every few months."
+			},
+			{
+				"word": "warring",
+				"partOfSpeech": "adjective",
+				"definition": "In conflict or fighting with each other; not in harmony.",
+				"example": "The two warring group members refused to sit together during the project meeting."
+			},
+			{
+				"word": "shrewd",
+				"partOfSpeech": "adjective",
+				"definition": "Clever and sharp at judging situations and people, especially for one's own benefit.",
+				"example": "My aunt is a shrewd shopper who always waits for flash sales before buying anything."
+			},
+			{
+				"word": "heresy",
+				"partOfSpeech": "noun",
+				"definition": "A belief or opinion strongly against accepted religious teaching or popular opinion.",
+				"example": "In our family, saying you do not like rice with every meal is basically heresy."
+			},
+			{
+				"word": "sovereignty",
+				"partOfSpeech": "noun",
+				"definition": "Supreme power or full authority, especially of a country to govern itself.",
+				"example": "The news anchor discussed how the dispute over the island affected both countries' sovereignty."
+			},
+			{
+				"word": "wincing",
+				"partOfSpeech": "verb",
+				"definition": "Making a quick pained face, usually from pain or embarrassment.",
+				"example": "He kept wincing as the dentist cleaned around his sore tooth."
+			},
+			{
+				"word": "tap",
+				"partOfSpeech": "verb",
+				"definition": "To draw on or make use of a resource; also to knock lightly.",
+				"example": "Freelancers can tap their online network to find new clients quickly."
+			},
+			{
+				"word": "unifying",
+				"partOfSpeech": "adjective",
+				"definition": "Bringing people or things together as one.",
+				"example": "The national football match had a unifying effect, with the whole office cheering together."
+			},
+			{
+				"word": "permeates",
+				"partOfSpeech": "verb",
+				"definition": "Spreads through and fills every part of something.",
+				"example": "The smell of fried garlic permeates the whole apartment whenever my mom cooks."
+			},
+			{
+				"word": "stride",
+				"partOfSpeech": "verb",
+				"definition": "To walk with long, confident steps.",
+				"example": "I watched my sister stride into the interview room looking completely confident."
+			},
+			{
+				"word": "headed",
+				"partOfSpeech": "verb",
+				"definition": "Moved or going toward a particular place.",
+				"example": "After the meeting ended, we headed to the food court for lunch."
+			},
+			{
+				"word": "err",
+				"partOfSpeech": "verb",
+				"definition": "To make a mistake or be wrong.",
+				"example": "When filling out tax forms, it is better to err on the side of caution."
+			},
+			{
+				"word": "elusive",
+				"partOfSpeech": "adjective",
+				"definition": "Hard to find, catch, achieve, or understand.",
+				"example": "A good night's sleep has become elusive since our neighbors started renovating."
+			},
+			{
+				"word": "wooed",
+				"partOfSpeech": "verb",
+				"definition": "Tried to win someone's love or support, often by being charming.",
+				"example": "The startup wooed top programmers with free meals and flexible working hours."
+			},
+			{
+				"word": "extricate",
+				"partOfSpeech": "verb",
+				"definition": "To free someone or something from a difficult situation or trap.",
+				"example": "It took me twenty minutes to extricate myself from the endless family group call."
+			},
+			{
+				"word": "propel",
+				"partOfSpeech": "verb",
+				"definition": "To push or drive something forward or in a certain direction.",
+				"example": "One viral video can propel a small home bakery into a busy business overnight."
+			},
+			{
+				"word": "oar",
+				"partOfSpeech": "noun",
+				"definition": "A long pole with a flat end used to row a boat.",
+				"example": "During the team-building trip, I dropped my oar in the lake and we spun in circles."
+			},
+			{
+				"word": "forth",
+				"partOfSpeech": "adverb",
+				"definition": "Onward or forward in time, place, or order.",
+				"example": "From that day forth, he packed his own lunch to save money."
+			},
+			{
+				"word": "celibacy",
+				"partOfSpeech": "noun",
+				"definition": "The state of choosing not to have sex or get married.",
+				"example": "Some priests take a vow of celibacy and never marry."
+			},
+			{
+				"word": "impelling",
+				"partOfSpeech": "adjective",
+				"definition": "Pushing or strongly urging someone to act.",
+				"example": "Rising rent was the impelling reason we finally moved back in with our parents."
+			},
+			{
+				"word": "harness",
+				"partOfSpeech": "verb",
+				"definition": "To control and make good use of something, such as energy or a resource.",
+				"example": "Our school installed solar panels to harness sunlight and cut the electricity bill."
+			},
+			{
+				"word": "outlet",
+				"partOfSpeech": "noun",
+				"definition": "A way of releasing or expressing feelings or energy.",
+				"example": "Playing badminton after work is a great outlet for my stress."
+			},
+			{
+				"word": "glands",
+				"partOfSpeech": "noun",
+				"definition": "Organs in the body that produce substances like hormones, sweat, or saliva.",
+				"example": "When I had the flu, the glands in my neck were swollen and sore."
+			},
+			{
+				"word": "keyed up",
+				"partOfSpeech": "adjective",
+				"definition": "Nervous, excited, or tense, especially before an important event.",
+				"example": "I was so keyed up before my driving test that I could not eat breakfast."
+			},
+			{
+				"word": "wiseacre",
+				"partOfSpeech": "noun",
+				"definition": "A person who annoyingly acts as if they know everything.",
+				"example": "Some wiseacre in the comments kept correcting everyone's grammar instead of answering the question."
+			},
+			{
+				"word": "revelation",
+				"partOfSpeech": "noun",
+				"definition": "A surprising discovery or insight, or a truth revealed, sometimes by God.",
+				"example": "Learning to budget with a simple spreadsheet was a revelation for my monthly spending."
+			},
+			{
+				"word": "envision",
+				"partOfSpeech": "verb",
+				"definition": "To imagine something as a future possibility.",
+				"example": "I envision owning a small house with a garden in about ten years."
+			},
+			{
+				"word": "circumscribe",
+				"partOfSpeech": "verb",
+				"definition": "To limit or restrict something within set boundaries.",
+				"example": "Strict company rules circumscribe what employees can post about work on social media."
+			},
+			{
+				"word": "expediency",
+				"partOfSpeech": "noun",
+				"definition": "Doing what is convenient or practical, even if it is not fully right or fair.",
+				"example": "For the sake of expediency, the manager approved the plan without asking the whole team."
+			},
+			{
+				"word": "beset",
+				"partOfSpeech": "verb",
+				"definition": "To trouble or threaten continuously, used for problems or difficulties.",
+				"example": "The new app was beset by bugs during its first week after launch."
+			},
+			{
+				"word": "dissipate",
+				"partOfSpeech": "verb",
+				"definition": "To disappear or fade away gradually.",
+				"example": "My anger began to dissipate after my friend apologized and bought me coffee."
+			},
+			{
+				"word": "intermingling",
+				"partOfSpeech": "noun",
+				"definition": "Mixing or blending together of different people or things.",
+				"example": "The office party allowed some intermingling between departments that rarely talk to each other."
+			},
+			{
+				"word": "burlesqued",
+				"partOfSpeech": "verb",
+				"definition": "Made fun of by copying in a silly, exaggerated way.",
+				"example": "The comedian burlesqued the politician's speech, and the audience could not stop laughing."
+			},
+			{
+				"word": "lascivious",
+				"partOfSpeech": "adjective",
+				"definition": "Showing strong or offensive sexual desire.",
+				"example": "She blocked the stranger who kept sending lascivious messages to her inbox."
+			},
+			{
+				"word": "sordid",
+				"partOfSpeech": "adjective",
+				"definition": "Dishonest, immoral, or dirty in an unpleasant way.",
+				"example": "The gossip account posted every sordid detail of the celebrity couple's breakup."
+			},
+			{
+				"word": "debases",
+				"partOfSpeech": "verb",
+				"definition": "Lowers the quality, value, or dignity of something or someone.",
+				"example": "Clickbait journalism debases the trust people have in the news."
+			},
+			{
+				"word": "orgy",
+				"partOfSpeech": "noun",
+				"definition": "A wild party with too much drinking and sexual activity, or excessive indulgence in something.",
+				"example": "After the diet ended, my weekend turned into an orgy of pizza, cake, and fried chicken."
+			},
+			{
+				"word": "corroborate",
+				"partOfSpeech": "verb",
+				"definition": "To confirm or support a statement with evidence.",
+				"example": "The dashcam footage helped corroborate the driver's story to the insurance company."
+			},
+			{
+				"word": "subdue",
+				"partOfSpeech": "verb",
+				"definition": "To bring under control or defeat.",
+				"example": "Security guards had to subdue the angry customer who was shouting at the cashier."
+			},
+			{
+				"word": "whimsical",
+				"partOfSpeech": "adjective",
+				"definition": "Playfully unusual, odd, or fanciful.",
+				"example": "The cafe has whimsical decorations, like teacups hanging from the ceiling."
+			},
+			{
+				"word": "transitory",
+				"partOfSpeech": "adjective",
+				"definition": "Lasting only a short time; temporary.",
+				"example": "Remember that the stress of exam week is transitory and will pass soon."
+			},
+			{
+				"word": "obstruction",
+				"partOfSpeech": "noun",
+				"definition": "Something that blocks a path or prevents progress.",
+				"example": "A fallen tree caused an obstruction on the road, so traffic was stuck for an hour."
+			},
+			{
+				"word": "submission",
+				"partOfSpeech": "noun",
+				"definition": "The act of giving in or obeying someone else's control.",
+				"example": "The bullying stopped once the kids realized he would not show any submission."
+			},
+			{
+				"word": "solely",
+				"partOfSpeech": "adverb",
+				"definition": "Only; not involving anyone or anything else.",
+				"example": "She is solely responsible for paying the household bills this month."
+			},
+			{
+				"word": "likened",
+				"partOfSpeech": "verb",
+				"definition": "Compared to something because of similarity.",
+				"example": "My friends likened my messy desk to a recycling center."
+			},
+			{
+				"word": "yeast",
+				"partOfSpeech": "noun",
+				"definition": "A tiny fungus used to make bread rise and to ferment drinks.",
+				"example": "I forgot to add yeast, so my homemade bread came out flat and hard."
+			},
+			{
+				"word": "heed",
+				"partOfSpeech": "verb",
+				"definition": "To pay careful attention to advice or a warning.",
+				"example": "If you heed your doctor's advice, your back pain should improve in a few weeks."
+			},
+			{
+				"word": "prophesy",
+				"partOfSpeech": "verb",
+				"definition": "To say what will happen in the future.",
+				"example": "My uncle loves to prophesy which team will win, but he is usually wrong."
+			},
+			{
+				"word": "farfetched",
+				"partOfSpeech": "adjective",
+				"definition": "Hard to believe; very unlikely.",
+				"example": "His excuse that the cat deleted his homework file sounded farfetched to the teacher."
+			},
+			{
+				"word": "wrath",
+				"partOfSpeech": "noun",
+				"definition": "Extreme anger.",
+				"example": "I cleaned my room quickly to avoid my mother's wrath when she got home."
+			},
+			{
+				"word": "proxy",
+				"partOfSpeech": "noun",
+				"definition": "A person given authority to act or vote for someone else.",
+				"example": "Since my father was sick, I attended the residents' meeting as his proxy."
+			},
+			{
+				"word": "subservient",
+				"partOfSpeech": "adjective",
+				"definition": "Too willing to obey others; overly submissive.",
+				"example": "He became so subservient to his boss that he never voiced his own ideas."
+			},
+			{
+				"word": "morsel",
+				"partOfSpeech": "noun",
+				"definition": "A small piece or bite of food.",
+				"example": "The dog sat by the table waiting for even one morsel of fried chicken."
+			},
+			{
+				"word": "haphazard",
+				"partOfSpeech": "adjective",
+				"definition": "Done without order, planning, or care; random.",
+				"example": "His haphazard packing meant he forgot his charger and toothbrush on the trip."
+			},
+			{
+				"word": "boasted",
+				"partOfSpeech": "verb",
+				"definition": "Talked with too much pride about oneself or one's achievements.",
+				"example": "He boasted about his new car so often that his friends stopped listening."
+			},
+			{
+				"word": "clairvoyance",
+				"partOfSpeech": "noun",
+				"definition": "The supposed ability to see future events or things beyond normal senses.",
+				"example": "My mom calling right when I was thinking of her felt almost like clairvoyance."
+			},
+			{
+				"word": "feat",
+				"partOfSpeech": "noun",
+				"definition": "An achievement that needs great skill, courage, or strength.",
+				"example": "Finishing her first marathon after giving birth was an incredible feat."
+			},
+			{
+				"word": "vigor",
+				"partOfSpeech": "noun",
+				"definition": "Physical or mental strength, energy, and enthusiasm.",
+				"example": "After a week of vacation, she returned to work with new vigor."
+			},
+			{
+				"word": "prophetic",
+				"partOfSpeech": "adjective",
+				"definition": "Correctly predicting what will happen in the future.",
+				"example": "His joke about the office printer breaking on deadline day turned out to be prophetic."
+			},
+			{
+				"word": "premonition",
+				"partOfSpeech": "noun",
+				"definition": "A strong feeling that something, usually bad, is about to happen.",
+				"example": "I had a premonition I would miss the train, so I left the house early."
+			},
+			{
+				"word": "defies",
+				"partOfSpeech": "verb",
+				"definition": "Openly resists or refuses to obey; or is impossible to explain.",
+				"example": "My little brother always defies the rule about no phones at the dinner table."
+			},
+			{
+				"word": "divested",
+				"partOfSpeech": "verb",
+				"definition": "Got rid of or freed oneself from something, such as property, duties, or investments.",
+				"example": "The company divested its unprofitable stores to focus on online sales."
+			},
+			{
+				"word": "spiels",
+				"partOfSpeech": "noun",
+				"definition": "Long, fast speeches meant to persuade, often seen as insincere.",
+				"example": "I hang up quickly on telemarketers because their sales spiels never end."
+			},
+			{
+				"word": "conviction",
+				"partOfSpeech": "noun",
+				"definition": "A firmly held belief, or the state of being found guilty of a crime.",
+				"example": "She spoke with such conviction that everyone in the meeting agreed with her plan."
+			},
+			{
+				"word": "staggering",
+				"partOfSpeech": "adjective",
+				"definition": "Shockingly large or surprising.",
+				"example": "The hospital bill was a staggering amount, even with insurance."
+			},
+			{
+				"word": "sundered",
+				"partOfSpeech": "verb",
+				"definition": "Split apart or separated, often violently.",
+				"example": "The inheritance argument sundered the family, and the siblings stopped talking."
+			},
+			{
+				"word": "repartee",
+				"partOfSpeech": "noun",
+				"definition": "Quick, clever, and witty replies in conversation.",
+				"example": "The two podcast hosts are famous for their fast repartee and inside jokes."
+			},
+			{
+				"word": "witty",
+				"partOfSpeech": "adjective",
+				"definition": "Clever and funny in a quick, smart way.",
+				"example": "Her witty captions always get more likes than the photos themselves."
+			},
+			{
+				"word": "pawn",
+				"partOfSpeech": "noun",
+				"definition": "The smallest chess piece, or a person used by others for their own purposes.",
+				"example": "He realized he was just a pawn in his manager's plan to get promoted."
+			},
+			{
+				"word": "inciter",
+				"partOfSpeech": "noun",
+				"definition": "A person or thing that stirs up or encourages an action, often a bad one.",
+				"example": "The police arrested the man identified as the main inciter of the fight at the concert."
+			},
+			{
+				"word": "chided",
+				"partOfSpeech": "verb",
+				"definition": "Scolded or criticized someone mildly.",
+				"example": "My mother chided me for leaving dirty dishes in the sink again."
+			},
+			{
+				"word": "steadfast",
+				"partOfSpeech": "adjective",
+				"definition": "Firm, loyal, and not changing in belief or purpose.",
+				"example": "Despite many rejections, he remained steadfast in his goal of becoming a nurse."
+			},
+			{
+				"word": "swarms",
+				"partOfSpeech": "noun",
+				"definition": "Large groups of insects, people, or things moving together.",
+				"example": "Swarms of shoppers rushed into the mall when the midnight sale began."
+			},
+			{
+				"word": "emboldened",
+				"partOfSpeech": "verb",
+				"definition": "Gave someone more courage or confidence to act.",
+				"example": "Emboldened by her friends' support, she finally asked for a raise."
+			},
+			{
+				"word": "lest",
+				"partOfSpeech": "adverb",
+				"definition": "In order to prevent something bad; for fear that.",
+				"example": "Write the password down somewhere safe, lest you forget it again."
+			},
+			{
+				"word": "entitled",
+				"partOfSpeech": "adjective",
+				"definition": "Having a right to have or do something.",
+				"example": "Full-time employees are entitled to twelve days of paid leave each year."
+			},
+			{
+				"word": "rekindled",
+				"partOfSpeech": "verb",
+				"definition": "Revived or brought back a feeling, relationship, or interest.",
+				"example": "Meeting at the school reunion rekindled their old friendship."
+			},
+			{
+				"word": "floundered",
+				"partOfSpeech": "verb",
+				"definition": "Struggled mentally and felt very confused about what to do.",
+				"example": "He floundered when the interviewer asked a question he had not prepared for."
+			},
+			{
+				"word": "foretell",
+				"partOfSpeech": "verb",
+				"definition": "To predict what will happen in the future.",
+				"example": "No app can foretell exactly when traffic on the toll road will clear."
+			},
+			{
+				"word": "bewildered",
+				"partOfSpeech": "adjective",
+				"definition": "Very confused and unsure about what is happening.",
+				"example": "My grandpa looked bewildered when the self-checkout machine kept beeping at him."
+			},
+			{
+				"word": "avaricious",
+				"partOfSpeech": "adjective",
+				"definition": "Having an extreme and selfish desire for money or wealth; greedy.",
+				"example": "The avaricious landlord raised the rent twice in one year."
+			},
+			{
+				"word": "indictment",
+				"partOfSpeech": "noun",
+				"definition": "Something that shows a system or situation is bad and deserves blame.",
+				"example": "The long hospital waiting lists are an indictment of the city's health system."
+			},
+			{
+				"word": "expedient",
+				"partOfSpeech": "adjective",
+				"definition": "Convenient and practical, although possibly not fair or moral.",
+				"example": "Blaming the intern was expedient for the manager, but it was not honest."
+			},
+			{
+				"word": "plaintiff",
+				"partOfSpeech": "noun",
+				"definition": "A person who brings a case against another in a court of law.",
+				"example": "The plaintiff sued the delivery company after her package was lost twice."
+			},
+			{
+				"word": "stay on the fence",
+				"partOfSpeech": "idiom",
+				"definition": "To remain undecided or neutral, avoiding choosing between two sides.",
+				"example": "When my friends argued about where to eat, I chose to stay on the fence."
+			},
+			{
+				"word": "scowling",
+				"partOfSpeech": "verb",
+				"definition": "Frowning in an angry or displeased way.",
+				"example": "The driver behind us was scowling because we took too long at the green light."
+			},
+			{
+				"word": "opulence",
+				"partOfSpeech": "noun",
+				"definition": "Great wealth or luxury.",
+				"example": "The opulence of the wedding, with gold decorations everywhere, made guests gasp."
+			},
+			{
+				"word": "despair",
+				"partOfSpeech": "noun",
+				"definition": "The complete loss of hope.",
+				"example": "After failing the exam twice, he felt deep despair, but his tutor encouraged him to try again."
+			},
+			{
+				"word": "apparent",
+				"partOfSpeech": "adjective",
+				"definition": "Clearly visible or understood; obvious.",
+				"example": "It was apparent from her red eyes that she had not slept all night."
+			},
+			{
+				"word": "droop",
+				"partOfSpeech": "verb",
+				"definition": "To bend or hang down because of weakness or tiredness.",
+				"example": "My plants started to droop because I forgot to water them during the holiday."
+			},
+			{
+				"word": "brood",
+				"partOfSpeech": "verb",
+				"definition": "To think deeply and unhappily about something for a long time.",
+				"example": "Instead of letting him brood over the breakup, his friends took him out for dinner."
+			},
+			{
+				"word": "besmirch",
+				"partOfSpeech": "verb",
+				"definition": "To damage someone's reputation in the eyes of others.",
+				"example": "Fake reviews were posted to besmirch the small restaurant's good name."
+			},
+			{
+				"word": "astute",
+				"partOfSpeech": "adjective",
+				"definition": "Clever at quickly understanding situations or people and using this to one's advantage.",
+				"example": "An astute investor noticed the trend early and bought the shares before prices rose."
+			},
+			{
+				"word": "penitentiary",
+				"partOfSpeech": "noun",
+				"definition": "A prison for people convicted of serious crimes.",
+				"example": "The documentary showed what daily life is like inside a high-security penitentiary."
+			},
+			{
+				"word": "reformatory",
+				"partOfSpeech": "noun",
+				"definition": "An institution where young offenders are sent instead of prison.",
+				"example": "After stealing several motorbikes, the teenager was sent to a reformatory for a year."
+			},
+			{
+				"word": "debilitating",
+				"partOfSpeech": "adjective",
+				"definition": "Making someone very weak or unable to function normally.",
+				"example": "Her debilitating migraines sometimes force her to work from home in a dark room."
+			},
+			{
+				"word": "malady",
+				"partOfSpeech": "noun",
+				"definition": "A disease or illness, or a serious problem.",
+				"example": "Back pain is a common malady among people who sit at a desk all day."
+			},
+			{
+				"word": "coddle",
+				"partOfSpeech": "verb",
+				"definition": "To treat someone too gently or protectively; to pamper.",
+				"example": "Grandparents often coddle the kids with snacks and let them stay up late."
+			},
+			{
+				"word": "fads",
+				"partOfSpeech": "noun",
+				"definition": "Trends or interests that are very popular for a short time.",
+				"example": "Diet fads come and go on social media, but eating vegetables never goes out of style."
+			}
+		]
+	}
+]

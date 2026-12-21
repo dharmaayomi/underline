@@ -11,10 +11,7 @@
 	}: WithoutChildrenOrChild<SliderPrimitive.RootProps> = $props();
 </script>
 
-<!--
-Discriminated Unions + Destructing (required for bindable) do not
-get along, so we shut typescript up by casting `value` to `never`.
--->
+
 <SliderPrimitive.Root
 	bind:ref
 	bind:value={value as never}
@@ -31,7 +28,7 @@ get along, so we shut typescript up by casting `value` to `never`.
 			data-slot="slider-track"
 			data-orientation={orientation}
 			class={cn(
-				"bg-muted rounded-full data-horizontal:h-1 data-horizontal:w-full data-vertical:h-full data-vertical:w-1 relative grow overflow-hidden data-horizontal:w-full data-vertical:h-full"
+				"bg-muted rounded-full data-horizontal:h-1 data-horizontal:w-full data-vertical:w-1 relative grow overflow-hidden data-vertical:h-full"
 			)}
 		>
 			<SliderPrimitive.Range

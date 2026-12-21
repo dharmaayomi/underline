@@ -5,7 +5,7 @@
 		variants: {
 			variant: {
 				default: 'border-brand/40 bg-brand/10 text-brand',
-				green: 'border-lime/40 bg-lime/10 text-lime',
+				green: 'border-transparent bg-lime text-lime-foreground',
 				red: 'border-destructive/40 bg-destructive/10 text-destructive',
 				amber: 'border-warning/40 bg-warning/10 text-warning',
 				outline: 'border-border text-muted-foreground'

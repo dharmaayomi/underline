@@ -28,7 +28,7 @@
 			'inline-flex shrink-0 items-center justify-center rounded-xl border transition',
 			size === 'lg' ? 'size-14 rounded-2xl' : 'size-10',
 			listener.listening
-				? 'mic-pulse border-lime bg-lime/15 text-lime'
+				? 'mic-pulse border-lime bg-lime text-lime-foreground'
 				: 'border-border bg-secondary text-foreground hover:border-brand hover:text-brand',
 			!supported && 'cursor-not-allowed opacity-40',
 			className

@@ -8,7 +8,6 @@
 	import LoaderCircle from '@lucide/svelte/icons/loader-circle';
 	import ScanText from '@lucide/svelte/icons/scan-text';
 	import Pencil from '@lucide/svelte/icons/pencil';
-	import ChevronLeft from '@lucide/svelte/icons/chevron-left';
 	import { enhance } from '$app/forms';
 	import { fromAction } from 'svelte/attachments';
 	import { Button } from '#lib/components/ui/button';
@@ -17,6 +16,7 @@
 	import { Label } from '#lib/components/ui/label';
 	import { Badge } from '#lib/components/ui/badge';
 	import MicButton from '#lib/components/MicButton.svelte';
+	import ConfirmDelete from '#lib/components/ConfirmDelete.svelte';
 	import { speak } from '#lib/speech.svelte';
 	import { cleanWord } from '#lib/text';
 	import { cn } from '#lib/utils';
@@ -38,6 +38,8 @@
 	let saving = $state(false);
 	let filter = $state('');
 	let editing = $state<string | null>(null);
+	let confirmOpen = $state(false);
+	let pending = $state({ id: '', word: '' });
 
 	const shown = $derived(data.cards.filter((c) => !filter || c.word.toLowerCase().includes(filter.toLowerCase()) || c.definition.toLowerCase().includes(filter.toLowerCase())));
 	const missingDefs = $derived(data.cards.filter((c) => !c.definition).length);
@@ -84,8 +86,7 @@
 
 <svelte:head><title>{data.book.title} · Underline</title></svelte:head>
 
-<a href="/books" class="inline-flex items-center gap-1 text-sm text-muted-foreground hover:text-brand"><ChevronLeft class="size-4" /> Books</a>
-<div class="mt-2 flex flex-wrap items-end justify-between gap-3">
+<div class="flex flex-wrap items-end justify-between gap-3">
 	<div>
 		<h1 class="text-3xl font-bold">{data.book.title}</h1>
 		{#if data.book.author}<p class="text-sm text-muted-foreground">{data.book.author}</p>{/if}
@@ -134,7 +135,7 @@
 			{/if}
 			<div class="space-y-1.5">
 				<div class="flex items-center justify-between">
-					<Label for="def">Meaning {#if partOfSpeech}<span class="ml-1 text-lime normal-case">· {partOfSpeech}</span>{/if} {#if phonetic}<span class="ml-1 normal-case">{phonetic}</span>{/if}</Label>
+					<Label for="def">Meaning {#if partOfSpeech}<span class="ml-1 text-brand normal-case">· {partOfSpeech}</span>{/if} {#if phonetic}<span class="ml-1 normal-case">{phonetic}</span>{/if}</Label>
 					<MicButton onresult={(t) => (definition = t)} title="Say the meaning" />
 				</div>
 				<Textarea id="def" name="definition" bind:value={definition} rows={2} />
@@ -156,7 +157,7 @@
 		</div>
 	{/if}
 	{#if form && 'error' in form && form.error}<p class="text-sm text-destructive">{form.error}</p>{/if}
-	{#if form && 'added' in form && form.added}<p class="text-sm text-lime">Added “{form.added}”{form.missing ? ' (no meaning found, tap the pencil to add one)' : ''}</p>{/if}
+	{#if form && 'added' in form && form.added}<p class="text-sm text-brand">Added “{form.added}”{form.missing ? ' (no meaning found, tap the pencil to add one)' : ''}</p>{/if}
 </form>
 
 <div class="mt-8 mb-3 flex items-center justify-between gap-3">
@@ -175,7 +176,7 @@
 				<div class="min-w-0">
 					<div class="flex flex-wrap items-center gap-2">
 						<h3 class="font-display text-xl font-semibold text-brand">{c.word}</h3>
-						<Button variant="ghost" size="icon" class="size-7 text-muted-foreground hover:text-lime" onclick={() => speak(c.word)} aria-label="Pronounce"><Volume2 class="size-4" /></Button>
+						<Button variant="ghost" size="icon" class="size-7 text-muted-foreground hover:text-brand" onclick={() => speak(c.word)} aria-label="Pronounce"><Volume2 class="size-4" /></Button>
 						{#if c.partOfSpeech}<Badge variant="outline">{c.partOfSpeech}</Badge>{/if}
 						{#if c.page}<span class="text-xs text-muted-foreground">p.{c.page}</span>{/if}
 					</div>
@@ -188,21 +189,19 @@
 					{:else}
 						<p class={cn('mt-1 text-sm', !c.definition && 'text-warning italic')}>{c.definition || 'No meaning yet'}</p>
 					{/if}
-					{#if c.sentence}<p class="mt-2 border-l-2 border-lime/40 pl-3 text-xs text-muted-foreground italic">“{c.sentence}”</p>{/if}
+					{#if c.sentence}<p class="mt-2 border-l-2 border-lime/40 pl-3 text-xs text-muted-foreground italic">“{c.sentence}”</p>
+					{:else if c.example}<p class="mt-2 text-xs text-muted-foreground">e.g. {c.example}</p>{/if}
 				</div>
 				<div class="flex shrink-0 flex-col items-end gap-2">
 					<div class="flex gap-0.5" title="Level {c.box}/5">
 						{#each [1, 2, 3, 4, 5] as lvl (lvl)}
-							<span class={cn('h-1.5 w-3 rounded-full', lvl <= c.box ? (c.box >= 4 ? 'bg-lime' : 'bg-brand') : 'bg-secondary')}></span>
+							<span class={cn('h-1.5 w-3 rounded-full', lvl <= c.box ? (c.box >= 4 ? 'bg-lime' : 'bg-brand') : 'bg-muted')}></span>
 						{/each}
 					</div>
 					{#if tries}<span class={cn('text-[11px]', c.wrong > c.right ? 'text-destructive' : 'text-muted-foreground')}>{c.right}✓ {c.wrong}✗</span>{/if}
 					<div class="flex opacity-60 transition group-hover:opacity-100">
 						<Button variant="ghost" size="sm" onclick={() => (editing = editing === c.id ? null : c.id)} aria-label="Edit meaning"><Pencil class="size-3.5" /></Button>
-						<form method="POST" action="?/remove" {@attach fromAction(enhance, () => ({ cancel }) => { if (!confirm(`Remove “${c.word}”?`)) cancel(); })}>
-							<input type="hidden" name="id" value={c.id} />
-							<Button type="submit" variant="ghost" size="sm" aria-label="Delete card"><Trash2 class="size-3.5 text-destructive" /></Button>
-						</form>
+						<Button variant="ghost" size="sm" aria-label="Delete card" onclick={() => ((pending = { id: c.id, word: c.word }), (confirmOpen = true))}><Trash2 class="size-3.5 text-destructive" /></Button>
 					</div>
 				</div>
 			</div>
@@ -211,3 +210,5 @@
 		<p class="py-10 text-center text-sm text-muted-foreground">{data.cards.length ? 'Nothing matches that filter.' : 'No words yet. Type, say, or scan the ones you underlined.'}</p>
 	{/each}
 </div>
+
+<ConfirmDelete bind:open={confirmOpen} action="?/remove" id={pending.id} title="Remove “{pending.word}”?" description="This deletes the card from this book." />

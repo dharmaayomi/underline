@@ -5,6 +5,7 @@
 	import Check from '@lucide/svelte/icons/check';
 	import Flame from '@lucide/svelte/icons/flame';
 	import Shuffle from '@lucide/svelte/icons/shuffle';
+	import Brain from '@lucide/svelte/icons/brain';
 	import { Button } from '#lib/components/ui/button';
 	import { Progress } from '#lib/components/ui/progress';
 	import Ring from '#lib/components/Ring.svelte';
@@ -16,10 +17,10 @@
 	const maxDay = $derived(Math.max(1, ...a.days.map((d) => d.right + d.wrong)));
 	const maxLevel = $derived(Math.max(1, ...a.levels));
 	const tone = {
-		blue: 'border-brand/40 bg-brand/5 [&_svg]:text-brand',
-		green: 'border-lime/40 bg-lime/5 [&_svg]:text-lime',
-		amber: 'border-warning/40 bg-warning/5 [&_svg]:text-warning',
-		red: 'border-destructive/40 bg-destructive/5 [&_svg]:text-destructive'
+		blue: 'border-transparent bg-primary text-primary-foreground',
+		green: 'border-transparent bg-accent text-accent-foreground',
+		amber: 'border-warning/40 bg-warning/15',
+		red: 'border-destructive/40 bg-destructive/10'
 	};
 	const levelNames = ['New', 'Learning', 'Familiar', 'Strong', 'Mastered'];
 </script>
@@ -29,14 +30,19 @@
 <h1 class="text-2xl font-bold">Analytics</h1>
 
 <section class="mt-5 grid gap-3 sm:grid-cols-[auto_1fr]">
-	<div class="glass glow-blue flex items-center justify-center rounded-3xl border p-5">
-		<Ring value={a.accuracy} size={140} label="accuracy" />
+	<!-- ring gradient runs white→lime here, since its usual blue start would vanish on the blue card -->
+	<div class="flex items-center justify-center gap-5 rounded-3xl bg-primary p-5 text-primary-foreground" style="--brand: #fff">
+		<Ring value={a.accuracy} size={140} />
+		<div>
+			<p class="font-display text-xl font-bold text-accent">Accuracy</p>
+			<p class="mt-1 text-sm opacity-80">From {a.right + a.wrong} answer{a.right + a.wrong === 1 ? '' : 's'}.</p>
+		</div>
 	</div>
-	<div class="grid grid-cols-2 gap-3">
-		<div class="glass rounded-2xl border p-4"><Check class="size-4 text-lime" /><div class="mt-1 font-display text-2xl font-bold">{a.right}</div><div class="text-xs text-muted-foreground">right answers</div></div>
-		<div class="glass rounded-2xl border p-4"><X class="size-4 text-destructive" /><div class="mt-1 font-display text-2xl font-bold">{a.wrong}</div><div class="text-xs text-muted-foreground">wrong answers</div></div>
-		<div class="glass rounded-2xl border p-4"><Flame class="size-4 text-lime" /><div class="mt-1 font-display text-2xl font-bold">{a.streak}</div><div class="text-xs text-muted-foreground">day streak</div></div>
-		<div class="glass rounded-2xl border p-4"><div class="font-display text-2xl font-bold"><span class="neon-text">{a.mastered}</span><span class="text-base text-muted-foreground">/{a.words}</span></div><div class="text-xs text-muted-foreground">words mastered</div></div>
+	<div class="grid grid-cols-4 gap-2 sm:grid-cols-2 sm:gap-3">
+		<div class="rounded-2xl bg-accent p-3 text-center text-accent-foreground"><Check class="mx-auto size-4" /><div class="font-display text-2xl font-bold">{a.right}</div><div class="text-[11px] font-semibold">Right</div></div>
+		<div class="glass rounded-2xl border p-3 text-center"><X class="mx-auto size-4 text-destructive" /><div class="font-display text-2xl font-bold">{a.wrong}</div><div class="text-[11px] text-muted-foreground">Wrong</div></div>
+		<div class="rounded-2xl bg-primary p-3 text-center text-primary-foreground"><Flame class="mx-auto size-4 text-accent" /><div class="font-display text-2xl font-bold">{a.streak}</div><div class="text-[11px] font-semibold">Streak</div></div>
+		<div class="glass rounded-2xl border p-3 text-center"><Brain class="mx-auto size-4 text-brand" /><div class="font-display text-2xl font-bold">{a.mastered}<span class="text-sm text-muted-foreground">/{a.words}</span></div><div class="text-[11px] text-muted-foreground">Mastered</div></div>
 	</div>
 </section>
 
@@ -48,9 +54,9 @@
 			<div class={cn('animate-float-in flex flex-col gap-3 rounded-2xl border p-4 sm:flex-row sm:items-center', tone[t.tone])}>
 				<div class="flex-1">
 					<p class="font-semibold">{t.title}</p>
-					<p class="mt-0.5 text-sm text-muted-foreground">{t.body}</p>
+					<p class="mt-0.5 text-sm opacity-80">{t.body}</p>
 				</div>
-				{#if t.href}<Button variant="outline" size="sm" href={t.href}>{t.cta ?? 'Go'} <ArrowRight class="size-3.5" /></Button>{/if}
+				{#if t.href}<Button variant={t.tone === 'blue' ? 'neon' : t.tone === 'green' ? 'default' : 'outline'} size="sm" href={t.href}>{t.cta ?? 'Go'} <ArrowRight class="size-3.5" /></Button>{/if}
 			</div>
 		{:else}
 			<p class="text-sm text-muted-foreground">Looking good, nothing urgent. Keep the streak going.</p>
@@ -94,7 +100,7 @@
 			{#each a.levels as count, i (i)}
 				<div class="flex items-center gap-2 text-xs">
 					<span class="w-16 text-muted-foreground">{levelNames[i]}</span>
-					<div class="h-2.5 flex-1 overflow-hidden rounded-full bg-secondary"><div class={cn('h-full rounded-full', i >= 3 ? 'bg-lime' : 'bg-brand')} style="width:{(count / maxLevel) * 100}%"></div></div>
+					<div class="h-2.5 flex-1 overflow-hidden rounded-full bg-muted"><div class={cn('h-full rounded-full', i >= 3 ? 'bg-lime' : 'bg-brand')} style="width:{(count / maxLevel) * 100}%"></div></div>
 					<span class="w-6 text-right tabular-nums">{count}</span>
 				</div>
 			{/each}
@@ -124,7 +130,7 @@
 		<div class="space-y-2">
 			{#each a.confusions as c (c.word + c.with)}
 				<div class="flex items-center justify-between rounded-xl border bg-card/50 p-3 text-sm">
-					<span><span class="text-brand">{c.word}</span> <span class="text-muted-foreground">vs</span> <span class="text-lime">{c.with}</span></span>
+					<span><span class="text-brand">{c.word}</span> <span class="text-muted-foreground">vs</span> <span class="rounded bg-lime px-1 text-lime-foreground">{c.with}</span></span>
 					<span class="text-xs text-muted-foreground">{c.count}×</span>
 				</div>
 			{:else}

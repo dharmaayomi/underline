@@ -241,9 +241,9 @@
 	</div>
 	<div class="flex flex-wrap gap-2">
 		{#each picked as p (p.word)}
-			<span class="animate-float-in inline-flex items-center gap-1 rounded-full border border-lime/40 bg-lime/10 py-1 pr-1 pl-3 text-sm text-lime">
+			<span class="animate-float-in inline-flex items-center gap-1 rounded-full bg-lime py-1 pr-1 pl-3 text-sm text-lime-foreground">
 				{p.word}
-				<button class="rounded-full p-0.5 hover:bg-lime/20" onclick={() => removePicked(p.word)} aria-label="Remove {p.word}"><X class="size-3.5" /></button>
+				<button class="rounded-full p-0.5 hover:bg-black/10" onclick={() => removePicked(p.word)} aria-label="Remove {p.word}"><X class="size-3.5" /></button>
 			</span>
 		{:else}
 			<p class="text-sm text-muted-foreground">Nothing yet. Scan a page or add words below.</p>

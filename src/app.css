@@ -7,7 +7,7 @@
 	/* Flimo palette — light mode. Every color in the app comes from these tokens. */
 	--radius: 0.75rem;
 	--brand: oklch(0.4464 0.1794 260.3569);
-	--lime: oklch(0.66 0.2 128); /* deeper than flimo's accent so it stays readable as text on light bg */
+	--lime: oklch(0.9247 0.2005 128.9885); /* neon only: use as a fill with lime-foreground text, never as text on light bg */
 	--lime-foreground: oklch(0.2221 0 0);
 	--warning: oklch(0.58 0.15 70);
 	--background: oklch(1 0 0);
@@ -53,7 +53,7 @@
 	--popover-foreground: oklch(0.9842 0.0034 247.8575);
 	--primary: oklch(0.7137 0.1434 254.624);
 	--primary-foreground: oklch(0.2077 0.0398 265.7549);
-	--secondary: oklch(0.7899 0.1751 132.0643);
+	--secondary: oklch(0.8947 0.1903 127.7965);
 	--secondary-foreground: oklch(0.2392 0.0618 127.0734);
 	--muted: oklch(0.2795 0.0368 260.031);
 	--muted-foreground: oklch(0.7107 0.0351 256.7878);

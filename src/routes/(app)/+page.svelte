@@ -79,7 +79,7 @@
 							<div class="flex items-center gap-2"><BookOpen class="size-4 shrink-0 text-brand" /><h3 class="truncate font-semibold">{b.title}</h3></div>
 							{#if b.author}<p class="mt-0.5 truncate text-xs text-muted-foreground">{b.author}</p>{/if}
 						</div>
-						{#if b.due}<span class="rounded-full bg-lime/15 px-2 py-0.5 text-[11px] font-semibold text-lime">{b.due} due</span>{/if}
+						{#if b.due}<span class="rounded-full bg-lime px-2 py-0.5 text-[11px] font-semibold text-lime-foreground">{b.due} due</span>{/if}
 					</div>
 					<Progress value={b.mastered} max={b.total || 1} class="mt-4" />
 					<div class="mt-2 flex justify-between text-xs text-muted-foreground"><span>{b.mastered}/{b.total} mastered</span><ArrowRight class="size-4 transition group-hover:translate-x-0.5 group-hover:text-brand" /></div>
@@ -94,7 +94,7 @@
 		<h2 class="mb-3 text-lg font-semibold">Recently underlined</h2>
 		<div class="flex flex-wrap gap-2">
 			{#each data.recent as w (w.id)}
-				<a href="/books/{w.bookId}" class="rounded-full border bg-card/60 px-3 py-1.5 text-sm transition hover:border-lime/60 hover:text-lime" title={w.definition}>{w.word}</a>
+				<a href="/books/{w.bookId}" class="rounded-full border bg-card/60 px-3 py-1.5 text-sm transition hover:border-brand/60 hover:text-brand" title={w.definition}>{w.word}</a>
 			{/each}
 		</div>
 	</section>

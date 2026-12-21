@@ -5,6 +5,7 @@
 	import Brain from '@lucide/svelte/icons/brain';
 	import ChartColumn from '@lucide/svelte/icons/chart-column';
 	import LogOut from '@lucide/svelte/icons/log-out';
+	import ChevronLeft from '@lucide/svelte/icons/chevron-left';
 	import { onMount } from 'svelte';
 	import { navigating, page } from '$app/state';
 	import { goto, invalidateAll } from '$app/navigation';
@@ -14,6 +15,10 @@
 	import { cn } from '#lib/utils';
 
 	let { data, children } = $props();
+	let scrollY = $state(0);
+	const bookTitle = $derived<string | undefined>(page.route.id === '/(app)/books/[id]' ? page.data.book?.title : undefined);
+	// swap brand for the book title once the page's own title has scrolled under the header
+	const showTitle = $derived(!!bookTitle && scrollY > 80);
 
 	const nav = [
 		{ href: '/', label: 'Home', icon: House },
@@ -36,13 +41,25 @@
 	}
 </script>
 
+<svelte:window bind:scrollY />
+
 <div class="min-h-dvh pb-32">
-	<header class="glass sticky top-0 z-30 border-b">
+	<header class="glass sticky top-0 z-30  pt-[env(safe-area-inset-top)]">
 		<div class="mx-auto flex max-w-3xl items-center justify-between px-4 py-3">
-			<a href="/" class="flex items-center gap-2.5">
-				<span class="grid size-8 place-items-center rounded-lg border border-brand/40 bg-brand/10 font-display font-bold text-brand">U</span>
-				<span class="font-display text-lg font-bold"><span class="neon-text">Underline</span></span>
-			</a>
+			<div class="flex min-w-0 flex-1 items-center gap-1">
+			{#if page.route.id === '/(app)/books/[id]'}
+				<Button variant="ghost" size="icon" href="/books" aria-label="Back to books" class="-ml-2"><ChevronLeft class="size-5" /></Button>
+			{/if}
+			<div class="grid min-w-0 flex-1 *:col-start-1 *:row-start-1 *:transition *:duration-200">
+				<a href="/" class={cn('flex items-center gap-2.5', showTitle && 'pointer-events-none -translate-y-2 opacity-0')} aria-hidden={showTitle}>
+					<span class="grid size-8 place-items-center rounded-lg border border-brand/40 bg-brand/10 font-display font-bold text-brand">U</span>
+					<span class="font-display text-lg font-bold"><span class="neon-text">Underline</span></span>
+				</a>
+				{#if bookTitle}
+					<span class={cn('self-center truncate font-display text-lg font-bold', !showTitle && 'translate-y-2 opacity-0')} aria-hidden={!showTitle}>{bookTitle}</span>
+				{/if}
+			</div>
+			</div>
 			<div class="flex items-center gap-1 text-sm text-muted-foreground">
 				<span class="hidden pr-2 sm:inline">{data.user.name}</span>
 				<ModeToggle />
@@ -51,7 +68,19 @@
 		</div>
 	</header>
 
-	<main class="mx-auto max-w-3xl px-4 py-6">{@render children()}</main>
+	{#key page.url.pathname}
+		<main class="page-enter mx-auto max-w-3xl px-4 py-6">
+			{#if navigating.to && navigating.to.url.pathname !== page.url.pathname}
+				<div role="status" aria-label="Loading" class="space-y-4">
+					<div class="h-28 animate-pulse rounded-2xl bg-muted"></div>
+					<div class="h-32 animate-pulse rounded-2xl bg-muted"></div>
+					<div class="h-24 animate-pulse rounded-2xl bg-muted"></div>
+				</div>
+			{:else}
+				{@render children()}
+			{/if}
+		</main>
+	{/key}
 
 	<nav class="glass glow-blue fixed inset-x-0 bottom-4 z-40 mx-auto w-[min(94%,30rem)] rounded-2xl border px-2 py-2" style="margin-bottom: env(safe-area-inset-bottom)">
 		<ul class="grid grid-cols-5">
@@ -73,3 +102,17 @@
 		</ul>
 	</nav>
 </div>
+
+<style>
+	@media (prefers-reduced-motion: no-preference) {
+		.page-enter {
+			animation: enter 160ms ease-out;
+		}
+		@keyframes enter {
+			from {
+				opacity: 0;
+				transform: translateY(4px);
+			}
+		}
+	}
+</style>

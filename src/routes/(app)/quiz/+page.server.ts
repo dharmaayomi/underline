@@ -19,7 +19,11 @@ export const load: PageServerLoad = async ({ locals, url }) => {
 		db.select().from(card).where(eq(card.userId, u.id))
 	]);
 	const ready = all.filter((c) => c.definition.trim());
-	const books = bookRows.map((b) => ({ ...b, ready: ready.filter((c) => c.bookId === b.id).length }));
+	const due = Date.now();
+	const books = bookRows.map((b) => {
+		const bc = ready.filter((c) => c.bookId === b.id);
+		return { ...b, ready: bc.length, due: bc.filter((c) => c.dueAt.getTime() <= due).length };
+	});
 	// any count the user picks, capped at 100 so one round stays sane; slicing below caps it at the deck size anyway
 	const n = Math.min(100, Math.max(1, Math.round(Number(sp.get('n'))) || 10));
 	const setup = { bookId, mode, n };
