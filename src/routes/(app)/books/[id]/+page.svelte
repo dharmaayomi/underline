@@ -87,7 +87,7 @@
 <svelte:head><title>{data.book.title} · Underline</title></svelte:head>
 
 <!-- book cover: dark spine on the left, ribbon bookmark, page edges peeking out bottom-right -->
-<header class="relative rounded-[8px_22px_22px_8px] border-l-[14px] border-l-black/25 bg-primary p-5 pr-14 text-primary-foreground shadow-[5px_5px_0_0_white,6px_6px_0_0_var(--border)]">
+<header class="relative rounded-[8px_22px_22px_8px] border-l-14 border-l-black/25 bg-primary p-5 pr-14 text-primary-foreground shadow-[5px_5px_0_0_white,6px_6px_0_0_var(--border)]">
 	<span aria-hidden="true" class="absolute top-0 right-6 h-10 w-7 bg-white [clip-path:polygon(0_0,100%_0,100%_100%,50%_70%,0_100%)]"></span>
 	<h1 class="font-serif text-3xl leading-tight font-bold sm:text-4xl">{data.book.title}</h1>
 	<p class="mt-1 text-sm font-bold">{data.book.author ? `${data.book.author} · ` : ''}{data.cards.length} cards</p>
@@ -173,10 +173,10 @@
 		{const tries = $derived(c.right + c.wrong)}
 		<!-- a page from the book: cream paper bound to a blue spine -->
 		<article class="relative overflow-hidden rounded-[6px_16px_16px_6px] border-l-8 border-l-primary bg-[#fffcf3] p-5 pl-6 text-slate-900 shadow-sm">
-			<span aria-hidden="true" class="pointer-events-none absolute inset-y-0 left-0 w-5 bg-gradient-to-r from-black/10 to-transparent"></span>
+			<span aria-hidden="true" class="pointer-events-none absolute inset-y-0 left-0 w-5 bg-linear-to-r from-black/10 to-transparent"></span>
 			<div class="flex items-start justify-between gap-3">
 				<div class="flex min-w-0 flex-wrap items-center gap-2">
-					<h3 class="min-w-0 font-serif text-2xl font-bold [overflow-wrap:anywhere] sm:text-3xl">{c.word}</h3>
+					<h3 class="min-w-0 font-serif text-2xl font-bold wrap-anywhere sm:text-3xl">{c.word}</h3>
 					{#if c.partOfSpeech}<span class="rounded-full bg-[#eef1fb] px-3 py-0.5 text-sm font-semibold">{c.partOfSpeech}</span>{/if}
 				</div>
 				<div class="flex shrink-0 gap-2">
