@@ -1,13 +1,11 @@
 <script lang="ts">
 	import Brain from '@lucide/svelte/icons/brain';
 	import Play from '@lucide/svelte/icons/play';
-	import ChevronDown from '@lucide/svelte/icons/chevron-down';
-	import * as Drawer from '#lib/components/ui/drawer';
-	import { Input } from '#lib/components/ui/input';
-	import { cn } from '#lib/utils';
+	import Layers from '@lucide/svelte/icons/layers';
 	import { untrack } from 'svelte';
 	import { Button } from '#lib/components/ui/button';
 	import QuizRunner from '#lib/components/QuizRunner.svelte';
+	import DeckPicker from '#lib/components/DeckPicker.svelte';
 	import type { PageData } from './$types';
 
 	let { data }: { data: PageData } = $props();
@@ -20,11 +18,6 @@
 	// form starts from the last-used setup, then the user owns it
 	let bookId = $state(untrack(() => data.setup.bookId));
 	let n = $state(untrack(() => data.setup.n));
-	let deckOpen = $state(false);
-	let deckQ = $state('');
-	const deckBooks = $derived(data.books.filter((b) => b.title.toLowerCase().includes(deckQ.toLowerCase())));
-	const deckTitle = $derived(bookId ? (data.books.find((b) => b.id === bookId)?.title ?? 'Mix · all books') : 'Mix · all books');
-	const pick = (id: string) => ((bookId = id), (deckOpen = false));
 	const deckSize = $derived(bookId ? (data.books.find((b) => b.id === bookId)?.ready ?? 0) : data.counts.ready);
 	const max = $derived(Math.max(1, Math.min(100, deckSize)));
 	$effect(() => {
@@ -62,40 +55,7 @@
 			<div>
 				<p class="mb-2 text-xs font-medium tracking-wider text-muted-foreground uppercase">Deck</p>
 				<input type="hidden" name="book" value={bookId} />
-				<Drawer.Root bind:open={deckOpen}>
-					<Drawer.Trigger type="button" class="flex w-full items-center justify-between gap-3 rounded-2xl bg-primary p-4 text-left text-primary-foreground">
-						<span class="min-w-0">
-							<span class="block truncate font-semibold">{deckTitle}</span>
-							<span class="text-xs opacity-80">{deckSize} cards</span>
-						</span>
-						<ChevronDown class="size-5 shrink-0 text-accent" />
-					</Drawer.Trigger>
-					<Drawer.Content class="max-h-[85dvh]">
-						<Drawer.Header class="text-left">
-							<Drawer.Title class="font-display text-xl font-bold">Choose a deck</Drawer.Title>
-						</Drawer.Header>
-						<div class="px-4">
-							<Input bind:value={deckQ} placeholder="Search {data.books.length} books" aria-label="Search books" class="h-11 rounded-2xl border-0 bg-muted" />
-						</div>
-						<!-- pt-1 so the selected row's ring isn't clipped by the scroll edge -->
-						<div class="mt-2 min-h-0 space-y-2 overflow-y-auto px-4 pt-1 pb-[max(1rem,env(safe-area-inset-bottom))]">
-							{#if !deckQ}
-								<button type="button" onclick={() => pick('')} class={cn('flex w-full items-center justify-between rounded-2xl p-3 text-left transition', bookId === '' ? 'bg-brand/10 ring-2 ring-brand' : 'bg-muted')}>
-									<span><span class="block font-semibold">Mix · all books</span><span class="text-xs text-muted-foreground">{data.counts.ready} cards</span></span>
-									<span class="rounded-full bg-accent px-2.5 py-0.5 text-xs font-bold text-accent-foreground">All</span>
-								</button>
-							{/if}
-							{#each deckBooks as b (b.id)}
-								<button type="button" disabled={b.ready === 0} onclick={() => pick(b.id)} class={cn('flex w-full items-center justify-between gap-3 rounded-2xl p-3 text-left transition disabled:opacity-50', bookId === b.id ? 'bg-brand/10 ring-2 ring-brand' : 'bg-muted')}>
-									<span class="min-w-0"><span class="block truncate font-semibold">{b.title}</span><span class="text-xs text-muted-foreground">{b.ready} cards</span></span>
-									{#if b.due}<span class="shrink-0 rounded-full bg-accent px-2.5 py-0.5 text-xs font-bold text-accent-foreground">{b.due} due</span>{/if}
-								</button>
-							{:else}
-								<p class="py-6 text-center text-sm text-muted-foreground">No books match.</p>
-							{/each}
-						</div>
-					</Drawer.Content>
-				</Drawer.Root>
+				<DeckPicker books={data.books} totalReady={data.counts.ready} bind:bookId />
 			</div>
 			<fieldset>
 				<legend class="mb-2 text-xs font-medium tracking-wider text-muted-foreground uppercase">Mode</legend>
@@ -114,6 +74,8 @@
 				<p class="mt-1 text-xs text-muted-foreground">Up to {max} from this deck.</p>
 			</div>
 			<Button type="submit" variant="neon" size="lg" class="h-14 w-full rounded-full text-base font-bold"><Play class="size-5" /> Start quiz</Button>
+			<!-- new or forgotten words: learn them first, no score -->
+			<Button variant="outline" size="lg" class="-mt-3 h-12 w-full rounded-full" href="/quiz/flashcards{bookId ? `?book=${bookId}` : ''}"><Layers class="size-5" /> Just flip through flashcards</Button>
 		</form>
 	{/if}
 {/if}

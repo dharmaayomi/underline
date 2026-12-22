@@ -83,7 +83,7 @@
 					class={cn('flex flex-col rounded-[4px_14px_2px_2px] border-l-[6px] border-l-black/30 p-2.5 transition hover:-translate-y-1', shelf[i].color, shelf[i].height)}
 				>
 					<span class="text-[11px] font-extrabold">{b.due ? `${b.due} due` : `${b.mastered}/${b.total}`}</span>
-					<span class="mt-auto line-clamp-3 font-serif text-sm leading-tight font-bold [overflow-wrap:anywhere] sm:text-base">{b.title}</span>
+					<span class="mt-auto line-clamp-3 font-serif capitalize text-sm leading-tight font-bold [overflow-wrap:anywhere] sm:text-base">{b.title}</span>
 				</a>
 			{/each}
 		</div>

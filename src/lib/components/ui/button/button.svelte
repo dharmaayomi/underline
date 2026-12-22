@@ -19,7 +19,7 @@
 				default: 'h-10 px-4',
 				sm: 'h-8 rounded-lg px-3 text-xs',
 				lg: 'h-12 px-6 text-base',
-				icon: 'size-10'
+				icon: 'size-10 shrink-0'
 			}
 		},
 		defaultVariants: { variant: 'default', size: 'default' }

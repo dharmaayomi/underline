@@ -51,8 +51,8 @@
 	--card-foreground: oklch(0.9842 0.0034 247.8575);
 	--popover: oklch(0.228 0.044 262.4313);
 	--popover-foreground: oklch(0.9842 0.0034 247.8575);
-	--primary: oklch(0.7137 0.1434 254.624);
-	--primary-foreground: oklch(0.2077 0.0398 265.7549);
+	--primary: oklch(0.52 0.19 262); /* deep royal blue: the pastel sky blue looked washed out on navy */
+	--primary-foreground: oklch(0.9842 0.0034 247.8575);
 	--secondary: oklch(0.8947 0.1903 127.7965);
 	--secondary-foreground: oklch(0.2392 0.0618 127.0734);
 	--muted: oklch(0.2795 0.0368 260.031);
@@ -170,3 +170,13 @@
 	to { opacity: 1; transform: none; }
 }
 .animate-float-in { animation: float-in 0.35s ease-out both; }
+
+/* theme toggle circle reveal (animated in ModeToggle.svelte): no default crossfade, new theme sits on top */
+::view-transition-old(root),
+::view-transition-new(root) {
+	animation: none;
+	mix-blend-mode: normal;
+}
+::view-transition-new(root) {
+	z-index: 1;
+}

@@ -7,6 +7,7 @@
 	import Wand from '@lucide/svelte/icons/wand-sparkles';
 	import LoaderCircle from '@lucide/svelte/icons/loader-circle';
 	import ScanText from '@lucide/svelte/icons/scan-text';
+	import Layers from '@lucide/svelte/icons/layers';
 	import Pencil from '@lucide/svelte/icons/pencil';
 	import { enhance } from '$app/forms';
 	import { fromAction } from 'svelte/attachments';
@@ -89,11 +90,12 @@
 <!-- book cover: dark spine on the left, ribbon bookmark, page edges peeking out bottom-right -->
 <header class="relative rounded-[8px_22px_22px_8px] border-l-14 border-l-black/25 bg-primary p-5 pr-14 text-primary-foreground shadow-[5px_5px_0_0_white,6px_6px_0_0_var(--border)]">
 	<span aria-hidden="true" class="absolute top-0 right-6 h-10 w-7 bg-white [clip-path:polygon(0_0,100%_0,100%_100%,50%_70%,0_100%)]"></span>
-	<h1 class="font-serif text-3xl leading-tight font-bold sm:text-4xl">{data.book.title}</h1>
+	<h1 class="font-serif text-3xl capitalize leading-tight font-bold sm:text-4xl">{data.book.title}</h1>
 	<p class="mt-1 text-sm font-bold">{data.book.author ? `${data.book.author} · ` : ''}{data.cards.length} cards</p>
-	<div class="mt-4 grid grid-cols-[2fr_3fr] gap-2">
-		<Button href="/scan?book={data.book.id}" class="h-12 rounded-full bg-white font-bold text-slate-900 hover:bg-white/90"><ScanText class="size-4" /> Scan</Button>
-		<Button href="/quiz?go=1&book={data.book.id}" disabled={!data.cards.length} class="h-12 rounded-full border-2 border-lime bg-slate-950 font-extrabold text-lime hover:bg-slate-900"><Brain class="size-4" /> Quiz this book</Button>
+	<div class="mt-4 grid grid-cols-3 gap-2">
+		<Button href="/scan?book={data.book.id}" class="h-12 rounded-full bg-white px-2 font-bold text-slate-900 hover:bg-white/90"><ScanText class="size-4" /> Scan</Button>
+		<Button href="/quiz/flashcards?book={data.book.id}" disabled={!data.cards.length} class="h-12 rounded-full bg-white px-2 font-bold text-slate-900 hover:bg-white/90"><Layers class="size-4" /> Flashcards</Button>
+		<Button href="/quiz?go=1&book={data.book.id}" disabled={!data.cards.length} class="h-12 rounded-full border-2 border-lime bg-slate-950 px-2 font-extrabold text-lime hover:bg-slate-900"><Brain class="size-4" /> Quiz</Button>
 	</div>
 </header>
 
@@ -172,38 +174,38 @@
 	{#each shown as c (c.id)}
 		{const tries = $derived(c.right + c.wrong)}
 		<!-- a page from the book: cream paper bound to a blue spine -->
-		<article class="relative overflow-hidden rounded-[6px_16px_16px_6px] border-l-8 border-l-primary bg-[#fffcf3] p-5 pl-6 text-slate-900 shadow-sm">
+		<article class="relative overflow-hidden rounded-[6px_16px_16px_6px] border-l-8 border-l-primary bg-[#fffcf3] p-5 pl-6 text-slate-900 shadow-sm dark:bg-card dark:text-card-foreground">
 			<span aria-hidden="true" class="pointer-events-none absolute inset-y-0 left-0 w-5 bg-linear-to-r from-black/10 to-transparent"></span>
 			<div class="flex items-start justify-between gap-3">
 				<div class="flex min-w-0 flex-wrap items-center gap-2">
 					<h3 class="min-w-0 font-serif text-2xl font-bold wrap-anywhere sm:text-3xl">{c.word}</h3>
-					{#if c.partOfSpeech}<span class="rounded-full bg-[#eef1fb] px-3 py-0.5 text-sm font-semibold">{c.partOfSpeech}</span>{/if}
+					{#if c.partOfSpeech}<span class="rounded-full bg-[#eef1fb] px-3 dark:bg-white/10 py-0.5 text-sm font-semibold">{c.partOfSpeech}</span>{/if}
 				</div>
 				<div class="flex shrink-0 gap-2">
 					<Button size="icon" class="size-11 rounded-2xl bg-lime text-lime-foreground hover:bg-lime/80" onclick={() => speak(c.word)} aria-label="Pronounce"><Volume2 class="size-5" /></Button>
-					<Button variant="ghost" size="icon" class="size-11 rounded-2xl bg-[#eef1fb] text-slate-900 hover:bg-[#e2e7f8]" onclick={() => (editing = editing === c.id ? null : c.id)} aria-label="Edit meaning"><Pencil class="size-4" /></Button>
-					<Button variant="ghost" size="icon" class="size-11 rounded-2xl bg-[#eef1fb] text-slate-900 hover:bg-[#e2e7f8]" aria-label="Delete card" onclick={() => ((pending = { id: c.id, word: c.word }), (confirmOpen = true))}><X class="size-5" /></Button>
+					<Button variant="ghost" size="icon" class="size-11 rounded-2xl bg-[#eef1fb] text-slate-900 hover:bg-[#e2e7f8] dark:bg-white/10 dark:text-card-foreground dark:hover:bg-white/20" onclick={() => (editing = editing === c.id ? null : c.id)} aria-label="Edit meaning"><Pencil class="size-4" /></Button>
+					<Button variant="ghost" size="icon" class="size-11 rounded-2xl bg-[#eef1fb] text-slate-900 hover:bg-[#e2e7f8] dark:bg-white/10 dark:text-card-foreground dark:hover:bg-white/20" aria-label="Delete card" onclick={() => ((pending = { id: c.id, word: c.word }), (confirmOpen = true))}><X class="size-5" /></Button>
 				</div>
 			</div>
 			{#if editing === c.id}
 				<form method="POST" action="?/update" class="mt-3 flex gap-2" {@attach fromAction(enhance, () => () => async ({ update }) => { editing = null; await update(); })}>
 					<input type="hidden" name="id" value={c.id} />
-					<Input name="definition" value={c.definition} class="h-10 bg-white text-slate-900" />
+					<Input name="definition" value={c.definition} class="h-10 bg-white text-slate-900 dark:bg-white/5 dark:text-card-foreground" />
 					<Button type="submit" variant="neon">Save</Button>
 				</form>
 			{:else}
-				<p class={cn('mt-3 font-serif text-lg leading-snug', !c.definition && 'text-amber-700 italic')}>{c.definition || 'No meaning yet'}</p>
+				<p class={cn('mt-3 font-serif text-lg leading-snug', !c.definition && 'text-amber-700 italic dark:text-amber-400')}>{c.definition || 'No meaning yet'}</p>
 			{/if}
-			{#if c.sentence}<p class="mt-3 border-l-4 border-lime pl-3 font-serif text-slate-500 italic">{c.sentence}</p>
-			{:else if c.example}<p class="mt-3 font-serif text-sm text-slate-500">e.g. {c.example}</p>{/if}
-			<div class="mt-4 flex items-center gap-3 text-xs text-slate-500">
+			{#if c.sentence}<p class="mt-3 border-l-4 border-lime pl-3 font-serif text-slate-500 italic dark:text-slate-400">{c.sentence}</p>
+			{:else if c.example}<p class="mt-3 font-serif text-sm text-slate-500 dark:text-slate-400">e.g. {c.example}</p>{/if}
+			<div class="mt-4 flex items-center gap-3 text-xs text-slate-500 dark:text-slate-400">
 				<div class="flex gap-0.5" title="Level {c.box}/5">
 					{#each [1, 2, 3, 4, 5] as lvl (lvl)}
-						<span class={cn('h-1.5 w-3 rounded-full', lvl <= c.box ? (c.box >= 4 ? 'bg-lime' : 'bg-primary') : 'bg-slate-200')}></span>
+						<span class={cn('h-1.5 w-3 rounded-full', lvl <= c.box ? (c.box >= 4 ? 'bg-lime' : 'bg-primary') : 'bg-slate-200 dark:bg-white/15')}></span>
 					{/each}
 				</div>
 				{#if c.page}<span>p.{c.page}</span>{/if}
-				{#if tries}<span class={cn(c.wrong > c.right && 'text-red-600')}>{c.right}✓ {c.wrong}✗</span>{/if}
+				{#if tries}<span class={cn(c.wrong > c.right && 'text-red-600 dark:text-red-400')}>{c.right}✓ {c.wrong}✗</span>{/if}
 			</div>
 		</article>
 	{:else}

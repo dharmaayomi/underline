@@ -17,7 +17,7 @@
 	const maxDay = $derived(Math.max(1, ...a.days.map((d) => d.right + d.wrong)));
 	const maxLevel = $derived(Math.max(1, ...a.levels));
 	const tone = {
-		blue: 'border-transparent bg-primary text-primary-foreground',
+		blue: 'border-primary/40 bg-primary/10',
 		green: 'border-transparent bg-accent text-accent-foreground',
 		amber: 'border-warning/40 bg-warning/15',
 		red: 'border-destructive/40 bg-destructive/10'
@@ -142,7 +142,7 @@
 			<div class="space-y-3">
 				{#each a.perBook as b (b.id)}
 					<div class="text-sm">
-						<div class="mb-1 flex justify-between"><span class="truncate">{b.title}</span><span class="text-xs text-muted-foreground">{b.attempts ? `${b.accuracy}% · ${b.wrong} wrong` : 'not quizzed'}</span></div>
+						<div class="mb-1 flex justify-between"><span class="truncate capitalize">{b.title}</span><span class="text-xs text-muted-foreground">{b.attempts ? `${b.accuracy}% · ${b.wrong} wrong` : 'not quizzed'}</span></div>
 						<Progress value={b.accuracy} />
 					</div>
 				{/each}

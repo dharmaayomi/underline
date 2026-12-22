@@ -8,6 +8,8 @@
 	import X from '@lucide/svelte/icons/x';
 	import Plus from '@lucide/svelte/icons/plus';
 	import Check from '@lucide/svelte/icons/check';
+	import Link2 from '@lucide/svelte/icons/link-2';
+	import Unlink from '@lucide/svelte/icons/unlink-2';
 	import { onDestroy } from 'svelte';
 	import { SvelteMap } from 'svelte/reactivity';
 	import { goto } from '$app/navigation';
@@ -34,7 +36,10 @@
 	let pct = $state(0);
 	let result = $state<OcrResult | null>(null);
 	let sensitivity = $state(0.5);
+	/** word id -> forced on/off (tap on the photo) */
 	const overrides = new SvelteMap<number, boolean>();
+	/** word id -> forced "joined to the previous word" (chip join / split) */
+	const links = new SvelteMap<number, boolean>();
 	let manual = $state<string[]>([]);
 	let manualInput = $state('');
 	// svelte-ignore state_referenced_locally
@@ -43,23 +48,47 @@
 	let saving = $state(false);
 	let errorMsg = $state('');
 
-	const isOn = (w: OcrWord) => overrides.get(w.id) ?? w.score >= sensitivity;
+	interface Pick {
+		key: string;
+		word: string;
+		sentence: string | null;
+		/** OCR word ids (index into result.words), empty for typed/spoken items */
+		ids: number[];
+	}
+
+	const isHit = (w: OcrWord) => overrides.get(w.id) ?? w.score >= sensitivity;
+	/** single words: "the", "and" never get picked by themselves unless you tap them */
+	const isOn = (w: OcrWord) => overrides.get(w.id) ?? (w.score >= sensitivity && !w.minor);
+	const linked = (w: OcrWord) => links.get(w.id) ?? w.joinPrev;
+
+	/** consecutive OCR words chained by links = one phrase/idiom */
+	const runs = $derived.by(() => {
+		const out: OcrWord[][] = [];
+		for (const w of result?.words ?? []) {
+			if (out.length && linked(w)) out[out.length - 1].push(w);
+			else out.push([w]);
+		}
+		return out;
+	});
+
+	const pickedRuns = $derived(runs.filter((r) => (r.length === 1 ? isOn(r[0]) : r.some(isHit))));
+	const onIds = $derived(new Set(pickedRuns.flat().map((w) => w.id)));
+
 	const picked = $derived.by(() => {
 		const seen = new Set<string>();
-		const out: { word: string; sentence: string | null }[] = [];
-		for (const w of result?.words ?? []) {
-			if (!isOn(w)) continue;
-			const k = w.clean.toLowerCase();
+		const out: Pick[] = [];
+		for (const r of pickedRuns) {
+			const word = r.map((w) => w.clean).join(' ');
+			const k = word.toLowerCase();
 			if (seen.has(k)) continue;
 			seen.add(k);
-			out.push({ word: w.clean, sentence: w.sentence || null });
+			out.push({ key: `o${r[0].id}`, word, sentence: r[0].sentence || null, ids: r.map((w) => w.id) });
 		}
 		for (const m of manual) {
 			const k = m.toLowerCase();
-			if (!seen.has(k)) {
-				seen.add(k);
-				out.push({ word: m, sentence: null });
-			}
+			if (seen.has(k)) continue;
+			seen.add(k);
+			out.push({ key: `m${k}`, word: m, sentence: null, ids: [] });
 		}
 		return out;
 	});
@@ -70,6 +99,7 @@
 		preview = canvas.toDataURL('image/jpeg', 0.85);
 		result = null;
 		overrides.clear();
+		links.clear();
 	}
 
 	async function onFile(e: Event) {
@@ -108,6 +138,7 @@
 		try {
 			result = await detectFromImage(canvas, (s, p) => ((status = s), (pct = p)));
 			overrides.clear();
+			links.clear();
 			if (!result.words.length) errorMsg = 'No text found. Try a sharper, well-lit photo with the page flat.';
 		} catch (err) {
 			errorMsg = 'OCR failed. Check your connection the first time (the English model downloads once).';
@@ -117,20 +148,49 @@
 		}
 	}
 
+	/** tap on the photo: toggles the whole phrase the word belongs to */
 	function toggle(w: OcrWord) {
-		overrides.set(w.id, !isOn(w));
+		const run = runs.find((r) => r.some((x) => x.id === w.id)) ?? [w];
+		const next = !onIds.has(w.id);
+		for (const x of run) overrides.set(x.id, next);
 	}
 
-	function removePicked(word: string) {
-		const k = word.toLowerCase();
-		manual = manual.filter((m) => m.toLowerCase() !== k);
-		for (const w of result?.words ?? []) if (w.clean.toLowerCase() === k) overrides.set(w.id, false);
+	function removePicked(p: Pick) {
+		if (p.ids.length) for (const id of p.ids) overrides.set(id, false);
+		else manual = manual.filter((m) => m.toLowerCase() !== p.word.toLowerCase());
 	}
 
+	/** join chip a with the chip after it into one card ("boils" + "down" -> "boils down") */
+	function join(a: Pick, b: Pick) {
+		const aEnd = a.ids.at(-1);
+		const bStart = b.ids[0];
+		if (aEnd !== undefined && bStart !== undefined && bStart > aEnd && bStart - aEnd <= 4) {
+			// close together on the page: link the words in between too ("rung" + "rung" -> "rung by rung")
+			for (let id = aEnd + 1; id <= bStart; id++) links.set(id, true);
+			for (const id of [...a.ids, ...b.ids]) overrides.set(id, true);
+			return;
+		}
+		// far apart or typed: becomes one typed phrase
+		removePicked(a);
+		removePicked(b);
+		addManual(`${a.word} ${b.word}`);
+	}
+
+	/** split a phrase chip back into single words */
+	function split(p: Pick) {
+		if (!p.ids.length) {
+			manual = manual.filter((m) => m.toLowerCase() !== p.word.toLowerCase());
+			for (const part of p.word.split(' ')) addManual(part);
+			return;
+		}
+		for (const id of p.ids.slice(1)) links.set(id, false);
+	}
+
+	/** commas or new lines separate cards; spaces stay, so "boil down" is ONE card */
 	function addManual(t: string) {
-		for (const part of t.split(/[,\s]+/)) {
-			const w = cleanWord(part);
-			if (w.length > 1) manual = [...manual, w];
+		for (const part of t.split(/[,;\n]+/)) {
+			const w = cleanWord(part).replace(/\s+/g, ' ');
+			if (w.length > 1 && !manual.some((m) => m.toLowerCase() === w.toLowerCase())) manual = [...manual, w];
 		}
 		manualInput = '';
 	}
@@ -146,15 +206,19 @@
 		const res = await fetch('/api/cards', {
 			method: 'POST',
 			headers: { 'content-type': 'application/json' },
-			body: JSON.stringify({ bookId: bookId === '__new' ? null : bookId, newBookTitle: newTitle.trim(), items: picked })
+			body: JSON.stringify({
+				bookId: bookId === '__new' ? null : bookId,
+				newBookTitle: newTitle.trim(),
+				items: picked.map((p) => ({ word: p.word, sentence: p.sentence }))
+			})
 		});
 		saving = false;
 		if (!res.ok) {
 			errorMsg = 'Saving failed, try again.';
 			return;
 		}
-		const out = (await res.json()) as { bookId: string };
-		await goto(`/books/${out.bookId}`);
+		const out = (await res.json()) as { bookId: string; missing: string[] };
+		await goto(`/books/${out.bookId}${out.missing?.length ? '?missing=1' : ''}`);
 	}
 
 	onDestroy(() => void disposeWorker());
@@ -216,7 +280,7 @@
 		<img src={preview} alt="Your page" class="block h-auto w-full select-none" draggable="false" />
 		{#if result}
 			{#each result.words as w (w.id)}
-				{const on = $derived(isOn(w))}
+				{const on = $derived(onIds.has(w.id))}
 				<button
 					type="button"
 					aria-label="{on ? 'Remove' : 'Add'} {w.clean}"
@@ -240,11 +304,22 @@
 		<span class="rounded-full bg-primary px-3 py-0.5 text-xs font-semibold text-primary-foreground" aria-label="{picked.length} words selected">{picked.length}</span>
 	</div>
 	<div class="flex flex-wrap gap-2">
-		{#each picked as p (p.word)}
+		{#each picked as p, i (p.key)}
 			<span class="animate-float-in inline-flex items-center gap-1 rounded-full bg-lime py-1 pr-1 pl-3 text-sm text-lime-foreground">
 				{p.word}
-				<button class="rounded-full p-0.5 hover:bg-black/10" onclick={() => removePicked(p.word)} aria-label="Remove {p.word}"><X class="size-3.5" /></button>
+				{#if p.word.includes(' ')}
+					<button class="rounded-full p-0.5 hover:bg-black/10" onclick={() => split(p)} aria-label="Split {p.word} into single words"><Unlink class="size-3.5" /></button>
+				{/if}
+				<button class="rounded-full p-0.5 hover:bg-black/10" onclick={() => removePicked(p)} aria-label="Remove {p.word}"><X class="size-3.5" /></button>
 			</span>
+			{#if picked[i + 1]}
+				<button
+					class="-mx-1 self-center rounded-full p-1 text-muted-foreground transition hover:bg-lime/30 hover:text-foreground active:scale-90"
+					onclick={() => join(p, picked[i + 1])}
+					aria-label="Join {p.word} and {picked[i + 1].word} into one card"
+					title="Join into one card (idiom / phrase)"
+				><Link2 class="size-3.5" /></button>
+			{/if}
 		{:else}
 			<p class="text-sm text-muted-foreground">Nothing yet. Scan a page or add words below.</p>
 		{/each}
@@ -256,9 +331,9 @@
 	</div>
 	<div class="grid gap-2">
 		<Select.Root type="single" bind:value={bookId}>
-			<Select.Trigger class="w-full" aria-label="Book">{data.books.find((b) => b.id === bookId)?.title ?? '+ New book…'}</Select.Trigger>
+			<Select.Trigger class="w-full capitalize" aria-label="Book">{data.books.find((b) => b.id === bookId)?.title ?? '+ New book…'}</Select.Trigger>
 			<Select.Content>
-				{#each data.books as b (b.id)}<Select.Item value={b.id} label={b.title} />{/each}
+				{#each data.books as b (b.id)}<Select.Item value={b.id} label={b.title} class="capitalize" />{/each}
 				<Select.Item value="__new" label="+ New book…" />
 			</Select.Content>
 		</Select.Root>
@@ -270,5 +345,5 @@
 			Save {picked.length || ''} card{picked.length === 1 ? '' : 's'}
 		</Button>
 	</div>
-	<p class="text-xs text-muted-foreground">Meanings are fetched automatically. The sentence from the page is saved as context for each card.</p>
+	<p class="text-xs text-muted-foreground">Tap <Link2 class="inline size-3" /> between two chips to save an idiom as one card. Meanings are fetched automatically. The sentence from the page is saved as context for each card.</p>
 </section>

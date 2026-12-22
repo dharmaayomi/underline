@@ -16,7 +16,8 @@
 
 	let { data, children } = $props();
 	let scrollY = $state(0);
-	const bookTitle = $derived<string | undefined>(page.route.id === '/(app)/books/[id]' ? page.data.book?.title : undefined);
+	const isBook = $derived(page.route.id === '/(app)/books/[id]');
+	const bookTitle = $derived<string | undefined>(isBook ? page.data.book?.title : undefined);
 	// swap brand for the book title once the page's own title has scrolled under the header
 	const showTitle = $derived(!!bookTitle && scrollY > 80);
 
@@ -45,11 +46,11 @@
 
 <svelte:window bind:scrollY />
 
-<div class="min-h-dvh pb-32">
-	<header class="glass sticky top-0 z-30  pt-[env(safe-area-inset-top)]">
+<div class={cn('min-h-dvh', isBook ? 'pb-8' : 'pb-32')}>
+	<header class="sticky top-0 z-30 border-b bg-background pt-[env(safe-area-inset-top)]">
 		<div class="mx-auto flex max-w-3xl items-center justify-between px-4 py-3">
 			<div class="flex min-w-0 flex-1 items-center gap-1">
-			{#if page.route.id === '/(app)/books/[id]'}
+			{#if isBook}
 				<Button variant="ghost" size="icon" href="/books" aria-label="Back to books" class="-ml-2"><ChevronLeft class="size-5" /></Button>
 			{/if}
 			<div class="grid min-w-0 flex-1 *:col-start-1 *:row-start-1 *:transition *:duration-200">
@@ -62,7 +63,7 @@
 					{/if}
 				</a>
 				{#if bookTitle}
-					<span class={cn('self-center truncate font-display text-lg font-bold', !showTitle && 'translate-y-2 opacity-0')} aria-hidden={!showTitle}>{bookTitle}</span>
+					<span class={cn('self-center truncate font-display text-lg font-bold capitalize', !showTitle && 'translate-y-2 opacity-0')} aria-hidden={!showTitle}>{bookTitle}</span>
 				{/if}
 			</div>
 			</div>
@@ -88,6 +89,8 @@
 		</main>
 	{/key}
 
+	<!-- book detail has its own back button, so no bottom nav there -->
+	{#if !isBook}
 	<nav class="bg-card glow-blue fixed inset-x-0 bottom-4 z-40 mx-auto w-[min(94%,30rem)] rounded-2xl border px-2 py-2" style="margin-bottom: env(safe-area-inset-bottom)">
 		<ul class="grid grid-cols-5">
 			{#each nav as item (item.href)}
@@ -107,6 +110,7 @@
 			{/each}
 		</ul>
 	</nav>
+	{/if}
 </div>
 
 <style>

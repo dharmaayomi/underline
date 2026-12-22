@@ -72,7 +72,7 @@
 			<div class={cn('group relative h-48 overflow-hidden rounded-[8px_22px_22px_8px] border-l-8 border-l-black/35 transition hover:brightness-105', colors[i % 4])}>
 				<a href="/books/{b.id}" class="flex h-full flex-col p-3.5">
 					<span class="text-[11px] font-extrabold">{b.total === 0 ? 'NEW' : isMastered(b) ? '✓ MASTERED' : `${b.mastered}/${b.total} mastered`}</span>
-					<span class="mt-auto line-clamp-3 font-display text-[17px] leading-tight font-extrabold">{b.title}</span>
+					<span class="mt-auto line-clamp-3 font-display capitalize text-[17px] leading-tight font-extrabold">{b.title}</span>
 					{#if b.author}<span class="mt-1 truncate text-[11px] font-semibold">{b.author}</span>{/if}
 					<span class="mt-2.5 block h-1.5 w-full rounded-full bg-[rgba(127,137,180,.4)]"><span class="block h-full rounded-full bg-current" style="width:{b.total ? (b.mastered / b.total) * 100 : 0}%"></span></span>
 				</a>

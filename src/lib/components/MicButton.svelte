@@ -21,7 +21,7 @@
 	onDestroy(() => listener.stop());
 </script>
 
-<span class="relative inline-flex">
+<span class="relative inline-flex shrink-0">
 	<button
 		type="button"
 		class={cn(
@@ -29,7 +29,7 @@
 			size === 'lg' ? 'size-14 rounded-2xl' : 'size-10',
 			listener.listening
 				? 'mic-pulse border-lime bg-lime text-lime-foreground'
-				: 'border-border bg-secondary text-foreground hover:border-brand hover:text-brand',
+				: 'border-transparent bg-secondary text-secondary-foreground hover:brightness-105',
 			!supported && 'cursor-not-allowed opacity-40',
 			className
 		)}
