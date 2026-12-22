@@ -92,10 +92,11 @@
 	<span aria-hidden="true" class="absolute top-0 right-6 h-10 w-7 bg-white [clip-path:polygon(0_0,100%_0,100%_100%,50%_70%,0_100%)]"></span>
 	<h1 class="font-serif text-3xl capitalize leading-tight font-bold sm:text-4xl">{data.book.title}</h1>
 	<p class="mt-1 text-sm font-bold">{data.book.author ? `${data.book.author} · ` : ''}{data.cards.length} cards</p>
-	<div class="mt-4 grid grid-cols-3 gap-2">
-		<Button href="/scan?book={data.book.id}" class="h-12 rounded-full bg-white px-2 font-bold text-slate-900 hover:bg-white/90"><ScanText class="size-4" /> Scan</Button>
-		<Button href="/quiz/flashcards?book={data.book.id}" disabled={!data.cards.length} class="h-12 rounded-full bg-white px-2 font-bold text-slate-900 hover:bg-white/90"><Layers class="size-4" /> Flashcards</Button>
-		<Button href="/quiz?go=1&book={data.book.id}" disabled={!data.cards.length} class="h-12 rounded-full border-2 border-lime bg-slate-950 px-2 font-extrabold text-lime hover:bg-slate-900"><Brain class="size-4" /> Quiz</Button>
+	<!-- one compact row: Scan and Flashcards are icon-only below sm, Quiz keeps its label -->
+	<div class="mt-4 flex gap-2">
+		<Button href="/scan?book={data.book.id}" aria-label="Scan" class="size-11 rounded-full bg-white p-0 font-bold text-slate-900 hover:bg-white/90 sm:w-auto sm:px-4"><ScanText class="size-5" /><span class="hidden sm:inline">Scan</span></Button>
+		<Button href="/quiz/flashcards?book={data.book.id}" aria-label="Flashcards" disabled={!data.cards.length} class="size-11 rounded-full bg-white p-0 font-bold text-slate-900 hover:bg-white/90 sm:w-auto sm:px-4"><Layers class="size-5" /><span class="hidden sm:inline">Flashcards</span></Button>
+		<Button href="/quiz?go=1&book={data.book.id}" disabled={!data.cards.length} class="h-11 rounded-full bg-lime px-5 font-extrabold text-slate-950 hover:bg-lime/90"><Brain class="size-5" /> Quiz</Button>
 	</div>
 </header>
 

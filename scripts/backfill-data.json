@@ -3772,5 +3772,1181 @@
 				"example": "Diet fads come and go on social media, but eating vegetables never goes out of style."
 			}
 		]
+	},
+	{
+		"title": "A Good Girl's Guide to Murder",
+		"author": "Holly Jackson",
+		"cards": [
+			{
+				"word": "elapsed",
+				"partOfSpeech": "verb",
+				"definition": "Passed or went by, used about time.",
+				"example": "Three hours had elapsed before the delayed train finally pulled into the station."
+			},
+			{
+				"word": "inquest",
+				"partOfSpeech": "noun",
+				"definition": "An official investigation to find out the cause of someone's death.",
+				"example": "The family attended the inquest to learn how their grandfather had really died."
+			},
+			{
+				"word": "coroner",
+				"partOfSpeech": "noun",
+				"definition": "A public official who investigates deaths that are sudden, violent, or suspicious.",
+				"example": "The coroner examined the body and ruled that the death was an accident."
+			},
+			{
+				"word": "verdict",
+				"partOfSpeech": "noun",
+				"definition": "The official decision made by a court or jury at the end of a trial.",
+				"example": "The whole courtroom went silent as the judge read out the verdict."
+			},
+			{
+				"word": "unlawful",
+				"partOfSpeech": "adjective",
+				"definition": "Not allowed by law; illegal.",
+				"example": "It is unlawful to park in front of a fire hydrant, even for a minute."
+			},
+			{
+				"word": "infanticide",
+				"partOfSpeech": "noun",
+				"definition": "The crime of killing a baby or very young child.",
+				"example": "The documentary explored a shocking case of infanticide from the 1800s."
+			},
+			{
+				"word": "juror",
+				"partOfSpeech": "noun",
+				"definition": "A member of a jury in a court trial.",
+				"example": "One juror was replaced after she admitted she knew the defendant."
+			},
+			{
+				"word": "allegedly",
+				"partOfSpeech": "adverb",
+				"definition": "Said to be true or to have happened, but not yet proven.",
+				"example": "He allegedly stole money from the office, but nothing has been proven yet."
+			},
+			{
+				"word": "perfunctory",
+				"partOfSpeech": "adjective",
+				"definition": "Done quickly and without real interest or care.",
+				"example": "The waiter gave us a perfunctory smile and walked away without taking our order."
+			},
+			{
+				"word": "mend",
+				"partOfSpeech": "verb",
+				"definition": "To repair something that is broken or torn; to heal.",
+				"example": "My grandmother taught me how to mend a torn shirt with a needle and thread."
+			},
+			{
+				"word": "shrieking",
+				"partOfSpeech": "noun",
+				"definition": "Loud, high-pitched screaming.",
+				"example": "The shrieking of the children on the rollercoaster could be heard across the park."
+			},
+			{
+				"word": "spectral",
+				"partOfSpeech": "adjective",
+				"definition": "Like a ghost; ghostly and spooky.",
+				"example": "A spectral figure seemed to float across the foggy graveyard."
+			},
+			{
+				"word": "verbatim",
+				"partOfSpeech": "adverb",
+				"definition": "Word for word; in exactly the same words.",
+				"example": "She wrote down the teacher's instructions verbatim so she wouldn't forget anything."
+			},
+			{
+				"word": "chasm",
+				"partOfSpeech": "noun",
+				"definition": "A deep crack in the ground; a very big difference between two things.",
+				"example": "There is a huge chasm between what he promises and what he actually does."
+			},
+			{
+				"word": "clatter",
+				"partOfSpeech": "noun",
+				"definition": "A loud rattling sound made by hard objects hitting each other.",
+				"example": "The plates fell to the kitchen floor with a loud clatter."
+			},
+			{
+				"word": "spewing",
+				"partOfSpeech": "verb",
+				"definition": "Pouring or flowing out quickly and in large amounts.",
+				"example": "The broken pipe was spewing water all over the bathroom floor."
+			},
+			{
+				"word": "grapple",
+				"partOfSpeech": "verb",
+				"definition": "To struggle with something or try hard to deal with a difficult problem.",
+				"example": "Many students grapple with math when they first learn algebra."
+			},
+			{
+				"word": "jiffy",
+				"partOfSpeech": "noun",
+				"definition": "A very short time; a moment.",
+				"example": "Wait here, I'll be back in a jiffy with your coffee."
+			},
+			{
+				"word": "deluded",
+				"partOfSpeech": "adjective",
+				"definition": "Believing something that is not true; fooled.",
+				"example": "He is deluded if he thinks he can pass the exam without studying."
+			},
+			{
+				"word": "abducted",
+				"partOfSpeech": "verb",
+				"definition": "Taken away by force; kidnapped.",
+				"example": "The film is about a girl who was abducted on her way home from school."
+			},
+			{
+				"word": "corroborate",
+				"partOfSpeech": "verb",
+				"definition": "To confirm or support a statement or story with evidence.",
+				"example": "The CCTV footage helped corroborate the witness's story."
+			},
+			{
+				"word": "deem",
+				"partOfSpeech": "verb",
+				"definition": "To consider or judge something in a particular way.",
+				"example": "The doctors deem the surgery too risky for a patient his age."
+			},
+			{
+				"word": "out of character",
+				"partOfSpeech": "phrase",
+				"definition": "Not typical of how a person usually behaves.",
+				"example": "It was out of character for my quiet brother to shout at the waiter."
+			},
+			{
+				"word": "incessantly",
+				"partOfSpeech": "adverb",
+				"definition": "Without stopping; constantly.",
+				"example": "The neighbor's dog barked incessantly all night long."
+			},
+			{
+				"word": "fractionally",
+				"partOfSpeech": "adverb",
+				"definition": "By a very small amount; slightly.",
+				"example": "She opened the door fractionally and peeked into the hallway."
+			},
+			{
+				"word": "commotion",
+				"partOfSpeech": "noun",
+				"definition": "Sudden noisy confusion or excitement.",
+				"example": "We ran outside to see what all the commotion in the street was about."
+			},
+			{
+				"word": "strained",
+				"partOfSpeech": "adjective",
+				"definition": "Tense and uncomfortable, not relaxed or friendly.",
+				"example": "Things have been strained between them ever since the argument about money."
+			},
+			{
+				"word": "buoyant",
+				"partOfSpeech": "adjective",
+				"definition": "Cheerful, optimistic, and full of energy.",
+				"example": "She was in a buoyant mood after getting the job offer."
+			},
+			{
+				"word": "snort-laughed",
+				"partOfSpeech": "verb",
+				"definition": "Laughed suddenly and loudly with a snorting sound through the nose.",
+				"example": "I snort-laughed so hard at his joke that tea came out of my nose."
+			},
+			{
+				"word": "adversary",
+				"partOfSpeech": "noun",
+				"definition": "An enemy or opponent.",
+				"example": "The chess champion finally met an adversary who could beat him."
+			},
+			{
+				"word": "clacking",
+				"partOfSpeech": "noun",
+				"definition": "Short, sharp sounds made by hard objects knocking together.",
+				"example": "The clacking of her high heels echoed down the empty corridor."
+			},
+			{
+				"word": "skidded elatedly",
+				"partOfSpeech": "phrase",
+				"definition": "Slid along the ground while feeling extremely happy or excited.",
+				"example": "The kids skidded elatedly across the kitchen floor in their socks when they heard about the trip."
+			},
+			{
+				"word": "mowed down",
+				"partOfSpeech": "phrasal verb",
+				"definition": "Killed or injured several people at once, usually with a vehicle or a gun.",
+				"example": "Several cyclists were mowed down by a truck that ran the red light."
+			},
+			{
+				"word": "scarpered off",
+				"partOfSpeech": "phrasal verb",
+				"definition": "Ran away or left very quickly (British informal).",
+				"example": "The boys scarpered off as soon as they heard the window break."
+			},
+			{
+				"word": "excavate",
+				"partOfSpeech": "verb",
+				"definition": "To dig out earth, or to dig in the ground to uncover something.",
+				"example": "Workers had to excavate the whole backyard to fix the broken pipe."
+			},
+			{
+				"word": "bewilder",
+				"partOfSpeech": "verb",
+				"definition": "To confuse someone completely.",
+				"example": "The new tax forms bewilder almost everyone who tries to fill them in."
+			},
+			{
+				"word": "squirmed",
+				"partOfSpeech": "verb",
+				"definition": "Wriggled the body from side to side because of discomfort or embarrassment.",
+				"example": "The toddler squirmed in his seat throughout the long wedding ceremony."
+			},
+			{
+				"word": "retaliate",
+				"partOfSpeech": "verb",
+				"definition": "To hurt or attack someone back because they did something bad to you.",
+				"example": "When his sister splashed him with water, he was quick to retaliate."
+			},
+			{
+				"word": "restrained",
+				"partOfSpeech": "adjective",
+				"definition": "Calm and controlled, without showing strong emotion.",
+				"example": "Her reply was calm and restrained, even though she was clearly angry."
+			},
+			{
+				"word": "admonish",
+				"partOfSpeech": "verb",
+				"definition": "To tell someone firmly that they have done something wrong.",
+				"example": "Teachers often admonish students for using their phones in class."
+			},
+			{
+				"word": "unabated",
+				"partOfSpeech": "adjective",
+				"definition": "Continuing at full strength without getting weaker.",
+				"example": "The rain continued unabated for three days and flooded the street."
+			},
+			{
+				"word": "duvet fort",
+				"partOfSpeech": "noun",
+				"definition": "A cozy play shelter made by draping blankets or duvets over furniture.",
+				"example": "On rainy Sundays, the kids build a duvet fort in the living room and watch cartoons inside it."
+			},
+			{
+				"word": "splay",
+				"partOfSpeech": "verb",
+				"definition": "To spread things wide apart, especially fingers, toes, or legs.",
+				"example": "Cats often splay their toes when they stretch after a long nap."
+			},
+			{
+				"word": "coaxing",
+				"partOfSpeech": "noun",
+				"definition": "Gentle, patient persuading to get someone to do something.",
+				"example": "After a lot of coaxing, the kitten finally came out from under the bed."
+			},
+			{
+				"word": "wailed",
+				"partOfSpeech": "verb",
+				"definition": "Cried out loudly in sorrow, pain, or frustration.",
+				"example": "The baby wailed until her mother picked her up."
+			},
+			{
+				"word": "woefully",
+				"partOfSpeech": "adverb",
+				"definition": "In a way that is very bad or far from good enough.",
+				"example": "We were woefully unprepared for how cold the mountain would be."
+			},
+			{
+				"word": "swaggering",
+				"partOfSpeech": "verb",
+				"definition": "Walking or behaving in a very confident, self-important way.",
+				"example": "He came swaggering into the party as if he owned the place."
+			},
+			{
+				"word": "utterly",
+				"partOfSpeech": "adverb",
+				"definition": "Completely or totally.",
+				"example": "I was utterly exhausted after the twelve-hour flight."
+			},
+			{
+				"word": "defamation",
+				"partOfSpeech": "noun",
+				"definition": "The act of damaging someone's reputation by saying false things about them.",
+				"example": "The actor sued the magazine for defamation after it printed lies about him."
+			},
+			{
+				"word": "libel",
+				"partOfSpeech": "noun",
+				"definition": "A written or published false statement that damages someone's reputation.",
+				"example": "The newspaper was found guilty of libel for publishing the false story."
+			},
+			{
+				"word": "intercepted",
+				"partOfSpeech": "verb",
+				"definition": "Stopped or caught something before it could reach its destination.",
+				"example": "The goalkeeper intercepted the pass just before it reached the striker."
+			},
+			{
+				"word": "secluded",
+				"partOfSpeech": "adjective",
+				"definition": "Quiet, private, and hidden away from other people.",
+				"example": "We found a secluded beach where there were no other tourists."
+			},
+			{
+				"word": "mind you",
+				"partOfSpeech": "phrase",
+				"definition": "A phrase used to add a comment that changes or balances what was just said.",
+				"example": "The hotel was expensive. Mind you, the breakfast was the best I've ever had."
+			},
+			{
+				"word": "ditched",
+				"partOfSpeech": "verb",
+				"definition": "Got rid of or abandoned something or someone.",
+				"example": "She ditched her old phone as soon as the new model came out."
+			},
+			{
+				"word": "offed",
+				"partOfSpeech": "verb",
+				"definition": "Killed (slang).",
+				"example": "In the movie, the gangster gets offed by his own partner."
+			},
+			{
+				"word": "vicinity",
+				"partOfSpeech": "noun",
+				"definition": "The area near or around a particular place.",
+				"example": "There are no supermarkets in the vicinity of our new apartment."
+			},
+			{
+				"word": "jagged trill",
+				"partOfSpeech": "noun",
+				"definition": "A fast, harsh, shaking sound that feels sharp or unsettling.",
+				"example": "The jagged trill of the alarm clock dragged me out of a deep sleep."
+			},
+			{
+				"word": "squirming",
+				"partOfSpeech": "verb",
+				"definition": "Moving restlessly because of discomfort, embarrassment, or excitement.",
+				"example": "The puppy kept squirming in my arms while the vet tried to check him."
+			},
+			{
+				"word": "pleading",
+				"partOfSpeech": "verb",
+				"definition": "Asking for something in a serious, emotional way; begging.",
+				"example": "He kept pleading with his boss for one more day off."
+			},
+			{
+				"word": "sputtering-inferno",
+				"partOfSpeech": "noun",
+				"definition": "A huge, crackling fire that burns wildly and destructively.",
+				"example": "By the time the firefighters arrived, the old barn was a sputtering-inferno lighting up the whole street."
+			},
+			{
+				"word": "contagious",
+				"partOfSpeech": "adjective",
+				"definition": "Spreading easily from one person to another, like a disease, a feeling, or a laugh.",
+				"example": "Her laughter was so contagious that soon the whole class was giggling."
+			},
+			{
+				"word": "prickled",
+				"partOfSpeech": "verb",
+				"definition": "Felt a tingling or stinging sensation, often from fear or unease.",
+				"example": "The back of my neck prickled when I heard footsteps behind me."
+			},
+			{
+				"word": "scorched",
+				"partOfSpeech": "verb",
+				"definition": "Burned the surface of something slightly with heat.",
+				"example": "I scorched my favorite shirt because the iron was too hot."
+			},
+			{
+				"word": "quiver",
+				"partOfSpeech": "verb",
+				"definition": "To shake slightly and quickly, often from fear, excitement, or cold.",
+				"example": "Her lips began to quiver as she tried not to cry."
+			},
+			{
+				"word": "atrocious",
+				"partOfSpeech": "adjective",
+				"definition": "Extremely bad, unpleasant, or cruel.",
+				"example": "The traffic was atrocious this morning, so I was an hour late."
+			},
+			{
+				"word": "chirpy",
+				"partOfSpeech": "adjective",
+				"definition": "Cheerful, lively, and full of energy.",
+				"example": "How can you be so chirpy at six in the morning?"
+			},
+			{
+				"word": "stumped",
+				"partOfSpeech": "adjective",
+				"definition": "Unable to find an answer or solution; puzzled.",
+				"example": "The last question on the quiz left everyone stumped."
+			},
+			{
+				"word": "chuffed",
+				"partOfSpeech": "adjective",
+				"definition": "Very pleased or delighted (British informal).",
+				"example": "He was chuffed to bits when his team won the final."
+			},
+			{
+				"word": "exemption",
+				"partOfSpeech": "noun",
+				"definition": "Special permission not to follow a rule or pay something that others must.",
+				"example": "Students can apply for an exemption from the exam fee if they can't afford it."
+			},
+			{
+				"word": "divulging",
+				"partOfSpeech": "verb",
+				"definition": "Revealing information that was meant to be kept secret.",
+				"example": "The company fired him for divulging customer data to a competitor."
+			},
+			{
+				"word": "stale",
+				"partOfSpeech": "adjective",
+				"definition": "No longer fresh; old and dry.",
+				"example": "The bread went stale because I forgot to close the bag."
+			},
+			{
+				"word": "swivelling",
+				"partOfSpeech": "verb",
+				"definition": "Turning around on a central point; rotating.",
+				"example": "He kept swivelling in his office chair during the entire meeting."
+			},
+			{
+				"word": "to wade through",
+				"partOfSpeech": "phrase",
+				"definition": "To get through something long, boring, or difficult with a lot of effort.",
+				"example": "After my holiday, I had to wade through hundreds of unread emails."
+			},
+			{
+				"word": "downcast",
+				"partOfSpeech": "adjective",
+				"definition": "Sad and discouraged; also, looking down toward the ground.",
+				"example": "She looked downcast after hearing she didn't get the scholarship."
+			},
+			{
+				"word": "bugger off",
+				"partOfSpeech": "phrase",
+				"definition": "A rude British phrase used to tell someone to go away.",
+				"example": "He told the pushy salesman to bugger off and slammed the door."
+			},
+			{
+				"word": "ironed out",
+				"partOfSpeech": "phrasal verb",
+				"definition": "Solved or removed small problems or difficulties.",
+				"example": "We ironed out the last problems with the schedule before the trip."
+			},
+			{
+				"word": "calamity",
+				"partOfSpeech": "noun",
+				"definition": "A serious disaster or misfortune.",
+				"example": "Losing the harvest to the flood was a calamity for the whole village."
+			},
+			{
+				"word": "aloof",
+				"partOfSpeech": "adjective",
+				"definition": "Distant and not friendly or interested in other people.",
+				"example": "The new student seemed aloof at first, but he was just shy."
+			},
+			{
+				"word": "confounded",
+				"partOfSpeech": "adjective",
+				"definition": "Confused and surprised.",
+				"example": "I was confounded by the instructions for assembling the wardrobe."
+			},
+			{
+				"word": "distraught",
+				"partOfSpeech": "adjective",
+				"definition": "So upset or worried that you cannot think clearly.",
+				"example": "She was distraught when she realized her passport was missing at the airport."
+			},
+			{
+				"word": "decipher",
+				"partOfSpeech": "verb",
+				"definition": "To manage to read or understand something that is difficult to make out.",
+				"example": "I can never decipher my doctor's handwriting on the prescription."
+			},
+			{
+				"word": "noxious",
+				"partOfSpeech": "adjective",
+				"definition": "Harmful, poisonous, or very unpleasant.",
+				"example": "The factory was fined for releasing noxious fumes into the air."
+			},
+			{
+				"word": "to the till",
+				"partOfSpeech": "phrase",
+				"definition": "To the cash register in a shop, where you pay.",
+				"example": "She carried her basket to the till and paid in cash."
+			},
+			{
+				"word": "strode up",
+				"partOfSpeech": "phrasal verb",
+				"definition": "Walked up to someone or something with long, confident steps.",
+				"example": "She strode up to the manager and asked for a refund."
+			},
+			{
+				"word": "primal",
+				"partOfSpeech": "adjective",
+				"definition": "Basic and instinctive, coming from the deepest part of our nature.",
+				"example": "Hearing the thunder, the dog felt a primal urge to hide under the bed."
+			},
+			{
+				"word": "shuddered",
+				"partOfSpeech": "verb",
+				"definition": "Shook suddenly because of fear, disgust, or cold.",
+				"example": "I shuddered when the cold water hit my back."
+			},
+			{
+				"word": "snidely",
+				"partOfSpeech": "adverb",
+				"definition": "In a mean, mocking, and indirect way.",
+				"example": "\"Nice haircut,\" he said snidely, and everyone knew he didn't mean it."
+			},
+			{
+				"word": "arsehole",
+				"partOfSpeech": "noun",
+				"definition": "A vulgar British insult for a stupid or unpleasant person.",
+				"example": "The driver who cut in front of us was a complete arsehole."
+			},
+			{
+				"word": "sweltering",
+				"partOfSpeech": "adjective",
+				"definition": "Extremely and uncomfortably hot.",
+				"example": "It was a sweltering afternoon, and the air conditioner was broken."
+			},
+			{
+				"word": "dungarees",
+				"partOfSpeech": "noun",
+				"definition": "Trousers with a bib and shoulder straps; overalls.",
+				"example": "She wore paint-stained dungarees while decorating the nursery."
+			},
+			{
+				"word": "emblazoned",
+				"partOfSpeech": "adjective",
+				"definition": "Decorated with a design, symbol, or words in a way that is very noticeable.",
+				"example": "His jacket was emblazoned with the logo of his favorite football club."
+			},
+			{
+				"word": "lurched",
+				"partOfSpeech": "verb",
+				"definition": "Moved suddenly and unsteadily.",
+				"example": "The bus lurched forward and I nearly dropped my phone."
+			},
+			{
+				"word": "prominent",
+				"partOfSpeech": "adjective",
+				"definition": "Very noticeable, important, or well known.",
+				"example": "She comes from a prominent family of doctors in the city."
+			},
+			{
+				"word": "feisty",
+				"partOfSpeech": "adjective",
+				"definition": "Full of energy and determination, and not afraid to argue or fight.",
+				"example": "My feisty grandmother still argues with the referee at every football match."
+			},
+			{
+				"word": "ruffling",
+				"partOfSpeech": "verb",
+				"definition": "Messing up something smooth, like hair or feathers; also, annoying someone.",
+				"example": "He greeted his nephew by ruffling his hair."
+			},
+			{
+				"word": "scooted into",
+				"partOfSpeech": "phrasal verb",
+				"definition": "Moved quickly and smoothly into a place or position.",
+				"example": "She scooted into the booth to make room for her friends."
+			},
+			{
+				"word": "pottering",
+				"partOfSpeech": "verb",
+				"definition": "Moving around in a relaxed way, doing small, unimportant jobs.",
+				"example": "Dad spent the whole Sunday pottering around the garden."
+			},
+			{
+				"word": "slobbery",
+				"partOfSpeech": "adjective",
+				"definition": "Wet with saliva or drool.",
+				"example": "The dog gave me a big slobbery kiss when I got home."
+			},
+			{
+				"word": "unutterable",
+				"partOfSpeech": "adjective",
+				"definition": "Too great or intense to be put into words.",
+				"example": "She felt an unutterable relief when the doctor said the test was negative."
+			},
+			{
+				"word": "nudge",
+				"partOfSpeech": "verb",
+				"definition": "To push or poke someone gently, usually with your elbow.",
+				"example": "I had to nudge my friend awake when the lecture ended."
+			},
+			{
+				"word": "offcuts",
+				"partOfSpeech": "noun",
+				"definition": "Leftover pieces that remain after the main part has been cut off or used.",
+				"example": "Her notebook was full of offcuts from essays she never finished."
+			},
+			{
+				"word": "wary",
+				"partOfSpeech": "adjective",
+				"definition": "Careful and watchful because something might be dangerous or cause problems.",
+				"example": "Be wary of emails asking for your bank password."
+			},
+			{
+				"word": "fiddling",
+				"partOfSpeech": "verb",
+				"definition": "Touching or playing with something in a restless, aimless way.",
+				"example": "Stop fiddling with your pen and listen to me."
+			},
+			{
+				"word": "chink",
+				"partOfSpeech": "noun",
+				"definition": "A small, narrow crack or opening.",
+				"example": "A chink in the curtains let a thin line of sunlight into the room."
+			},
+			{
+				"word": "cocked",
+				"partOfSpeech": "verb",
+				"definition": "Tilted to one side, like a head or an ear.",
+				"example": "The dog cocked its head when it heard the strange noise."
+			},
+			{
+				"word": "far-fetched",
+				"partOfSpeech": "adjective",
+				"definition": "Very unlikely to be true and hard to believe.",
+				"example": "His excuse about aliens stealing his homework was a bit far-fetched."
+			},
+			{
+				"word": "lured",
+				"partOfSpeech": "verb",
+				"definition": "Attracted or tempted someone to go somewhere or do something.",
+				"example": "The smell of fresh bread lured customers into the bakery."
+			},
+			{
+				"word": "accomplice",
+				"partOfSpeech": "noun",
+				"definition": "A person who helps someone else commit a crime or do something wrong.",
+				"example": "The thief's accomplice waited outside in the getaway car."
+			},
+			{
+				"word": "plonker",
+				"partOfSpeech": "noun",
+				"definition": "A silly or stupid person (British slang).",
+				"example": "I felt like a right plonker when I realized I'd been pushing a pull door."
+			},
+			{
+				"word": "nimble",
+				"partOfSpeech": "adjective",
+				"definition": "Quick and light in movement or thought.",
+				"example": "Her nimble fingers flew across the piano keys."
+			},
+			{
+				"word": "bolted over",
+				"partOfSpeech": "phrasal verb",
+				"definition": "Ran over to somewhere suddenly and very fast.",
+				"example": "The dog bolted over to the door the moment the bell rang."
+			},
+			{
+				"word": "flappy",
+				"partOfSpeech": "adjective",
+				"definition": "Loose and tending to flap around.",
+				"example": "He wore a flappy old raincoat that was two sizes too big."
+			},
+			{
+				"word": "hasty",
+				"partOfSpeech": "adjective",
+				"definition": "Done too quickly, without enough thought.",
+				"example": "Don't make a hasty decision about quitting your job."
+			},
+			{
+				"word": "baubles",
+				"partOfSpeech": "noun",
+				"definition": "Small, shiny decorations or cheap ornaments.",
+				"example": "We hung shiny red baubles on the Christmas tree."
+			},
+			{
+				"word": "evade",
+				"partOfSpeech": "verb",
+				"definition": "To escape or avoid something, often by being clever or not answering directly.",
+				"example": "The politician tried to evade every question about the scandal."
+			},
+			{
+				"word": "shirk",
+				"partOfSpeech": "verb",
+				"definition": "To avoid doing a duty or work that you should do.",
+				"example": "He never tries to shirk his share of the housework."
+			},
+			{
+				"word": "scoured",
+				"partOfSpeech": "verb",
+				"definition": "Searched a place very thoroughly; also, cleaned something by rubbing it hard.",
+				"example": "I scoured the whole house looking for my car keys."
+			},
+			{
+				"word": "vigorous",
+				"partOfSpeech": "adjective",
+				"definition": "Strong, energetic, and full of force.",
+				"example": "A vigorous walk every morning keeps my grandfather healthy."
+			},
+			{
+				"word": "wistful",
+				"partOfSpeech": "adjective",
+				"definition": "Feeling a gentle sadness and longing for something from the past or out of reach.",
+				"example": "She gave a wistful smile as she looked at her old school photos."
+			},
+			{
+				"word": "pensive",
+				"partOfSpeech": "adjective",
+				"definition": "Thinking deeply, often in a quiet or slightly sad way.",
+				"example": "He sat by the window in a pensive mood, staring at the rain."
+			},
+			{
+				"word": "shoved",
+				"partOfSpeech": "verb",
+				"definition": "Pushed someone or something roughly.",
+				"example": "Someone shoved me from behind as I was getting on the train."
+			},
+			{
+				"word": "shovel",
+				"partOfSpeech": "noun",
+				"definition": "A tool with a long handle and a wide blade, used for digging or moving earth and snow.",
+				"example": "He grabbed a shovel and cleared the snow from the driveway."
+			},
+			{
+				"word": "snatches",
+				"partOfSpeech": "verb",
+				"definition": "Takes something quickly and suddenly; grabs.",
+				"example": "The monkey snatches food right out of tourists' hands."
+			},
+			{
+				"word": "gist",
+				"partOfSpeech": "noun",
+				"definition": "The main point or general meaning of something, without the details.",
+				"example": "I didn't read the whole report, but I got the gist of it."
+			},
+			{
+				"word": "prickling",
+				"partOfSpeech": "noun",
+				"definition": "A tingling or stinging feeling on the skin.",
+				"example": "I felt a prickling in my foot after sitting cross-legged for too long."
+			},
+			{
+				"word": "prudent",
+				"partOfSpeech": "adjective",
+				"definition": "Careful and sensible, showing good judgment.",
+				"example": "It's prudent to save some money every month for emergencies."
+			},
+			{
+				"word": "tormentor",
+				"partOfSpeech": "noun",
+				"definition": "A person who deliberately makes someone else suffer.",
+				"example": "The boy finally stood up to his tormentor on the playground."
+			},
+			{
+				"word": "lurk",
+				"partOfSpeech": "verb",
+				"definition": "To wait or move around secretly, often in order to do something bad.",
+				"example": "Pickpockets often lurk near crowded tourist spots."
+			},
+			{
+				"word": "dormant",
+				"partOfSpeech": "adjective",
+				"definition": "Not active now, but able to become active again later.",
+				"example": "The volcano has been dormant for over two hundred years."
+			},
+			{
+				"word": "mellow",
+				"partOfSpeech": "adjective",
+				"definition": "Gentle, calm, and relaxed; also soft and pleasant.",
+				"example": "He has become much more mellow since he retired."
+			},
+			{
+				"word": "dangled",
+				"partOfSpeech": "verb",
+				"definition": "Hung or swung loosely; also, offered something tempting to someone.",
+				"example": "The keys dangled from a hook beside the front door."
+			},
+			{
+				"word": "flippant",
+				"partOfSpeech": "adjective",
+				"definition": "Not serious or respectful about something that deserves it.",
+				"example": "Her flippant answer annoyed the interviewer."
+			},
+			{
+				"word": "struck a nerve",
+				"partOfSpeech": "phrase",
+				"definition": "Upset someone by mentioning a subject they are sensitive about.",
+				"example": "My joke about his cooking clearly struck a nerve, because he stopped talking to me."
+			},
+			{
+				"word": "conjecture",
+				"partOfSpeech": "noun",
+				"definition": "A guess or opinion based on incomplete information rather than proof.",
+				"example": "Without any evidence, his theory about the missing money is pure conjecture."
+			},
+			{
+				"word": "puke",
+				"partOfSpeech": "verb",
+				"definition": "To vomit (slang).",
+				"example": "The smell of the rotten fish made me want to puke."
+			},
+			{
+				"word": "toddled off",
+				"partOfSpeech": "phrasal verb",
+				"definition": "Walked away in a slow, relaxed, or slightly unsteady way.",
+				"example": "After dinner, Grandpa toddled off to bed with his book."
+			},
+			{
+				"word": "begrudgingly",
+				"partOfSpeech": "adverb",
+				"definition": "In an unwilling or resentful way.",
+				"example": "He begrudgingly lent his brother the car for the weekend."
+			},
+			{
+				"word": "din of guffawing",
+				"partOfSpeech": "phrase",
+				"definition": "The loud, continuous noise of people laughing heartily.",
+				"example": "I couldn't hear the TV over the din of guffawing from the next room."
+			},
+			{
+				"word": "arm-laden",
+				"partOfSpeech": "adjective",
+				"definition": "Carrying a heavy load in your arms.",
+				"example": "She came home arm-laden with shopping bags from the sale."
+			},
+			{
+				"word": "gesticulated",
+				"partOfSpeech": "verb",
+				"definition": "Made big hand and arm movements to help express what you are saying.",
+				"example": "The tourist gesticulated wildly, trying to explain where he wanted to go."
+			},
+			{
+				"word": "intercourse",
+				"partOfSpeech": "noun",
+				"definition": "A formal word for the act of having sex.",
+				"example": "The health class explained how diseases can spread through sexual intercourse."
+			},
+			{
+				"word": "conciliatory",
+				"partOfSpeech": "adjective",
+				"definition": "Intended to calm someone down or end a disagreement.",
+				"example": "After the argument, he sent a conciliatory message to apologize."
+			},
+			{
+				"word": "whack",
+				"partOfSpeech": "verb",
+				"definition": "To hit something hard; also, a share or portion of something.",
+				"example": "I had to whack the old TV on its side to make the picture come back."
+			},
+			{
+				"word": "chortled",
+				"partOfSpeech": "verb",
+				"definition": "Laughed in a pleased, gleeful way.",
+				"example": "Grandpa chortled at the cartoon in the newspaper."
+			},
+			{
+				"word": "adorned",
+				"partOfSpeech": "verb",
+				"definition": "Decorated to look more beautiful.",
+				"example": "The bride's hair was adorned with tiny white flowers."
+			},
+			{
+				"word": "planchette",
+				"partOfSpeech": "noun",
+				"definition": "A small, usually heart-shaped board on little wheels, used in séances to spell out or write messages.",
+				"example": "The friends placed their fingers on the planchette and waited for it to move across the board."
+			},
+			{
+				"word": "blistering",
+				"partOfSpeech": "adjective",
+				"definition": "Extremely hot.",
+				"example": "We stayed indoors during the blistering heat of the afternoon."
+			},
+			{
+				"word": "contagion",
+				"partOfSpeech": "noun",
+				"definition": "The spread of a disease, or of a feeling or idea, from one person to another.",
+				"example": "Schools were closed to stop the contagion from spreading further."
+			},
+			{
+				"word": "sprang",
+				"partOfSpeech": "verb",
+				"definition": "Jumped or moved suddenly and quickly (past tense of \"spring\").",
+				"example": "The cat sprang onto the table and knocked over a glass."
+			},
+			{
+				"word": "stifling",
+				"partOfSpeech": "adjective",
+				"definition": "So hot and airless that it is hard to breathe; also, restrictive.",
+				"example": "The classroom was stifling because none of the windows would open."
+			},
+			{
+				"word": "panted",
+				"partOfSpeech": "verb",
+				"definition": "Breathed quickly and heavily, usually after exercise.",
+				"example": "He panted heavily after running up five flights of stairs."
+			},
+			{
+				"word": "swerved",
+				"partOfSpeech": "verb",
+				"definition": "Turned suddenly to one side while moving.",
+				"example": "The driver swerved to avoid a cat on the road."
+			},
+			{
+				"word": "ducked out",
+				"partOfSpeech": "phrasal verb",
+				"definition": "Left quickly and quietly, often to avoid something.",
+				"example": "She ducked out of the meeting early to catch her train."
+			},
+			{
+				"word": "periphery",
+				"partOfSpeech": "noun",
+				"definition": "The outer edge or boundary of an area.",
+				"example": "Small shops are scattered around the periphery of the city."
+			},
+			{
+				"word": "staled",
+				"partOfSpeech": "verb",
+				"definition": "Became no longer fresh, new, or interesting.",
+				"example": "The jokes that once made us laugh had staled after hearing them a hundred times."
+			},
+			{
+				"word": "storming over",
+				"partOfSpeech": "phrasal verb",
+				"definition": "Coming over quickly and angrily.",
+				"example": "My neighbor came storming over to complain about the loud music."
+			},
+			{
+				"word": "clambering",
+				"partOfSpeech": "verb",
+				"definition": "Climbing with difficulty, using both hands and feet.",
+				"example": "The children were clambering over the rocks at the beach."
+			},
+			{
+				"word": "cinder",
+				"partOfSpeech": "noun",
+				"definition": "A small piece of coal or wood that is partly burned and may still be glowing.",
+				"example": "A glowing cinder flew out of the campfire and landed on my shoe."
+			},
+			{
+				"word": "twigs",
+				"partOfSpeech": "noun",
+				"definition": "Small, thin branches of a tree or bush.",
+				"example": "We collected dry twigs to start the campfire."
+			},
+			{
+				"word": "wingbeats",
+				"partOfSpeech": "noun",
+				"definition": "The flapping movements of a bird's wings, or the sound they make.",
+				"example": "In the quiet forest, we could hear the wingbeats of an owl overhead."
+			},
+			{
+				"word": "jabbering",
+				"partOfSpeech": "verb",
+				"definition": "Talking fast and excitedly in a way that is hard to understand.",
+				"example": "The kids were jabbering so excitedly that I couldn't understand a word."
+			},
+			{
+				"word": "unspooling",
+				"partOfSpeech": "verb",
+				"definition": "Unwinding from a roll or reel; also, slowly unfolding or being revealed.",
+				"example": "The thread kept unspooling across the floor as the cat chased it."
+			},
+			{
+				"word": "vent",
+				"partOfSpeech": "verb",
+				"definition": "To express strong feelings, especially anger or frustration.",
+				"example": "I called my best friend to vent about my terrible day at work."
+			},
+			{
+				"word": "snorted",
+				"partOfSpeech": "verb",
+				"definition": "Forced air out through the nose with a loud sound, often when laughing or annoyed.",
+				"example": "He snorted with laughter when he saw my Halloween costume."
+			},
+			{
+				"word": "sloppy",
+				"partOfSpeech": "adjective",
+				"definition": "Careless, messy, or badly done.",
+				"example": "The teacher returned his essay because of the sloppy handwriting."
+			},
+			{
+				"word": "skittish",
+				"partOfSpeech": "adjective",
+				"definition": "Easily frightened or startled; nervous.",
+				"example": "The skittish horse jumped every time a car passed."
+			},
+			{
+				"word": "trawled",
+				"partOfSpeech": "verb",
+				"definition": "Searched through a large amount of something carefully.",
+				"example": "I trawled through old photos to find a picture for her birthday card."
+			},
+			{
+				"word": "innocuous",
+				"partOfSpeech": "adjective",
+				"definition": "Harmless and not likely to offend anyone.",
+				"example": "It seemed like an innocuous question, but it made her cry."
+			},
+			{
+				"word": "hideous",
+				"partOfSpeech": "adjective",
+				"definition": "Extremely ugly or unpleasant.",
+				"example": "My aunt gave me a hideous orange sweater for my birthday."
+			},
+			{
+				"word": "grit my teeth",
+				"partOfSpeech": "phrase",
+				"definition": "To stay determined and keep going through something painful or difficult.",
+				"example": "I had to grit my teeth and finish the last kilometer of the race."
+			},
+			{
+				"word": "squabbling",
+				"partOfSpeech": "verb",
+				"definition": "Arguing noisily about something unimportant.",
+				"example": "The siblings were squabbling over who got the front seat."
+			},
+			{
+				"word": "pecking",
+				"partOfSpeech": "verb",
+				"definition": "Hitting or picking at something with the beak, like a bird does.",
+				"example": "The chickens were pecking at the grains scattered on the ground."
+			},
+			{
+				"word": "ominous",
+				"partOfSpeech": "adjective",
+				"definition": "Suggesting that something bad is going to happen.",
+				"example": "There was an ominous silence after the teacher asked who broke the window."
+			},
+			{
+				"word": "stash",
+				"partOfSpeech": "noun",
+				"definition": "A hidden supply of something; also, to hide something away.",
+				"example": "He keeps a secret stash of chocolate in his desk drawer."
+			},
+			{
+				"word": "beckoning",
+				"partOfSpeech": "verb",
+				"definition": "Signaling to someone with your hand or head to come closer.",
+				"example": "The waiter was beckoning us toward an empty table by the window."
+			},
+			{
+				"word": "palimpsest",
+				"partOfSpeech": "noun",
+				"definition": "An old document where the original writing was erased and written over, but traces still show.",
+				"example": "The old city is a palimpsest, with modern shops built on top of ancient walls."
+			},
+			{
+				"word": "wagged",
+				"partOfSpeech": "verb",
+				"definition": "Moved something quickly from side to side or up and down.",
+				"example": "The dog wagged its tail when I picked up the leash."
+			},
+			{
+				"word": "inconsolable",
+				"partOfSpeech": "adjective",
+				"definition": "So sad that no one can comfort you.",
+				"example": "The little girl was inconsolable after losing her favorite teddy bear."
+			},
+			{
+				"word": "alleviated",
+				"partOfSpeech": "verb",
+				"definition": "Made pain or a problem less severe.",
+				"example": "The medicine alleviated my headache within half an hour."
+			},
+			{
+				"word": "laid-back",
+				"partOfSpeech": "adjective",
+				"definition": "Relaxed, calm, and easygoing.",
+				"example": "My boss is very laid-back and doesn't mind if we work from home."
+			},
+			{
+				"word": "statutorily",
+				"partOfSpeech": "adverb",
+				"definition": "According to what the law requires or allows.",
+				"example": "Employers are statutorily required to give workers paid annual leave."
+			},
+			{
+				"word": "plaid",
+				"partOfSpeech": "noun",
+				"definition": "A pattern of crossing horizontal and vertical stripes in several colors.",
+				"example": "He wore a red plaid shirt to the barbecue."
+			},
+			{
+				"word": "staggering back",
+				"partOfSpeech": "phrase",
+				"definition": "Moving backward unsteadily, often from shock or a sudden force.",
+				"example": "He opened the oven and came staggering back from the blast of heat."
+			},
+			{
+				"word": "womb",
+				"partOfSpeech": "noun",
+				"definition": "The organ inside a woman or female animal where a baby grows before birth.",
+				"example": "A baby can hear its mother's voice while still in the womb."
+			},
+			{
+				"word": "snobby",
+				"partOfSpeech": "adjective",
+				"definition": "Thinking you are better than people of a lower status or class.",
+				"example": "The snobby waiter looked down on us because we ordered the cheapest dish."
+			},
+			{
+				"word": "disdainful",
+				"partOfSpeech": "adjective",
+				"definition": "Showing that you think someone or something is not worthy of respect.",
+				"example": "She gave a disdainful look at the instant noodles I offered her."
+			},
+			{
+				"word": "kerb",
+				"partOfSpeech": "noun",
+				"definition": "The raised edge of a pavement next to the road (British spelling of \"curb\").",
+				"example": "The taxi pulled up to the kerb and we got in."
+			},
+			{
+				"word": "prodded",
+				"partOfSpeech": "verb",
+				"definition": "Poked someone or something; also, urged someone to do something.",
+				"example": "She prodded me in the ribs to wake me up during the lecture."
+			},
+			{
+				"word": "sheepishly",
+				"partOfSpeech": "adverb",
+				"definition": "In an embarrassed or shy way, especially after doing something silly.",
+				"example": "He sheepishly admitted that he had forgotten our anniversary."
+			},
+			{
+				"word": "transfixed",
+				"partOfSpeech": "adjective",
+				"definition": "So interested, surprised, or afraid that you cannot move or look away.",
+				"example": "The children sat transfixed in front of the magician's show."
+			},
+			{
+				"word": "hooted",
+				"partOfSpeech": "verb",
+				"definition": "Made a loud shout or cry, especially of laughter.",
+				"example": "The audience hooted with laughter at the comedian's impression."
+			},
+			{
+				"word": "jabbing",
+				"partOfSpeech": "verb",
+				"definition": "Poking or pushing at something quickly and sharply.",
+				"example": "He kept jabbing the elevator button as if that would make it come faster."
+			},
+			{
+				"word": "crept up",
+				"partOfSpeech": "phrasal verb",
+				"definition": "Moved toward someone slowly and quietly without being noticed.",
+				"example": "My sister crept up behind me and shouted \"Boo!\""
+			},
+			{
+				"word": "statutory",
+				"partOfSpeech": "adjective",
+				"definition": "Required or fixed by law.",
+				"example": "Workers are entitled to a statutory minimum wage."
+			},
+			{
+				"word": "evasive",
+				"partOfSpeech": "adjective",
+				"definition": "Trying to avoid giving a direct answer.",
+				"example": "He gave an evasive answer when I asked where he had been all night."
+			}
+		]
 	}
 ]
